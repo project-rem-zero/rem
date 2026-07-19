@@ -1,0 +1,4 @@
+  File "/home/redzeplin/work/emotion_program/tag_calibration_ab.py", line 58
+    for arm, system in (("A_current", PERSONA + "
+                                                ^
+SyntaxError: unterminated string literal (detected at line 58)

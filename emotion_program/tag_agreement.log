@@ -1,0 +1,9 @@
+judging 177 sentences...
+  25/177 agreement so far: 5/25
+  50/177 agreement so far: 11/50
+  75/177 agreement so far: 19/75
+  100/177 agreement so far: 29/100
+  125/177 agreement so far: 38/125
+  150/177 agreement so far: 43/150
+  175/177 agreement so far: 51/175
+AGREEMENT 0.288 scored 177 -> /home/redzeplin/work/emotion_program/tag_agreement.json

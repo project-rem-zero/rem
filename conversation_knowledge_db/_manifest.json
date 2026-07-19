@@ -1,0 +1,96 @@
+{
+  "entries": [
+    {
+      "file": "entries/01-barge-in-interruption-aec.md",
+      "title": "Barge-in / Interruption Handling (and Echo Cancellation)",
+      "category": "barge-in",
+      "tags": ["interruption", "aec", "echo-cancellation", "silero-vad", "ducking"],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/02-vad-models-silero-ten-webrtc.md",
+      "title": "VAD Models — Silero vs WebRTC vs TEN, and Rem's Live Tuning",
+      "category": "vad",
+      "tags": ["silero", "ten-vad", "webrtc", "thresholds", "hangover", "frame-size"],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/03-turn-taking-endpointing-smart-turn.md",
+      "title": "Turn-Taking & Endpointing — Knowing When the User Is DONE",
+      "category": "turn-taking",
+      "tags": ["endpointing", "smart-turn", "semantic-vad", "eou", "pipecat"],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/04-latency-budget-voice-to-voice.md",
+      "title": "Voice-to-Voice Latency Budget (Sub-800 ms Goal)",
+      "category": "latency",
+      "tags": ["budget", "ttft", "time-to-first-audio", "streaming", "pipelining"],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/05-full-duplex-stacks-pipecat-livekit.md",
+      "title": "Full-Duplex / Real-Time Conversation Stacks",
+      "category": "full-duplex",
+      "tags": ["pipecat", "livekit", "openai-realtime", "ten-framework", "orchestration"],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/06-end-to-end-s2s-models-rejected.md",
+      "title": "End-to-End Speech-to-Speech Models (Moshi / Ultravox) as a Rem Replacement — REJECTED",
+      "category": "full-duplex",
+      "tags": ["moshi", "ultravox", "s2s", "voice-cloning", "rejected"],
+      "status": "rejected",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/07-streaming-tts-first-chunk-chatterbox.md",
+      "title": "Streaming TTS for Low First-Chunk Latency",
+      "category": "latency",
+      "tags": ["streaming-tts", "chatterbox", "time-to-first-audio", "chunking"],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/08-backchannel-fillers-overlap.md",
+      "title": "Backchanneling, Fillers, and Natural Overlap",
+      "category": "turn-taking",
+      "tags": ["backchannel", "fillers", "disfluency", "overlap", "brp"],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/09-companion-projects-conversation-bar.md",
+      "title": "What Companion Projects Do — The Conversation Bar",
+      "category": "project",
+      "tags": ["mekahime", "neuro-sama", "olv", "latency-feel", "interruption"],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/10-rem-live-conversation-stack.md",
+      "title": "Rem's Live Conversation Stack (Current State)",
+      "category": "internal",
+      "tags": ["live-state", "conf-yaml", "vad", "barge-in", "streaming", "ground-truth"],
+      "status": "adopted",
+      "date": "2026-06-27"
+    }
+  ],
+  "index_lines": [
+    "01 [barge-in] Barge-in / Interruption Handling (and Echo Cancellation) — verified — OLV native barge-in confirmed+live; AEC/ducking vs double-talk",
+    "02 [vad] VAD Models — Silero vs WebRTC vs TEN, and Rem's Live Tuning — verified — Silero live (prob 0.4, misses 24); TEN VAD = evaluate upgrade",
+    "03 [turn-taking] Turn-Taking & Endpointing — evaluate — Pipecat smart-turn semantic EOU (12-31 ms GPU); Rem is VAD-only today",
+    "04 [latency] Voice-to-Voice Latency Budget (Sub-800 ms) — verified — 800 ms allocation; streaming -300-600 ms; Rem measured + warm-model fix",
+    "05 [full-duplex] Full-Duplex / Real-Time Conversation Stacks — evaluate — Pipecat/LiveKit/Realtime patterns; don't replace OLV",
+    "06 [full-duplex] End-to-End S2S (Moshi/Ultravox) as Rem core — REJECTED — loses voice/brain/avatar; cascade is right for Rem",
+    "07 [latency] Streaming TTS for Low First-Chunk Latency — adopted — Chatterbox streaming ~472 ms first chunk, live",
+    "08 [turn-taking] Backchanneling, Fillers, Overlap — evaluate — Tier-1 filler prompting now; true overlap needs full-duplex",
+    "09 [project] What Companion Projects Do — verified — MekaHime/Neuro-sama/OLV bar; warm+stream+barge-in recipe",
+    "10 [internal] Rem's Live Conversation Stack — adopted — ground-truth conf.yaml: STT/VAD/barge-in/TTS/brain"
+  ]
+}

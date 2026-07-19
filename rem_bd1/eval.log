@@ -1,0 +1,41 @@
+### live :9880 pre-check
+live UP (untouched)
+temp config -> /home/redzeplin/work/voice_eval/out/rem_bd1/tts_temp_rem_bd1.yaml
+{'bert_base_path': 'GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large', 'cnhuhbert_base_path': 'GPT_SoVITS/pretrained_models/chinese-hubert-base', 'device': 'cuda', 'is_half': True, 't2s_weights_path': '/home/redzeplin/ai-character/services/gptsovits/GPT_weights_v2ProPlus/rem_bd1-e15.ckpt', 'version': 'v2ProPlus', 'vits_weights_path': '/home/redzeplin/ai-character/services/gptsovits/SoVITS_weights_v2ProPlus/rem_bd1_e12_s1224.pth'}
+### launching TEMP api :9881 (v2ProPlus, cuda half=true)
+temp pid=719232
+### waiting for temp api startup...
+startup detected (10s)
+### synth NEW rem_bd1 on temp :9881
+  emo_happy: OK 217644
+  emo_soft: OK 527404
+  emo_roast: OK 404524
+  emo_neutral: OK 856364
+  fid_fid1: OK 830764
+  fid_fid2: OK 681004
+  fid_fid3: OK 380204
+### synth CURRENT (live read-only) on :9880
+  emo_happy: OK 245804
+  emo_soft: OK 675884
+  emo_roast: OK 376364
+  emo_neutral: OK 943404
+  fid_fid1: OK 871724
+  fid_fid2: OK 645164
+  fid_fid3: OK 413484
+### A/B synth NEW on temp :9881
+  ab_fixed: OK
+  ab_roast: OK
+  ab_soft: OK
+### A/B synth CURRENT on live :9880
+  ab_fixed: OK
+  ab_roast: OK
+  ab_soft: OK
+### TEARDOWN temp instance pid=719232 (+ any re-parented uvicorn child on :9881)
+temp port 9881 released
+live :9880 still UP
+### running metrics (CPU)
+/home/redzeplin/ai-character/services/gptsovits/.venv/lib/python3.12/site-packages/resemblyzer/voice_encoder.py:43: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(weights_fpath, map_location="cpu")
+Loaded the voice encoder model on cpu in 0.03 seconds.
+WROTE /home/redzeplin/work/voice_eval/out/rem_bd1/results.json and /home/redzeplin/work/voice_eval/out/rem_bd1/scorecard.md
+### DONE -> /home/redzeplin/work/voice_eval/rem_bd1_scorecard.md

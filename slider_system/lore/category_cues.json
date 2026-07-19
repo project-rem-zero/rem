@@ -1,0 +1,72 @@
+{
+ "characters": [
+  "who is",
+  "who was",
+  "tell me about him",
+  "tell me about her",
+  "subaru",
+  "emilia",
+  "puck",
+  "beatrice",
+  "roswaal",
+  "crusch",
+  "felix",
+  "ferris",
+  "wilhelm",
+  "otto",
+  "petra",
+  "petelgeuse",
+  "ram"
+ ],
+ "locations": [
+  "where",
+  "village",
+  "mansion",
+  "kingdom",
+  "capital",
+  "library",
+  "place",
+  "lugunica",
+  "arlam"
+ ],
+ "magic": [
+  "magic",
+  "spell",
+  "mana",
+  "gate",
+  "curse",
+  "blessing",
+  "divine protection",
+  "spirit",
+  "heal"
+ ],
+ "creatures": [
+  "mabeast",
+  "beast",
+  "monster",
+  "wolgarm",
+  "whale"
+ ],
+ "politics": [
+  "royal selection",
+  "throne",
+  "ruler",
+  "king",
+  "candidate",
+  "demi-human",
+  "discrimination"
+ ],
+ "events": [
+  "witch",
+  "cult",
+  "sin",
+  "that night",
+  "attack"
+ ],
+ "self": [
+  "your",
+  "you",
+  "yourself",
+  "rem"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+  "db": "motion_research_db",
+  "description": "Avatar motion research for Rem: idle/secondary physics, animation principles, audio2motion, metrics/thresholds, reusable recipes.",
+  "host": "ricksanchez:~/work/motion_research_db",
+  "vector_collection": "motion_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-06-27",
+  "note": "Wrapped older free-form store; entries enumerate pre-existing findings/recipes .md (content not rewritten). New entries should follow SCHEMA.md.",
+  "entries": [
+    {
+      "file": "SUMMARY_FOR_RouterAgent.md",
+      "title": "SUMMARY for the Router/Authoring Agent \u2014 current best-practice motion recipe",
+      "category": "root",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/01_consolidated_prior_work.md",
+      "title": "Finding 01 - Consolidated prior project work (digest)",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/02_what_worked_what_failed.md",
+      "title": "Finding 02 - What worked / what failed (the win-fail ledger)",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/03_tool_inventory.md",
+      "title": "Finding 03 - Tool inventory",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/04_reference_project_data.md",
+      "title": "Finding 04 - Reference-project + pro-model measured data",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/05_new_research_live2d_physics.md",
+      "title": "Finding 05 - NEW research: Live2D physics3.json tuning best practices",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/06_new_research_bouncy_secondary_physics.md",
+      "title": "Finding 06 - NEW research: bouncy secondary physics (spring-bone / pendulum jiggle)",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/07_new_research_animation_principles_idle.md",
+      "title": "Finding 07 - NEW research: animation principles + idle / motion design applied to Rem",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/08_new_research_audio2motion_smoothmath.md",
+      "title": "Finding 08 - NEW research: audio2motion / co-speech pipelines (2025-26) + smooth-motion math",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/09_model_ingestion_20260626.md",
+      "title": "09 \u2014 Model ingestion + translation test (pass 2)",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "findings/10_physics_bounce_numeric_envelope_20260626.md",
+      "title": "10 \u2014 Bouncy-not-glitchy NUMERIC envelope + L/R independence (pass 2)",
+      "category": "findings",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "metrics-reference/corpus_v2_percentiles.md",
+      "title": "corpus_v2 percentiles (pass 2, 2026-06-26)",
+      "category": "metrics-reference",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "metrics-reference/metrics_and_thresholds.md",
+      "title": "Metrics + thresholds reference (the spine of the DB)",
+      "category": "metrics-reference",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "recipes/reusable_targets_and_recipes.md",
+      "title": "Reusable targets + recipes (the copy-paste \"do this\" sheet)",
+      "category": "recipes",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "techniques.md",
+      "title": "Techniques catalogue \u2014 motion authoring for Rem (Live2D Cubism)",
+      "category": "root",
+      "tags": [],
+      "status": "verified",
+      "date": "2026-06-27"
+    }
+  ]
+}

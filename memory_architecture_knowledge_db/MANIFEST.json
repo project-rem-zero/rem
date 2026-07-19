@@ -1,0 +1,1177 @@
+{
+  "db": "memory_architecture_knowledge_db",
+  "description": "Memory-system design for Rem: RAG vs evolving memory, vector DBs, embeddings, retrieval design, fine-tune-vs-retrieval.",
+  "host": "ricksanchez:~/work/memory_architecture_knowledge_db",
+  "vector_collection": "memory_architecture_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-06-27",
+  "entries": [
+    {
+      "file": "entries/01-rag-vs-evolving-memory.md",
+      "title": "RAG vs Evolving/Agentic Memory \u2014 the conceptual split",
+      "category": "evolving-memory",
+      "tags": [
+        "rag",
+        "agentic-memory",
+        "architecture",
+        "concepts"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/02-mem0-deep-dive.md",
+      "title": "mem0 \u2014 deep dive (Rem's live evolving-memory layer)",
+      "category": "evolving-memory",
+      "tags": [
+        "mem0",
+        "qdrant",
+        "extraction",
+        "consolidation",
+        "locomo"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/03-evolving-memory-frameworks.md",
+      "title": "Evolving-memory frameworks \u2014 Letta, Zep/Graphiti, Cognee, MemoryOS vs mem0",
+      "category": "evolving-memory",
+      "tags": [
+        "letta",
+        "zep",
+        "graphiti",
+        "cognee",
+        "knowledge-graph"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/04-vector-dbs-local-companion.md",
+      "title": "Vector DBs for a local companion \u2014 Qdrant, Chroma, Milvus, LanceDB, pgvector, FAISS",
+      "category": "vector-db",
+      "tags": [
+        "qdrant",
+        "chroma",
+        "lancedb",
+        "pgvector",
+        "hnsw"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/05-embedding-models-memory-retrieval.md",
+      "title": "Embedding models for memory retrieval \u2014 nomic-embed-text vs bge-m3, Qwen3-Embedding, gte/e5, mxbai",
+      "category": "retrieval",
+      "tags": [
+        "embeddings",
+        "nomic-embed",
+        "bge-m3",
+        "qwen3-embedding",
+        "mteb"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/06-retrieval-design-hybrid-rerank.md",
+      "title": "Retrieval design \u2014 chunking, hybrid search, reranking, recency/importance, lost-in-the-middle",
+      "category": "retrieval",
+      "tags": [
+        "hybrid-search",
+        "reranking",
+        "bm25",
+        "lost-in-the-middle",
+        "recency"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/07-finetune-vs-retrieval-for-knowledge.md",
+      "title": "Fine-tune vs retrieval for knowledge/persona \u2014 why facts stay in memory",
+      "category": "finetune",
+      "tags": [
+        "rag-vs-finetune",
+        "lora",
+        "persona",
+        "catastrophic-forgetting",
+        "hallucination"
+      ],
+      "status": "rejected",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/08-consolidation-forgetting-reflection.md",
+      "title": "Memory consolidation, forgetting & reflection \u2014 episodic\u2192semantic, sleep-time compute",
+      "category": "evolving-memory",
+      "tags": [
+        "consolidation",
+        "reflection",
+        "sleep-time-compute",
+        "episodic-semantic",
+        "forgetting"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/09-companion-memory-failure-modes.md",
+      "title": "Long-term companion memory \u2014 what Replika/Character.AI do, and the failure modes",
+      "category": "evolving-memory",
+      "tags": [
+        "companions",
+        "replika",
+        "character-ai",
+        "failure-modes",
+        "continuity"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/10-rem-live-memory-architecture.md",
+      "title": "Rem's live memory architecture \u2014 the as-built map (internal)",
+      "category": "internal",
+      "tags": [
+        "rem-stack",
+        "mem0",
+        "qdrant",
+        "taxonomy",
+        "as-built"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/11-mem0-temporal-graph-sidecar.md",
+      "title": "Temporal Knowledge-Graph Sidecar (Zep/Graphiti) vs mem0's Own Update/Delete for Contradictions & Recency",
+      "category": "knowledge-graph",
+      "tags": [
+        "mem0",
+        "zep",
+        "graphiti",
+        "temporal",
+        "contradiction"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/12-letta-memgpt-memory-blocks.md",
+      "title": "Letta / MemGPT Memory-Block Design",
+      "category": "letta",
+      "tags": [
+        "letta",
+        "memgpt",
+        "memory-blocks",
+        "core-memory",
+        "archival",
+        "self-editing"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/13-recency-weighted-retrieval-recipe.md",
+      "title": "Recency-Weighted Retrieval Re-Rank Recipe (Qdrant + mem0)",
+      "category": "retrieval",
+      "tags": [
+        "recency",
+        "time-decay",
+        "qdrant",
+        "re-rank",
+        "generative-agents",
+        "langchain"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/auto-c09981f2dc.md",
+      "title": "AI Agent-Driven Framework for Automated Product Knowledge Graph Construction in E-Commerce",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-efb49ba24c.md",
+      "title": "A Multi-Agent System for Semantic Mapping of Relational Data to Knowledge Graphs",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-728071a66b.md",
+      "title": "A Simple But Powerful Graph Encoder for Temporal Knowledge Graph Completion",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-5d74b13347.md",
+      "title": "Deterministic Legal Agents: A Canonical Primitive API for Auditable Reasoning over Temporal Knowledge Graphs",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-0186539129.md",
+      "title": "Task-Adaptive Retrieval over Agentic Multi-Modal Web Histories via Learned Graph Memory",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-6c3d2e33da.md",
+      "title": "MRMMIA: Membership Inference Attacks on Memory in Chat Agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-1e897a3d7c.md",
+      "title": "Securing LLM-Agent Long-Term Memory Against Poisoning: Non-Malleable, Origin-Bound Authority with Machine-Checked Guaran",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-7f3c6f260d.md",
+      "title": "Are We Ready For An Agent-Native Memory System?",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-433f05d954.md",
+      "title": "getzep/graphiti v0.29.2 v0.29.2 - FalkorDB Bug Fixes",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-062f9e192b.md",
+      "title": "getzep/graphiti v0.29.1 v0.29.1 - Optimizations and Efficiencies",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-0f3f23a05f.md",
+      "title": "mem0ai/mem0 v2.0.11 Mem0 Python SDK (v2.0.11)",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-ef7c9085fc.md",
+      "title": "mem0ai/mem0 ts-v3.0.13 Mem0 Node SDK (v3.0.13)",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-780ce6bfba.md",
+      "title": "Reduce hallucinations from LLM agents using feedback-based long-term memory",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-c00a37acc0.md",
+      "title": "Show HN: We built a type-safe Python ORM for RedisGraph/FalkorDB",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-d72ae7a688.md",
+      "title": "Show HN: NERDs \u2013 Entity-centered long-term memory for LLM agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-d3d43164ed.md",
+      "title": "Evaluating Long-Term Conversational Memory of LLM Agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-8d87577c13.md",
+      "title": "LLM-as-a-Verifier: A General-Purpose Verification Framework",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f81764d68e.md",
+      "title": "Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f25b22e5a4.md",
+      "title": "CompactionRL: Reinforcement Learning with Context Compaction for Long-Horizon Agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-70e3d3f79c.md",
+      "title": "Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-fa4500c55d.md",
+      "title": "MV-Forcing: Long Multi-View Video Generation via 4D-Grounded Spatio-Temporal Self-Forcing",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-2a4d7d7378.md",
+      "title": "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f6ae6cd902.md",
+      "title": "Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-98083d160f.md",
+      "title": "Embodied Human-Robot Interaction via Acoustics: A MARL Approach with AcoustoBots for Spatial Data Physicalization",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f06e3ba321.md",
+      "title": "RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-e4aba024ca.md",
+      "title": "Tight Staircase Bounds for Cyclic Subsets below Dirac's Threshold",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-54843120c7.md",
+      "title": "Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-8d5f65e197.md",
+      "title": "LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-e527b830a1.md",
+      "title": "UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-a3b81da6a6.md",
+      "title": "OPSD-V: On-Policy Self-Distillation for Post-Training Few-Step Autoregressive Video Generators",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-aa7e1a47e2.md",
+      "title": "OpenCoF: Learning to Reason Through Video Generation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-f8f25d681e.md",
+      "title": "Dimensionality Reduction Meets Network Science: Sensemaking on UMAP's kNN Graph",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-5bb49c8cd1.md",
+      "title": "Carousel Memory: Rethinking the Design of Episodic Memory for Continual Learning",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-9f9fa4c6c2.md",
+      "title": "Beyond Words: Infusing Conversational Agents with Human-like Typing Behaviors",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-4a666f1c47.md",
+      "title": "TiMem: Temporal-Hierarchical Memory Consolidation for Long-Horizon Conversational Agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-26fc88f7f0.md",
+      "title": "OSGNet @ Ego4D Episodic Memory Challenge 2025",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-a409bc2151.md",
+      "title": "Designing Style Matching Conversational Agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-9f96de5d90.md",
+      "title": "ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-4db4755bb2.md",
+      "title": "Latent Memory Palace: Reasoning for Control as Autoregressive Variational Inference",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-957850cacb.md",
+      "title": "Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-660bc9602e.md",
+      "title": "HumanForge: A Human-Centric Deepfake Video Benchmark with Multi-Agent Forgery Rationales",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-b7d94cf81b.md",
+      "title": "MPFlow: Learning Budgeted Max-Flow Optimization on the Lightning Network with Deep Graph Reinforcement Learning",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-d2246a5063.md",
+      "title": "RAG System for Supporting Japanese Litigation Procedures: Faithful Response Generation Complying with Legal Norms",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-abf8d91d5a.md",
+      "title": "Engineering the RAG Stack: A Comprehensive Review of the Architecture and Trust Frameworks for Retrieval-Augmented Gener",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-d14738ca47.md",
+      "title": "RAG over Tables: Hierarchical Memory Index, Multi-Stage Retrieval, and Benchmarking",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-2472b36ed9.md",
+      "title": "FAIR-RAG: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-e4c8a15c42.md",
+      "title": "Blended RAG: Improving RAG (Retriever-Augmented Generation) Accuracy with Semantic Search and Hybrid Query-Based Retriev",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-68b92a4e10.md",
+      "title": "MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8c1685b092.md",
+      "title": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7882403a17.md",
+      "title": "RAG-Star: Enhancing Deliberative Reasoning with Retrieval Augmented Verification and Refinement",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-2fdb2209c2.md",
+      "title": "Debris Disc Substructures Induced by Secular Planetary Perturbations",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-b6855fdabf.md",
+      "title": "Workflow as Knowledge: Semantic Persistence for LLM-Mediated Workflows",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-327649fc2f.md",
+      "title": "Real time state monitoring and fault diagnosis system for motor based on LabVIEW",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-50676f28dc.md",
+      "title": "Real-Time Service Subscription and Adaptive Offloading Control in Vehicular Edge Computing",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-c671e9cdda.md",
+      "title": "PanoWorld: Real-World Panoramic Generation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-07a0092aa4.md",
+      "title": "Scalable Visual Pretraining for Language Intelligence",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8fbd81565c.md",
+      "title": "OpenLongTail: Generative Scaling of Long-Tail Driving Data",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-319f7b6bbb.md",
+      "title": "VEXAIoT: Autonomous IoT Vulnerability EXploitation using AI Agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-1418982028.md",
+      "title": "B-spline Policy: Accelerating Manipulation Policies via B-spline Action Representations",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-5a00d91aa4.md",
+      "title": "Forbidding anticomplete planar minors: Induced Erd\u0151s--P\u00f3sa property and Maximum Independent Set in QP",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-97b03c7f70.md",
+      "title": "Deep Gaussian Processes on Directed Acyclic Graphs",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-67f2682b71.md",
+      "title": "Semantic Pareto-DQN: A Multi-Objective Reinforcement Learning Framework for Financial Anomaly Detection",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-c6c290f444.md",
+      "title": "Designing for Human-Agent Alignment: Understanding what humans want from their agents",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-db9a061130.md",
+      "title": "Applying the Persona of User's Family Member and the Doctor to the Conversational Agents for Healthcare",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7a79d344f9.md",
+      "title": "Using Conversational Agents To Support Learning By Teaching",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-02ad202000.md",
+      "title": "Mix-CPT: A Domain Adaptation Framework via Decoupling Knowledge Learning and Format Alignment",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-de7e68e81e.md",
+      "title": "Category Aware Explainable Conversational Recommendation",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-10a5828e18.md",
+      "title": "Identifying and characterizing extragalactic circum-CBC exoplanets with future gravitational-wave detectors",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-b5e0898e56.md",
+      "title": "Dependency Dialogue Acts -- Annotation Scheme and Case Study",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-d6b880a36d.md",
+      "title": "A Methodology for Identifying Evaluation Items for Practical Dialogue Systems Based on Business-Dialogue System Alignmen",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-97ed003cc5.md",
+      "title": "Memory-augmented Dialogue Management for Task-oriented Dialogue Systems",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-6d40b99f9d.md",
+      "title": "SimpleDS: A Simple Deep Reinforcement Learning Dialogue System",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-a048e9d226.md",
+      "title": "Evaluate On-the-job Learning Dialogue Systems and a Case Study for Natural Language Understanding",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-509deeb6eb.md",
+      "title": "Set the Clock: Temporal Alignment of Pretrained Language Models",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-acb7d4f995.md",
+      "title": "Diffeomorphic Temporal Alignment Nets for Time-series Joint Alignment and Averaging",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-9b5d20ab2f.md",
+      "title": "Deliberative Technology for Alignment",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-f5f714c422.md",
+      "title": "PHINN-EEG: Topological Time-Series Analysis of Dream-State EEG -- Dynamic Betti Curves for Dream Content Classification ",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-7d4d94a523.md",
+      "title": "Impact of Benign Connectivity Variations on Intrusion Detection for Encrypted OPC UA Traffic in Industrial Private 5G Ne",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-ab1ce9ed97.md",
+      "title": "HD 148797: A bright F-type star with two moderate-period low-density sub-Jovian planets. Compact multi-planet architectu",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-0ece50cf15.md",
+      "title": "Local Determinacy of Quantum Master Equations and a Mechanical Interpretation of the Multi-Mode Jaynes-Cummings and Cent",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-aaabb60297.md",
+      "title": "Revisiting Euler-Angle Regression with Kolmogorov-Arnold Networks",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-6a2421b298.md",
+      "title": "Linear Temporal Logic for Hybrid Dynamical Systems: Characterizations and Sufficient Conditions",
+      "category": "research-harvest",
+      "tags": [
+        "memory",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    }
+  ]
+}

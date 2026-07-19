@@ -1,0 +1,7 @@
+[S] turn0 ttft=7.81s prompt_eval=4228 recall=OK
+[S] turn1 ttft=7.47s prompt_eval=4313 recall=OK
+[S] turn2 ttft=7.58s prompt_eval=4397 recall=OK
+[U] turn0 ttft=7.57s prompt_eval=4232 recall=OK
+[U] turn1 ttft=7.56s prompt_eval=4310 recall=OK
+[U] turn2 ttft=7.48s prompt_eval=4393 recall=OK
+CACHE_AB system-placement ttft(turn2+)=[7.47, 7.58] recall=3/3 | user-placement ttft(turn2+)=[7.56, 7.48] recall=3/3

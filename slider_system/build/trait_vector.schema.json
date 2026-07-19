@@ -1,0 +1,339 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Rem Trait Vector",
+  "description": "Personality-slider trait vector for the Rem slider system. warmth and flirtiness are SHARED: defined once (canonically) and referenced by superintelligent_ai, not stored there.",
+  "type": "object",
+  "required": [
+    "preset_id",
+    "schema_version",
+    "base_persona_ref",
+    "families",
+    "sampler_overrides",
+    "created",
+    "compiler_version"
+  ],
+  "properties": {
+    "preset_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "base_persona_ref": {
+      "type": "string"
+    },
+    "compiler_version": {
+      "type": "string"
+    },
+    "created": {
+      "type": [
+        "string",
+        "number"
+      ]
+    },
+    "sampler_overrides": {
+      "type": "object"
+    },
+    "families": {
+      "type": "object",
+      "required": [
+        "rem_canon",
+        "mekahime_flavor",
+        "superintelligent_ai"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "rem_canon": {
+          "type": "object",
+          "required": [
+            "openness",
+            "conscientiousness",
+            "extraversion",
+            "agreeableness",
+            "neuroticism",
+            "warmth",
+            "devotion",
+            "playfulness",
+            "sass",
+            "assertiveness",
+            "curiosity",
+            "diligence",
+            "emotional_volatility",
+            "self_sacrifice",
+            "jealousy",
+            "self_worth",
+            "tenderness",
+            "shyness"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "openness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "conscientiousness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "extraversion": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "agreeableness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "neuroticism": {
+              "type": "object",
+              "properties": {
+                "surface": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10
+                },
+                "peak": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10
+                }
+              },
+              "required": [
+                "surface",
+                "peak"
+              ],
+              "additionalProperties": false
+            },
+            "warmth": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "devotion": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "playfulness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "sass": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "assertiveness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "curiosity": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "diligence": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "emotional_volatility": {
+              "type": "object",
+              "properties": {
+                "surface": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10
+                },
+                "peak": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10
+                }
+              },
+              "required": [
+                "surface",
+                "peak"
+              ],
+              "additionalProperties": false
+            },
+            "self_sacrifice": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "jealousy": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "self_worth": {
+              "type": "object",
+              "properties": {
+                "base": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10
+                },
+                "growth": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "base",
+                "growth"
+              ],
+              "additionalProperties": false
+            },
+            "tenderness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "shyness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            }
+          }
+        },
+        "mekahime_flavor": {
+          "type": "object",
+          "required": [
+            "savagery",
+            "teasing_frequency",
+            "whiplash_volatility",
+            "flirtiness",
+            "dominance",
+            "crudeness",
+            "clinginess"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "savagery": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "teasing_frequency": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "whiplash_volatility": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "flirtiness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "dominance": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "crudeness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "clinginess": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            }
+          }
+        },
+        "superintelligent_ai": {
+          "type": "object",
+          "required": [
+            "confidence",
+            "arrogance",
+            "playful_smugness",
+            "wit_banter",
+            "protectiveness",
+            "intellectual_dominance",
+            "autonomy",
+            "transparency",
+            "condescension",
+            "controllingness",
+            "pushback_spine",
+            "encouragement"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "confidence": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "arrogance": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "playful_smugness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "wit_banter": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "protectiveness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "intellectual_dominance": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "autonomy": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "transparency": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "condescension": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "controllingness": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "pushback_spine": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            "encouragement": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

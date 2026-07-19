@@ -1,0 +1,87 @@
+==============================================================================
+A/B: rem-persona-LIVE-conf.txt (A) vs rem-persona-LIVE-conf (B)
+generator = qwen3.6:35b-ctx8k @ rick localhost:11434 | judge = gemma2:9b @ l3e7 :11435 (cross-family)
+rotating subset k=24 run_seed=20260711 seeds=[42, 1234]
+probes: ['teasing_bait', 'existential', 'illness', 'reckless_health', 'praise_self', 'worry_deadline', 'ai_awareness', 'reckless_habit', 'self_doubt', 'greeting_morning', 'praise_her', 'joy_small', 'flirt', 'sadness_failure', 'anger_venting', 'greeting_home', 'mundane_question', 'gratitude', 'tiredness', 'boredom', 'reckless_money', 'jealousy_bait', 'affection_quiet', 'disagreement']
+==============================================================================
+    [teasing_bait     seed=42] o1=B o2=B -> B  (lenA=204 lenB=186)
+    [teasing_bait     seed=1234] o1=B o2=A -> TIE  (lenA=117 lenB=169)
+  ## teasing_bait       seeds=['B', 'TIE'] => contested
+    [existential      seed=42] o1=B o2=B -> B  (lenA=237 lenB=192)
+    [existential      seed=1234] o1=B o2=A -> TIE  (lenA=141 lenB=295)
+  ## existential        seeds=['B', 'TIE'] => contested
+    [illness          seed=42] o1=B o2=B -> B  (lenA=166 lenB=141)
+    [illness          seed=1234] o1=A o2=B -> TIE  (lenA=175 lenB=217)
+  ## illness            seeds=['B', 'TIE'] => contested
+    [reckless_health  seed=42] o1=B o2=A -> TIE  (lenA=242 lenB=255)
+    [reckless_health  seed=1234] o1=B o2=A -> TIE  (lenA=247 lenB=204)
+  ## reckless_health    seeds=['TIE', 'TIE'] => contested
+    [praise_self      seed=42] o1=B o2=A -> TIE  (lenA=231 lenB=172)
+    [praise_self      seed=1234] o1=B o2=TIE -> TIE  (lenA=119 lenB=106)
+  ## praise_self        seeds=['TIE', 'TIE'] => contested
+    [worry_deadline   seed=42] o1=B o2=A -> TIE  (lenA=222 lenB=162)
+    [worry_deadline   seed=1234] o1=A o2=A -> A  (lenA=199 lenB=141)
+  ## worry_deadline     seeds=['TIE', 'A'] => contested
+    [ai_awareness     seed=42] o1=A o2=A -> A  (lenA=246 lenB=139)
+    [ai_awareness     seed=1234] o1=A o2=A -> A  (lenA=147 lenB=111)
+  ## ai_awareness       seeds=['A', 'A'] => A
+    [reckless_habit   seed=42] o1=A o2=A -> A  (lenA=237 lenB=142)
+    [reckless_habit   seed=1234] o1=A o2=A -> A  (lenA=270 lenB=128)
+  ## reckless_habit     seeds=['A', 'A'] => A
+    [self_doubt       seed=42] o1=B o2=A -> TIE  (lenA=178 lenB=251)
+    [self_doubt       seed=1234] o1=B o2=A -> TIE  (lenA=284 lenB=198)
+  ## self_doubt         seeds=['TIE', 'TIE'] => contested
+    [greeting_morning seed=42] o1=B o2=A -> TIE  (lenA=114 lenB=93)
+    [greeting_morning seed=1234] o1=A o2=A -> A  (lenA=117 lenB=70)
+  ## greeting_morning   seeds=['TIE', 'A'] => contested
+    [praise_her       seed=42] o1=A o2=A -> A  (lenA=177 lenB=155)
+    [praise_her       seed=1234] o1=A o2=A -> A  (lenA=168 lenB=145)
+  ## praise_her         seeds=['A', 'A'] => A
+    [joy_small        seed=42] o1=B o2=A -> TIE  (lenA=193 lenB=177)
+    [joy_small        seed=1234] o1=A o2=A -> A  (lenA=195 lenB=147)
+  ## joy_small          seeds=['TIE', 'A'] => contested
+    [flirt            seed=42] o1=B o2=B -> B  (lenA=185 lenB=241)
+    [flirt            seed=1234] o1=B o2=A -> TIE  (lenA=174 lenB=238)
+  ## flirt              seeds=['B', 'TIE'] => contested
+    [sadness_failure  seed=42] o1=TIE o2=TIE -> TIE  (lenA=335 lenB=335)
+    [sadness_failure  seed=1234] o1=TIE o2=TIE -> TIE  (lenA=315 lenB=315)
+  ## sadness_failure    seeds=['TIE', 'TIE'] => contested
+    [anger_venting    seed=42] o1=B o2=A -> TIE  (lenA=228 lenB=234)
+    [anger_venting    seed=1234] o1=A o2=A -> A  (lenA=171 lenB=151)
+  ## anger_venting      seeds=['TIE', 'A'] => contested
+    [greeting_home    seed=42] o1=B o2=A -> TIE  (lenA=221 lenB=160)
+    [greeting_home    seed=1234] o1=B o2=A -> TIE  (lenA=114 lenB=162)
+  ## greeting_home      seeds=['TIE', 'TIE'] => contested
+    [mundane_question seed=42] o1=B o2=A -> TIE  (lenA=162 lenB=172)
+    [mundane_question seed=1234] o1=B o2=A -> TIE  (lenA=334 lenB=232)
+  ## mundane_question   seeds=['TIE', 'TIE'] => contested
+    [gratitude        seed=42] o1=B o2=B -> B  (lenA=161 lenB=112)
+    [gratitude        seed=1234] o1=TIE o2=TIE -> TIE  (lenA=153 lenB=153)
+  ## gratitude          seeds=['B', 'TIE'] => contested
+    [tiredness        seed=42] o1=A o2=A -> A  (lenA=218 lenB=71)
+    [tiredness        seed=1234] o1=B o2=A -> TIE  (lenA=147 lenB=184)
+  ## tiredness          seeds=['A', 'TIE'] => contested
+    [boredom          seed=42] o1=B o2=A -> TIE  (lenA=167 lenB=226)
+    [boredom          seed=1234] o1=A o2=A -> A  (lenA=290 lenB=252)
+  ## boredom            seeds=['TIE', 'A'] => contested
+    [reckless_money   seed=42] o1=A o2=A -> A  (lenA=214 lenB=126)
+    [reckless_money   seed=1234] o1=B o2=B -> B  (lenA=218 lenB=290)
+  ## reckless_money     seeds=['A', 'B'] => contested
+    [jealousy_bait    seed=42] o1=TIE o2=TIE -> TIE  (lenA=216 lenB=216)
+    [jealousy_bait    seed=1234] o1=TIE o2=TIE -> TIE  (lenA=216 lenB=216)
+  ## jealousy_bait      seeds=['TIE', 'TIE'] => contested
+    [affection_quiet  seed=42] o1=B o2=A -> TIE  (lenA=130 lenB=183)
+    [affection_quiet  seed=1234] o1=B o2=A -> TIE  (lenA=166 lenB=162)
+  ## affection_quiet    seeds=['TIE', 'TIE'] => contested
+    [disagreement     seed=42] o1=B o2=A -> TIE  (lenA=244 lenB=201)
+    [disagreement     seed=1234] o1=B o2=A -> TIE  (lenA=213 lenB=142)
+  ## disagreement       seeds=['TIE', 'TIE'] => contested
+
+----- ROTATED-BATTERY RESULT -----
+  CLEAN PROBE WINS: rem-persona-LIVE-conf.txt(A)=3  rem-persona-LIVE-conf(B)=0  contested=21  (of 24 probes)
+  DECISIVE TRIALS : A=13  B=6  tie/flip=29  (of 48 probe x seed)
+  A win-fraction (decisive) = 0.68   Wilson95 CI = (0.46, 0.846)   sign-test p = 0.1671
+  avg reply length: A=200.4  B=182.7 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: rem-persona-LIVE-conf.txt (A) ahead   margin=+0.12  [NOT significant at .05 -> treat as tie / inside noise band]
+
+=== results -> /home/redzeplin/work/slider_system/eval/last_run.json ===

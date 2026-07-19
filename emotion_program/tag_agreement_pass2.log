@@ -1,0 +1,7 @@
+validating 115 pass-1 mismatches...
+  20/115 actual-ok 3/20 control-ok 4/20
+  40/115 actual-ok 5/40 control-ok 8/40
+  60/115 actual-ok 14/60 control-ok 11/60
+  80/115 actual-ok 20/80 control-ok 16/80
+  100/115 actual-ok 31/100 control-ok 19/100
+PASS2 actual=0.33 control=0.2 confirmed_bad=77 -> /home/redzeplin/work/emotion_program/tag_agreement_pass2.json

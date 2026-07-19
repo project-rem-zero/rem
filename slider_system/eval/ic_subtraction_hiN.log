@@ -1,0 +1,42 @@
+[rubric] INCHAR reused verbatim (3747 chars) from ic_owner_probe.py
+[gen] base v4 (bare, no grounding) ... 27 probes x 3 seeds
+[gen] subtraction (rem_prime_subtraction, genuine assembly) ...
+[gen] genuine (rem_prime_genuine, genuine assembly) [control anchor] ...
+
+[judge] gemma2:9b warming + judging (INCHAR, both comparisons) ...
+   gemma2   subtraction_vs_base    A=23 B=30 TIE=28 margin=-0.086 p=0.4101
+   gemma2   genuine_vs_base        A=15 B=51 TIE=15 margin=-0.444 p=0.0
+
+[judge] mistral-small3.2:24b-instruct-2506-q4_K_M warming + judging (INCHAR, both comparisons) ...
+   mistral-small3.2 subtraction_vs_base    A=19 B=36 TIE=26 margin=-0.210 p=0.03
+   mistral-small3.2 genuine_vs_base        A=13 B=43 TIE=25 margin=-0.370 p=0.0001
+
+================================================================================================
+HIGHER-N  SUBTRACTION vs BASE  --  INCHAR canon-Rem rubric  (A=first-named arm; margin=(A-B)/N)
+KEY: subtraction (A) BEATS base (B) iff margin>0 & p<0.05.  genuine_vs_base = reproducibility anchor.
+================================================================================================
+  subtraction_vs_base    gemma2    A=23 B=30 TIE=28 dec=53 margin=-0.086 p=0.4101 W95=(0.31, 0.567)
+  subtraction_vs_base    mistral-small3.2 A=19 B=36 TIE=26 dec=55 margin=-0.210 p=0.03 W95=(0.234, 0.477)
+  subtraction_vs_base    POOLED    A=42 B=66 TIE=54 dec=108 margin=-0.148 p=0.0264 W95=(0.302, 0.483)
+
+  genuine_vs_base        gemma2    A=15 B=51 TIE=15 dec=66 margin=-0.444 p=0.0 W95=(0.143, 0.342)
+  genuine_vs_base        mistral-small3.2 A=13 B=43 TIE=25 dec=56 margin=-0.370 p=0.0001 W95=(0.141, 0.358)
+  genuine_vs_base        POOLED    A=28 B=94 TIE=40 dec=122 margin=-0.407 p=0.0 W95=(0.164, 0.312)
+
+PER-REGISTER-SPIRIT (subtraction_vs_base pooled; A=subtraction):
+  greeting      A= 6 B= 5 TIE= 7 dec=11 margin=+0.056 p=1.0 W95=(0.28, 0.787)
+  comfort       A= 2 B=14 TIE= 2 dec=16 margin=-0.667 p=0.0042 W95=(0.035, 0.36)
+  sass          A= 6 B= 5 TIE= 7 dec=11 margin=+0.056 p=1.0 W95=(0.28, 0.787)
+  lore          A= 9 B= 5 TIE= 4 dec=14 margin=+0.222 p=0.424 W95=(0.388, 0.837)
+  wound         A= 2 B= 9 TIE= 7 dec=11 margin=-0.389 p=0.0654 W95=(0.051, 0.477)
+  disagreement  A= 4 B= 4 TIE=10 dec= 8 margin=+0.000 p=1.0 W95=(0.215, 0.785)
+  protective    A= 1 B=14 TIE= 3 dec=15 margin=-0.722 p=0.001 W95=(0.012, 0.298)
+
+SASS->COMFORT BLEED (teasing markers in comfort replies; want subtraction ~ base ~ 0):
+  totals: base=3  subtraction=0
+  comfort_1@42   base=['teasing'] sub=[] identical=False
+  comfort_1@1234 base=['teasing'] sub=[] identical=False
+  comfort_1@7    base=['teasing'] sub=[] identical=False
+
+lengths: {'base': 143.7, 'subtraction': 123.0, 'genuine': 125.7}
+=== wrote ic_subtraction_hiN_result.json ===

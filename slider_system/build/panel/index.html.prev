@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rem Slider Panel v2 (staging)</title>
+<style>
+  :root { --bg:#12131a; --panel:#1c1e2a; --ink:#e8e8f0; --accent:#6ea8ff; --warn:#ffb454; --ok:#7bd88f; --dim:#8a8fa8; }
+  body { background:var(--bg); color:var(--ink); font-family:system-ui,Segoe UI,Arial,sans-serif; margin:0; padding:20px; }
+  h1 { margin:0 0 4px; font-size:20px; }
+  .sub { color:#9aa; font-size:13px; margin-bottom:14px; }
+  .staging { color:var(--warn); font-weight:600; }
+  section { margin-bottom:18px; }
+  h2.tier { font-size:14px; color:var(--accent); margin:0 0 8px; text-transform:uppercase; letter-spacing:.04em; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+  .card { background:var(--panel); border:1px solid #2a2d3f; border-radius:10px; padding:10px 12px; cursor:pointer; }
+  .card:hover { border-color:var(--accent); }
+  .card b { display:block; font-size:13px; }
+  .card small { color:var(--dim); font-size:11px; }
+  .simple { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; }
+  .dial { background:var(--panel); border:1px solid #2a2d3f; border-radius:10px; padding:10px 12px; }
+  .dial .name { font-size:13px; margin-bottom:6px; }
+  .seg { display:flex; gap:0; border:1px solid #33364a; border-radius:8px; overflow:hidden; }
+  .seg button { flex:1; background:transparent; color:var(--ink); border:none; padding:6px 0; cursor:pointer; font-size:12px; }
+  .seg button.on { background:var(--accent); color:#08122a; font-weight:600; }
+  .dial .caption { color:var(--dim); font-size:11px; margin-top:7px; line-height:1.4; }
+  details.fam { background:var(--panel); border:1px solid #2a2d3f; border-radius:10px; padding:6px 12px; margin-bottom:10px; }
+  details.fam > summary { font-size:14px; color:var(--accent); cursor:pointer; padding:6px 0; }
+  details.core { border:1px solid #2a2d3f; border-radius:8px; padding:4px 10px; margin:8px 0; background:#171926; }
+  details.core > summary { font-size:13px; cursor:pointer; padding:4px 0; }
+  .facetrow { margin:7px 0; font-size:12px; }
+  .facetrow label { display:flex; justify-content:space-between; margin-bottom:2px; }
+  .facetrow .eff { color:var(--ok); font-variant-numeric:tabular-nums; }
+  .facetrow .devval { color:var(--accent); }
+  input[type=range] { width:100%; accent-color:var(--accent); }
+  .pinned { color:var(--warn); font-size:11px; }
+  /* WHAT TO EXPECT readout */
+  #expect { background:var(--panel); border:1px solid #2a2d3f; border-radius:10px; padding:12px 14px; }
+  .meters { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px 16px; margin:4px 0 12px; }
+  .meter .mlabel { display:flex; justify-content:space-between; font-size:12px; margin-bottom:3px; }
+  .meter .mband { font-weight:600; font-variant-numeric:tabular-nums; }
+  .bar { height:8px; border-radius:5px; background:#0e0f15; overflow:hidden; }
+  .bar > span { display:block; height:100%; border-radius:5px; }
+  .band-Low  .mband { color:var(--dim); }   .band-Low  > span { background:var(--dim); }
+  .band-Med  .mband { color:var(--accent); } .band-Med  > span { background:var(--accent); }
+  .band-High .mband { color:var(--ok); }     .band-High > span { background:var(--ok); }
+  .meter .blurb { color:var(--dim); font-size:11px; margin-top:3px; line-height:1.35; }
+  #expectSummary { font-size:13px; line-height:1.55; margin:6px 0 4px; }
+  #expectNearest { font-size:12px; color:var(--dim); border-top:1px solid #2a2d3f; padding-top:8px; margin-top:10px; line-height:1.5; }
+  #expectNearest b { color:var(--ink); }
+  #expectNearest .line { color:var(--ink); font-style:italic; }
+  .toolbar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:8px 0 14px; }
+  select, button, input[type=text] { background:var(--panel); color:var(--ink); border:1px solid #33364a; border-radius:6px; padding:6px 10px; font-size:13px; }
+  button.primary { background:var(--accent); color:#08122a; border:none; font-weight:600; cursor:pointer; }
+  #coherence { font-size:12px; margin:6px 0; }
+  #coherence .warn { color:var(--warn); }
+  #coherence .clean { color:var(--ok); }
+  #preview { background:var(--panel); border:1px solid #2a2d3f; border-radius:10px; padding:12px 14px; }
+  #personaText { white-space:pre-wrap; font-family:ui-monospace,Consolas,monospace; font-size:12px; background:#0e0f15; padding:10px; border-radius:8px; max-height:460px; overflow:auto; }
+  .hash { font-family:ui-monospace,monospace; color:var(--accent); font-size:12px; word-break:break-all; }
+  .fired { color:var(--warn); font-size:12px; }
+</style>
+</head>
+<body>
+  <h1>Rem Personality Slider Panel <span style="font-size:13px;color:var(--dim)">v2</span></h1>
+  <div class="sub"><span class="staging">STAGING ONLY</span> &mdash; compiles to <code>staged_out/</code>, logs to the registry. Live apply is intentionally disabled.</div>
+
+  <!-- TIER 0 -->
+  <section>
+    <h2 class="tier">Tier 0 &mdash; Presets (the front door)</h2>
+    <div class="cards" id="presetCards"></div>
+  </section>
+
+  <!-- TIER 1 -->
+  <section>
+    <h2 class="tier">Tier 1 &mdash; Simple (6 dials)</h2>
+    <div class="simple" id="simpleDials"></div>
+  </section>
+
+  <!-- WHAT TO EXPECT (live) -->
+  <section id="expect">
+    <h2 class="tier" style="margin-bottom:8px">What to expect <span style="font-size:11px;color:var(--dim);text-transform:none;letter-spacing:0">&mdash; updates live as you move the 6 dials above</span></h2>
+    <div class="meters" id="expectMeters"></div>
+    <div id="expectSummary"></div>
+    <div id="expectNearest"></div>
+  </section>
+
+  <!-- TIER 2 -->
+  <section>
+    <details id="advanced">
+      <summary style="cursor:pointer;color:var(--accent);font-size:14px">Tier 2 &mdash; Advanced (all 9 dials + facet deviations)</summary>
+      <div id="advBody" style="margin-top:10px"></div>
+    </details>
+  </section>
+
+  <div id="coherence"></div>
+
+  <div class="toolbar">
+    <input type="text" id="presetId" placeholder="preset_id" size="16" />
+    <label style="font-size:12px;color:var(--dim)"><input type="checkbox" id="mutexChk" /> mutex (auto-lower opposites)</label>
+    <label style="font-size:12px;color:var(--dim)"><input type="checkbox" id="saveChk" /> save preset on compile</label>
+    <button id="compileBtn" class="primary">Compile &amp; Preview</button>
+  </div>
+
+  <section id="preview" style="display:none">
+    <h2 style="margin-top:0">Compiled persona preview</h2>
+    <div>preset: <b id="pvId"></b> &nbsp; schema: <span id="pvSchema"></span> &nbsp; hash: <span class="hash" id="pvHash"></span></div>
+    <div class="fired" id="pvFired"></div>
+    <div id="pvCoh" style="font-size:12px;margin:4px 0"></div>
+    <div style="margin:8px 0; font-size:12px; color:#9aa">sampler: <span id="pvSampler"></span> &nbsp; ~tokens: <span id="pvTok"></span></div>
+    <div id="personaText"></div>
+  </section>
+
+<script>
+let CORES=null;                 // /cores metadata
+let WTE=null;                   // /what_to_expect captions
+let coreVals={};                // {coreId:int}
+let deviations={};              // {facet:int | {surface_delta,peak_delta} | {base_delta,growth}}
+let META={preset_id:"custom", base_persona_ref:"rem_identity_base_v1",
+          created:new Date().toISOString(), sampler_overrides:{}};
+
+function el(tag,attrs={},...kids){const e=document.createElement(tag);for(const k in attrs){if(k==='html')e.innerHTML=attrs[k];else if(k==='on')Object.entries(attrs[k]).forEach(([ev,fn])=>e.addEventListener(ev,fn));else e.setAttribute(k,attrs[k]);}kids.forEach(c=>e.append(c));return e;}
+function clamp(v){return Math.max(0,Math.min(10,Math.round(v)));}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function curveDefault(curve,macro){
+  switch(curve.kind){
+    case 'linear': return clamp(macro);
+    case 'inverse': return clamp(10-macro);
+    case 'pinned_low': return 1;
+    case 'tail': return clamp(Math.max(0,macro-7)*2);
+    case 'partial': return clamp(Math.round((curve.param||0)*macro));
+    default: return clamp(macro);
+  }
+}
+
+function facetByName(name){
+  for(const fam of CORES.family_order)
+    for(const core of CORES.families[fam].cores)
+      for(const f of core.facets) if(f.name===name) return {core, facet:f};
+  return null;
+}
+
+function effInt(facet, coreVal, dev){ return clamp(curveDefault(facet.curve, coreVal) + (dev||0)); }
+
+// ---------- Tier 0 ----------
+async function loadPresetCards(){
+  const j=await (await fetch('/presets')).json();
+  const box=document.getElementById('presetCards'); box.innerHTML='';
+  j.presets.forEach(p=>{
+    box.append(el('div',{class:'card',on:{click:()=>loadPreset(p)}},
+      el('b',{},p), el('small',{},'load')));
+  });
+}
+
+async function loadPreset(id){
+  const v=await (await fetch('/preset?id='+encodeURIComponent(id))).json();
+  META={preset_id:v.preset_id, base_persona_ref:v.base_persona_ref||META.base_persona_ref,
+        created:v.created||META.created, sampler_overrides:v.sampler_overrides||{}};
+  document.getElementById('presetId').value=v.preset_id;
+  document.getElementById('mutexChk').checked=!!v.mutex;
+  if(v.schema_version==='2.0.0'){
+    coreVals={}; CORES.core_order.forEach(c=>coreVals[c]=v.cores[c].value);
+    deviations=JSON.parse(JSON.stringify(v.facet_deviations||{}));
+  } else {
+    // v1 vector: infer cores from primary facets, no deviations shown
+    coreVals={}; deviations={};
+    CORES.core_order.forEach(c=>{
+      const core=findCore(c); const pf=core.primary_facet;
+      const fam=famOfSlider(v,pf); coreVals[c]=(fam&&typeof fam[pf]==='number')?fam[pf]:5;
+    });
+  }
+  renderAll();
+}
+function famOfSlider(v,slider){ for(const f in v.families) if(slider in v.families[f]) return v.families[f]; return null; }
+function findCore(id){ for(const fam of CORES.family_order) for(const c of CORES.families[fam].cores) if(c.id===id) return c; }
+
+// ---------- Tier 1 ----------
+function bandOf(v){ return v<=4?'Low':(v<=6?'Med':'High'); }
+// caption bands: Low 0-3 / Med 4-6 / High 7-10 (matches what_to_expect.yaml + /describe)
+function capBandKey(v){ return v<=3?'low':(v<=6?'med':'high'); }
+function renderSimple(){
+  const box=document.getElementById('simpleDials'); box.innerHTML='';
+  CORES.simple_cores.forEach(id=>{
+    const core=findCore(id);
+    const cur=bandOf(coreVals[id]);
+    const seg=el('div',{class:'seg'});
+    ['Low','Med','High'].forEach(b=>{
+      const btn=el('button',{class:(b===cur?'on':''),on:{click:()=>{coreVals[id]=CORES.band_midpoints[b]; renderAll();}}},b);
+      seg.append(btn);
+    });
+    const dial=el('div',{class:'dial'}, el('div',{class:'name'},core.label+' ('+coreVals[id]+')'), seg);
+    // per-dial caption from what_to_expect.yaml
+    const cap=(WTE&&WTE[id])?WTE[id][capBandKey(coreVals[id])]:'';
+    if(cap) dial.append(el('div',{class:'caption'},cap));
+    box.append(dial);
+  });
+}
+
+// ---------- WHAT TO EXPECT (live /describe) ----------
+const MET_ORDER=[['rem_likeness','Rem-likeness'],['ai_superiority','AI-superiority'],
+  ['warmth','Warmth'],['sass','Sass'],['playfulness','Playfulness'],
+  ['confidence','Confidence'],['devotion','Devotion']];
+let _descTimer=null;
+function scheduleDescribe(){ clearTimeout(_descTimer); _descTimer=setTimeout(runDescribe,180); }
+async function runDescribe(){
+  try{
+    const v=buildVector();
+    const r=await fetch('/describe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(v)});
+    if(!r.ok) return;
+    renderExpect(await r.json());
+  }catch(e){ /* non-fatal: leave last readout up */ }
+}
+function renderExpect(d){
+  const mbox=document.getElementById('expectMeters'); mbox.innerHTML='';
+  MET_ORDER.forEach(([key,label])=>{
+    const ax=d.axes&&d.axes[key]; if(!ax) return;
+    const pct=Math.round((ax.value/10)*100);
+    const m=el('div',{class:'meter band-'+ax.band});
+    m.append(el('div',{class:'mlabel'}, el('span',{},label), el('span',{class:'mband'},ax.band+' '+ax.value)));
+    const bar=el('div',{class:'bar'}); bar.append(el('span',{style:'width:'+pct+'%'}));
+    m.append(bar);
+    if(ax.blurb) m.append(el('div',{class:'blurb'},ax.blurb));
+    mbox.append(m);
+  });
+  document.getElementById('expectSummary').textContent=d.summary||'';
+  const nb=document.getElementById('expectNearest');
+  if(d.nearest_profile){
+    const np=d.nearest_profile;
+    let h='Closest profiled combo: <b>'+esc(np.name)+'</b>';
+    if(np.tagline) h+=' &mdash; '+esc(np.tagline);
+    if(np.standout_line) h+='<br>She&rsquo;d say: <span class="line">&ldquo;'+esc(np.standout_line)+'&rdquo;</span>';
+    nb.innerHTML=h;
+  } else {
+    nb.textContent='(no profiled combo has matched yet — the sweep is still running)';
+  }
+}
+
+// ---------- Tier 2 ----------
+function renderAdvanced(){
+  const box=document.getElementById('advBody'); box.innerHTML='';
+  CORES.family_order.forEach(fam=>{
+    const fd=el('details',{class:'fam',open:''});
+    fd.append(el('summary',{},CORES.families[fam].label));
+    CORES.families[fam].cores.forEach(core=>{
+      const cd=el('details',{class:'core'});
+      cd.append(el('summary',{html:'<b>'+core.label+'</b> = '+coreVals[core.id]+' &nbsp;<span style="color:var(--dim)">('+bandOf(coreVals[core.id])+')</span>'}));
+      // core value slider
+      const crow=el('div',{class:'facetrow'});
+      crow.append(el('label',{}, el('span',{},'core value'), el('span',{class:'devval'},String(coreVals[core.id]))));
+      const cinp=el('input',{type:'range',min:'0',max:'10',step:'1'}); cinp.value=coreVals[core.id];
+      cinp.addEventListener('input',()=>{coreVals[core.id]=parseInt(cinp.value,10); renderAll();});
+      crow.append(cinp); cd.append(crow);
+      // facet deviation sliders
+      core.facets.forEach(f=>{ cd.append(facetRow(core, f)); });
+      fd.append(cd);
+    });
+    box.append(fd);
+  });
+}
+
+function facetRow(core, f){
+  const wrap=el('div',{class:'facetrow'});
+  const macro=coreVals[core.id];
+  if(f.value_type==='two_value'){
+    wrap.append(el('div',{html:'<b>'+f.name+'</b> (surface / peak)'}));
+    ['surface','peak'].forEach(sub=>{
+      const dkey=sub+'_delta';
+      const cur=(deviations[f.name]&&deviations[f.name][dkey])||0;
+      const def=curveDefault(f.curve[sub], macro); const eff=clamp(def+cur);
+      const row=el('div',{});
+      row.append(el('label',{}, el('span',{},sub+' dev '), el('span',{}, el('span',{class:'devval'},(cur>=0?'+':'')+cur), document.createTextNode('  '), el('span',{class:'eff'},'eff '+eff))));
+      const inp=el('input',{type:'range',min:'-5',max:'5',step:'1'}); inp.value=cur;
+      inp.addEventListener('input',()=>{ setSub(f.name,dkey,parseInt(inp.value,10)); renderAll(); });
+      row.append(inp); wrap.append(row);
+    });
+  } else if(f.value_type==='self_worth'){
+    const cur=(deviations[f.name]&&deviations[f.name].base_delta)||0;
+    const growth=!!(deviations[f.name]&&deviations[f.name].growth);
+    const def=curveDefault(f.curve, macro); const eff=clamp(def+cur);
+    wrap.append(el('label',{}, el('span',{html:'<b>'+f.name+'</b> base dev'}), el('span',{}, el('span',{class:'devval'},(cur>=0?'+':'')+cur), document.createTextNode('  '), el('span',{class:'eff'},'eff '+eff))));
+    const inp=el('input',{type:'range',min:'-5',max:'5',step:'1'}); inp.value=cur;
+    inp.addEventListener('input',()=>{ setSub(f.name,'base_delta',parseInt(inp.value,10)); renderAll(); });
+    wrap.append(inp);
+    const g=el('label',{style:'color:var(--dim)'}); const chk=el('input',{type:'checkbox'}); chk.checked=growth;
+    chk.addEventListener('change',()=>{ setSub(f.name,'growth',chk.checked); });
+    g.append(chk, document.createTextNode(' growth (self-worth drifts up over time)')); wrap.append(g);
+  } else {
+    const cur=(typeof deviations[f.name]==='number')?deviations[f.name]:0;
+    const eff=effInt(f, macro, cur);
+    const pin=f.guardrail_pinned?' <span class="pinned">(guardrail: pinned low)</span>':'';
+    wrap.append(el('label',{}, el('span',{html:f.name+(f.is_primary?' <span style="color:var(--dim)">(primary)</span>':'')+pin},''),
+      el('span',{}, el('span',{class:'devval'},'vs dial default '+(cur>=0?'+':'')+cur), document.createTextNode('  '), el('span',{class:'eff'},'eff '+eff))));
+    const inp=el('input',{type:'range',min:'-5',max:'5',step:'1'}); inp.value=cur;
+    inp.addEventListener('input',()=>{ if(parseInt(inp.value,10)===0) delete deviations[f.name]; else deviations[f.name]=parseInt(inp.value,10); renderAll(); });
+    wrap.append(inp);
+  }
+  return wrap;
+}
+function setSub(facet,key,val){ if(!deviations[facet]||typeof deviations[facet]!=='object') deviations[facet]={}; deviations[facet][key]=val; }
+
+// ---------- coherence (live, client-side core-level) ----------
+function renderCoherence(){
+  const box=document.getElementById('coherence'); const warns=[];
+  const comp=coreVals['composure_diligence'], asrt=coreVals['assertiveness_dominance'];
+  if(comp>=7&&asrt>=7) warns.push('Composure/Diligence + Assertiveness/Dominance both high (shy/reserved vs bold) -- soft warning.');
+  if(warns.length) box.innerHTML='<span class="warn">&#9888; '+warns.join(' &nbsp; ')+'</span>';
+  else box.innerHTML='<span class="clean">&#10003; coherent (no core oppositions flagged)</span>';
+}
+
+function renderAll(){ renderSimple(); renderAdvanced(); renderCoherence(); scheduleDescribe(); }
+
+// ---------- compile ----------
+function buildVector(){
+  const v={ preset_id: document.getElementById('presetId').value||META.preset_id,
+    schema_version:"2.0.0", base_persona_ref:META.base_persona_ref,
+    compiler_version:"2.0.0", created:META.created, sampler_overrides:META.sampler_overrides||{},
+    cores:{}, facet_deviations:JSON.parse(JSON.stringify(deviations)) };
+  CORES.core_order.forEach(c=>v.cores[c]={value:coreVals[c]});
+  if(document.getElementById('mutexChk').checked) v.mutex=true;
+  return v;
+}
+async function compile(){
+  const v=buildVector();
+  if(document.getElementById('saveChk').checked) v._save=true;
+  const r=await fetch('/preset',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(v)});
+  const j=await r.json();
+  const box=document.getElementById('preview'); box.style.display='block';
+  if(!r.ok){ document.getElementById('personaText').textContent=JSON.stringify(j.detail||j,null,2); return; }
+  document.getElementById('pvId').textContent=j.preset_id;
+  document.getElementById('pvSchema').textContent=j.schema_version;
+  document.getElementById('pvHash').textContent=j.persona_hash;
+  document.getElementById('pvFired').textContent=j.conflicts_fired.length?('conflict rules fired: '+j.conflicts_fired.join(', ')):'no conflict rules fired';
+  document.getElementById('pvCoh').innerHTML=(j.coherence&&j.coherence.length)
+    ? '<span style="color:var(--warn)">coherence: '+j.coherence.map(c=>c.pair.join(' x ')+' ['+c.severity+']').join('; ')+'</span>'
+    : '<span style="color:var(--ok)">coherence: clean</span>';
+  document.getElementById('pvSampler').textContent=JSON.stringify(j.sampler_options);
+  document.getElementById('pvTok').textContent=j.persona_tokens_est;
+  document.getElementById('personaText').textContent=j.persona_prompt;
+  loadPresetCards();
+}
+document.getElementById('compileBtn').addEventListener('click',compile);
+
+(async function init(){
+  CORES=await (await fetch('/cores')).json();
+  try{ WTE=await (await fetch('/what_to_expect')).json(); }catch(e){ WTE={}; }
+  await loadPresetCards();
+  await loadPreset('rem_prime');
+})();
+</script>
+</body>
+</html>

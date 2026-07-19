@@ -1,0 +1,43 @@
+{
+ "baseline": [
+  5,
+  11
+ ],
+ "lexicon": [
+  10,
+  11
+ ],
+ "baseline_misses": [
+  [
+   "roswaal",
+   " tell me about rosewall and the mansion."
+  ],
+  [
+   "mabeast",
+   " you fought many maybeasts?"
+  ],
+  [
+   "petelgeuse",
+   " tell me about petaljuice and the witchcult."
+  ],
+  [
+   "witch cult",
+   " tell me about petaljuice and the witchcult."
+  ],
+  [
+   "emilia",
+   " do you miss ram and amelia?"
+  ],
+  [
+   "crusch",
+   " can you tell me about crush and wilhelm?"
+  ]
+ ],
+ "lexicon_misses": [
+  [
+   "ram",
+   " do you miss rem and emilia?"
+  ]
+ ],
+ "note": "synthetic-voice proxy (her TTS), indicative not final"
+}

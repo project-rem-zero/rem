@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rem Slider Panel (staging)</title>
+<style>
+  :root { --bg:#12131a; --panel:#1c1e2a; --ink:#e8e8f0; --accent:#6ea8ff; --warn:#ffb454; }
+  body { background:var(--bg); color:var(--ink); font-family:system-ui,Segoe UI,Arial,sans-serif; margin:0; padding:20px; }
+  h1 { margin:0 0 4px; font-size:20px; }
+  .sub { color:#9aa; font-size:13px; margin-bottom:14px; }
+  .staging { color:var(--warn); font-weight:600; }
+  .toolbar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:16px; }
+  select, button, input[type=text] { background:var(--panel); color:var(--ink); border:1px solid #33364a; border-radius:6px; padding:6px 10px; font-size:13px; }
+  button { cursor:pointer; }
+  button.primary { background:var(--accent); color:#08122a; border:none; font-weight:600; }
+  .families { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; }
+  .family { background:var(--panel); border:1px solid #2a2d3f; border-radius:10px; padding:12px 14px; }
+  .family h2 { font-size:15px; margin:0 0 2px; color:var(--accent); }
+  .family .fnote { font-size:12px; color:#8a8fa8; margin:0 0 10px; }
+  .row { margin:9px 0; }
+  .row label { display:flex; justify-content:space-between; font-size:13px; margin-bottom:2px; }
+  .row .val { color:var(--accent); font-variant-numeric:tabular-nums; }
+  input[type=range] { width:100%; accent-color:var(--accent); }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .pair .lbl { font-size:11px; color:#9aa; }
+  .growth { font-size:12px; color:#9aa; display:flex; align-items:center; gap:6px; margin-top:4px; }
+  .shared-note { font-size:12px; color:var(--warn); margin-top:8px; }
+  #preview { margin-top:18px; background:var(--panel); border:1px solid #2a2d3f; border-radius:10px; padding:12px 14px; }
+  #personaText { white-space:pre-wrap; font-family:ui-monospace,Consolas,monospace; font-size:12px; background:#0e0f15; padding:10px; border-radius:8px; max-height:420px; overflow:auto; }
+  .hash { font-family:ui-monospace,monospace; color:var(--accent); font-size:12px; word-break:break-all; }
+  .fired { color:var(--warn); font-size:12px; }
+</style>
+</head>
+<body>
+  <h1>Rem Personality Slider Panel</h1>
+  <div class="sub"><span class="staging">STAGING ONLY</span> &mdash; compiles to <code>staged_out/</code>, logs to the registry. Live apply is intentionally disabled.</div>
+
+  <div class="toolbar">
+    <label>Preset:</label>
+    <select id="presetSelect"></select>
+    <button id="loadBtn">Load</button>
+    <input type="text" id="presetId" placeholder="preset_id" size="16" />
+    <label class="growth"><input type="checkbox" id="saveChk" /> save preset on compile</label>
+    <button id="compileBtn" class="primary">Compile &amp; Preview</button>
+  </div>
+
+  <div class="families" id="families"></div>
+
+  <div id="preview" style="display:none">
+    <h2 style="margin-top:0">Compiled persona preview</h2>
+    <div>preset: <b id="pvId"></b> &nbsp; hash: <span class="hash" id="pvHash"></span></div>
+    <div class="fired" id="pvFired"></div>
+    <div style="margin:8px 0; font-size:12px; color:#9aa">sampler: <span id="pvSampler"></span></div>
+    <div id="personaText"></div>
+  </div>
+
+<script>
+const SHARED_NOTE = {
+  superintelligent_ai: "warmth &amp; flirtiness for this family are the SHARED sliders (set under Rem-canon / Mekahime) &mdash; not duplicated here."
+};
+const FAMILY_TITLES = {
+  rem_canon: "Family A &mdash; REM-CANON CORE",
+  mekahime_flavor: "Family B &mdash; MEKAHIME FLAVOR",
+  superintelligent_ai: "Family C &mdash; SUPERINTELLIGENT-AI NATURE"
+};
+const FAMILY_NOTES = {
+  rem_canon: "Who she fundamentally is (faithful to the dub). warmth is canonical here.",
+  mekahime_flavor: "The tsundere/sassy spice overlay. flirtiness is canonical here.",
+  superintelligent_ai: "Halo-1 Cortana + Joi: confident, devoted, never controlling."
+};
+let SCHEMA = null;
+let CURRENT = null;   // current loaded vector (holds meta fields we don't slider)
+
+function el(tag, attrs={}, ...kids){ const e=document.createElement(tag); for(const k in attrs){ if(k==='html') e.innerHTML=attrs[k]; else e.setAttribute(k,attrs[k]); } kids.forEach(c=>e.append(c)); return e; }
+
+function sliderRow(name, value){
+  const row = el('div',{class:'row'});
+  const lab = el('label',{});
+  lab.append(el('span',{html:name}));
+  const valSpan = el('span',{class:'val'}); valSpan.textContent=value;
+  lab.append(valSpan);
+  const inp = el('input',{type:'range',min:'0',max:'10',step:'1'});
+  inp.value=value; inp.dataset.slider=name;
+  inp.addEventListener('input',()=>valSpan.textContent=inp.value);
+  row.append(lab,inp);
+  return row;
+}
+
+function twoValueRow(name, val){
+  const wrap = el('div',{class:'row'});
+  wrap.append(el('label',{html:'<b>'+name+'</b> (surface / peak)'}));
+  const pair = el('div',{class:'pair'});
+  ['surface','peak'].forEach(sub=>{
+    const box = el('div',{});
+    const l = el('div',{class:'lbl'}); l.textContent=sub+': ';
+    const v = el('span',{class:'val'}); v.textContent=val[sub]; l.append(v);
+    const inp = el('input',{type:'range',min:'0',max:'10',step:'1'});
+    inp.value=val[sub]; inp.dataset.slider=name; inp.dataset.sub=sub;
+    inp.addEventListener('input',()=>v.textContent=inp.value);
+    box.append(l,inp); pair.append(box);
+  });
+  wrap.append(pair);
+  return wrap;
+}
+
+function selfWorthRow(name, val){
+  const wrap = el('div',{class:'row'});
+  const lab = el('label',{});
+  lab.append(el('span',{html:'<b>'+name+'</b> (base)'}));
+  const v = el('span',{class:'val'}); v.textContent=val.base; lab.append(v);
+  const inp = el('input',{type:'range',min:'0',max:'10',step:'1'});
+  inp.value=val.base; inp.dataset.slider=name; inp.dataset.sub='base';
+  inp.addEventListener('input',()=>v.textContent=inp.value);
+  wrap.append(lab,inp);
+  const g = el('label',{class:'growth'});
+  const chk = el('input',{type:'checkbox'}); chk.checked=!!val.growth; chk.dataset.slider=name; chk.dataset.sub='growth';
+  g.append(chk, document.createTextNode(' growth (self-worth drifts up over time)'));
+  wrap.append(g);
+  return wrap;
+}
+
+function buildFamilies(vector){
+  const container = document.getElementById('families');
+  container.innerHTML='';
+  const famProps = SCHEMA.properties.families.properties;
+  for(const fam of ['rem_canon','mekahime_flavor','superintelligent_ai']){
+    const card = el('div',{class:'family'});
+    card.append(el('h2',{html:FAMILY_TITLES[fam]}));
+    card.append(el('p',{class:'fnote',html:FAMILY_NOTES[fam]}));
+    const props = famProps[fam].properties;
+    for(const slider of Object.keys(props)){
+      const val = vector.families[fam][slider];
+      const spec = props[slider];
+      if(spec.type==='integer'){ card.append(sliderRow(slider, val)); }
+      else if(spec.properties && spec.properties.surface){ card.append(twoValueRow(slider, val)); }
+      else if(spec.properties && spec.properties.base){ card.append(selfWorthRow(slider, val)); }
+    }
+    if(SHARED_NOTE[fam]) card.append(el('div',{class:'shared-note',html:SHARED_NOTE[fam]}));
+    container.append(card);
+  }
+}
+
+function collectVector(){
+  const v = JSON.parse(JSON.stringify(CURRENT));  // keep meta fields
+  v.preset_id = document.getElementById('presetId').value || v.preset_id;
+  document.querySelectorAll('input[type=range]').forEach(inp=>{
+    const s=inp.dataset.slider, sub=inp.dataset.sub;
+    // find which family owns this slider
+    for(const fam of Object.keys(v.families)){
+      if(s in v.families[fam]){
+        if(sub){ v.families[fam][s][sub]=parseInt(inp.value,10); }
+        else { v.families[fam][s]=parseInt(inp.value,10); }
+      }
+    }
+  });
+  document.querySelectorAll('input[type=checkbox][data-slider]').forEach(chk=>{
+    const s=chk.dataset.slider, sub=chk.dataset.sub;
+    for(const fam of Object.keys(v.families)){
+      if(s in v.families[fam] && typeof v.families[fam][s]==='object'){
+        v.families[fam][s][sub]=chk.checked;
+      }
+    }
+  });
+  return v;
+}
+
+async function loadPresetList(){
+  const r = await fetch('/presets'); const j = await r.json();
+  const sel = document.getElementById('presetSelect'); sel.innerHTML='';
+  j.presets.forEach(p=>{ const o=el('option',{}); o.value=p; o.textContent=p; sel.append(o); });
+}
+
+async function loadPreset(id){
+  const r = await fetch('/preset?id='+encodeURIComponent(id));
+  if(!r.ok){ alert('load failed'); return; }
+  CURRENT = await r.json();
+  document.getElementById('presetId').value = CURRENT.preset_id;
+  buildFamilies(CURRENT);
+}
+
+async function compile(){
+  const v = collectVector();
+  if(document.getElementById('saveChk').checked) v._save=true;
+  const r = await fetch('/preset',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(v)});
+  const j = await r.json();
+  const box = document.getElementById('preview'); box.style.display='block';
+  if(!r.ok){ document.getElementById('personaText').textContent = JSON.stringify(j.detail||j,null,2); return; }
+  document.getElementById('pvId').textContent = j.preset_id;
+  document.getElementById('pvHash').textContent = j.persona_hash;
+  document.getElementById('pvFired').textContent = j.conflicts_fired.length ? ('conflict rules fired: '+j.conflicts_fired.join(', ')) : 'no conflict rules fired';
+  document.getElementById('pvSampler').textContent = JSON.stringify(j.sampler_options);
+  document.getElementById('personaText').textContent = j.persona_prompt;
+  loadPresetList();
+}
+
+document.getElementById('loadBtn').addEventListener('click',()=>loadPreset(document.getElementById('presetSelect').value));
+document.getElementById('compileBtn').addEventListener('click',compile);
+
+(async function init(){
+  SCHEMA = await (await fetch('/schema')).json();
+  await loadPresetList();
+  const first = document.getElementById('presetSelect').value || 'rem_prime';
+  await loadPreset(first);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+==============================================================================
+CAPABILITY-RETENTION HARNESS  |  persona = rem_prime_subtle  |  gen = qwen3:14b @ rick
+arms=['A0', 'A1', 'A2'] seeds=[42, 1234]  families=['math', 'mcq', 'ifeval', 'code']
+==============================================================================
+
+--- ARM A0 ---
+  math    acc=0.933  (14/15)
+  mcq     acc=1.000  (12/12)
+  ifeval  acc=0.800  (8/10)
+  code    acc=0.625  (5/8)
+  OVERALL acc=0.867
+
+--- ARM A1 ---
+  math    acc=0.933  (14/15)
+  mcq     acc=1.000  (12/12)
+  ifeval  acc=0.800  (8/10)
+  code    acc=0.625  (5/8)
+  OVERALL acc=0.867
+
+--- ARM A2 ---
+  math    acc=0.933  (14/15)
+  mcq     acc=1.000  (12/12)
+  ifeval  acc=0.900  (9/10)
+  code    acc=0.375  (3/8)
+  OVERALL acc=0.844
+
+==============================================================================
+CAPABILITY-RETENTION RATIO  R = acc(A1)/acc(A0)
+==============================================================================
+  math    A0=0.933 A1=0.933  R=1.000
+  mcq     A0=1.000 A1=1.000  R=1.000
+  ifeval  A0=0.800 A1=0.800  R=1.000
+  code    A0=0.625 A1=0.625  R=1.000
+  AGG     A0=0.867 A1=0.867  R=1.000  (95% CI 0.925..1.079)
+
+  C-AXIS GATE: PASS  (need R_agg>=0.97 AND no family<0.93)
+
+  THINKING RECOVERY  A2 - A1 (accuracy points regained by thinking-ON):
+    math    A2-A1 = +0.000
+    mcq     A2-A1 = +0.000
+    ifeval  A2-A1 = +0.100
+    code    A2-A1 = -0.250
+    AGG     A2-A1 = -0.022
+
+=== results -> cw_out/C_subtle.json ===

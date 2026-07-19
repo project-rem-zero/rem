@@ -1,0 +1,13 @@
+group,metric,pp_p10,pp_p50,pp_p90,pp_p95,mw_p10,mw_p50,mw_p90,mw_p95,snap_threshold,snap_threshold_strict,direction
+ARM,jerk_rms,35.341,429.333,6339.18,11596.819,58.181,557.371,8642.624,22816.195,8642.624,22816.195,higher=snappier
+ARM,max_framedelta,0.039,0.31,2.478,3.165,0.045,0.386,2.916,4.445,2.916,4.445,higher=snappier
+ARM,sparc,-7.138,-2.852,-1.592,-1.563,-11.388,-3.241,-2.049,-1.626,-11.388,-39.48,lower(more_negative)=snappier
+ARM,ldlj_v,-16.724,-14.152,-11.457,-10.696,-18.503,-14.402,-12.695,-12.158,-18.503,-20.101,lower(more_negative)=snappier
+BODY,jerk_rms,63.542,460.458,4706.062,9630.725,83.744,962.871,8707.242,15253.529,8707.242,15253.529,higher=snappier
+BODY,max_framedelta,0.079,0.321,1.479,2.1,0.136,0.515,1.86,2.818,1.86,2.818,higher=snappier
+BODY,sparc,-5.727,-2.561,-1.778,-1.59,-6.841,-2.982,-2.162,-1.998,-6.841,-7.845,lower(more_negative)=snappier
+BODY,ldlj_v,-16.711,-13.667,-11.57,-11.18,-17.0,-14.158,-11.909,-11.656,-17.0,-18.228,lower(more_negative)=snappier
+HEAD,jerk_rms,139.85,1426.739,8611.64,17417.444,318.776,3957.884,18327.623,21047.267,18327.623,21047.267,higher=snappier
+HEAD,max_framedelta,0.13,1.06,3.082,4.26,0.42,1.809,4.266,5.738,4.266,5.738,higher=snappier
+HEAD,sparc,-5.361,-2.751,-1.796,-1.591,-6.268,-3.39,-2.131,-2.036,-6.268,-7.448,lower(more_negative)=snappier
+HEAD,ldlj_v,-16.804,-13.598,-11.542,-11.321,-17.089,-14.136,-12.245,-11.811,-17.089,-18.232,lower(more_negative)=snappier

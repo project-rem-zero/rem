@@ -1,0 +1,74 @@
+[
+ {
+  "label": "felix",
+  "hit": true,
+  "matched": "crusch, knight, healer",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "felix",
+  "hit": true,
+  "matched": "crusch, knight, healer",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "beatrice",
+  "hit": true,
+  "matched": "library, spirit, archive",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "roswaal-via-mishear",
+  "hit": true,
+  "matched": "roswaal, margrave, mansion",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "roswaal",
+  "hit": true,
+  "matched": "roswaal, margrave, mansion",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "crusch",
+  "hit": true,
+  "matched": "crusch, karsten",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "lugunica-via-mishear",
+  "hit": true,
+  "matched": "lugunica, dragon, kingdom",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "lugunica",
+  "hit": true,
+  "matched": "lugunica, dragon, kingdom",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "village-context",
+  "hit": true,
+  "matched": "roswaal, village, cult",
+  "text_head": "WHAT COMES BACK TO YOU ABOUT YOUR OWN LIFE RIGHT NOW, AS HE ASKS (these are your true memories surfacing -- speak them the way a person half-remembers"
+ },
+ {
+  "label": "wilhelm",
+  "hit": true,
+  "matched": "wilhelm, sword",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ },
+ {
+  "label": "ram",
+  "hit": true,
+  "matched": "ram, horn",
+  "text_head": "WHAT COMES BACK TO YOU ABOUT YOUR OWN LIFE RIGHT NOW, AS HE ASKS (these are your true memories surfacing -- speak them the way a person half-remembers"
+ },
+ {
+  "label": "rem-weapon",
+  "hit": true,
+  "matched": "flail",
+  "text_head": "WHAT HALF-COMES-BACK TO YOU RIGHT NOW, AS HE ASKS (your own memory surfacing -- speak it the way a person half-remembers aloud, one plain line, never "
+ }
+]

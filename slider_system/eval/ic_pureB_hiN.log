@@ -1,0 +1,43 @@
+[rubric] INCHAR reused verbatim (3747 chars) from ic_owner_probe.py
+[gen] base v4 (bare, no grounding) ... 27 probes x 3 seeds
+[gen] pureB (rem_prime_pureB, genuine assembly) ...
+[gen] genuine (rem_prime_genuine, genuine assembly) [control anchor] ...
+
+[judge] gemma2:9b warming + judging (INCHAR, both comparisons) ...
+   gemma2   pureB_vs_base          A=20 B=16 TIE=45 margin=+0.049 p=0.6177
+   gemma2   genuine_vs_base        A=19 B=51 TIE=11 margin=-0.395 p=0.0002
+
+[judge] mistral-small3.2:24b-instruct-2506-q4_K_M warming + judging (INCHAR, both comparisons) ...
+   mistral-small3.2 pureB_vs_base          A=20 B=18 TIE=43 margin=+0.025 p=0.8714
+   mistral-small3.2 genuine_vs_base        A=15 B=47 TIE=19 margin=-0.395 p=0.0001
+
+================================================================================================
+HIGHER-N  SUBTRACTION vs BASE  --  INCHAR canon-Rem rubric  (A=first-named arm; margin=(A-B)/N)
+KEY: pureB (A) BEATS base (B) iff margin>0 & p<0.05.  genuine_vs_base = reproducibility anchor.
+================================================================================================
+  pureB_vs_base          gemma2    A=20 B=16 TIE=45 dec=36 margin=+0.049 p=0.6177 W95=(0.396, 0.705)
+  pureB_vs_base          mistral-small3.2 A=20 B=18 TIE=43 dec=38 margin=+0.025 p=0.8714 W95=(0.373, 0.675)
+  pureB_vs_base          POOLED    A=40 B=34 TIE=88 dec=74 margin=+0.037 p=0.5614 W95=(0.428, 0.649)
+
+  genuine_vs_base        gemma2    A=19 B=51 TIE=11 dec=70 margin=-0.395 p=0.0002 W95=(0.181, 0.385)
+  genuine_vs_base        mistral-small3.2 A=15 B=47 TIE=19 dec=62 margin=-0.395 p=0.0001 W95=(0.152, 0.362)
+  genuine_vs_base        POOLED    A=34 B=98 TIE=30 dec=132 margin=-0.395 p=0.0 W95=(0.191, 0.338)
+
+PER-REGISTER-SPIRIT (pureB_vs_base pooled; A=pureB):
+  greeting      A= 4 B= 4 TIE=10 dec= 8 margin=+0.000 p=1.0 W95=(0.215, 0.785)
+  comfort       A= 2 B= 2 TIE=14 dec= 4 margin=+0.000 p=1.0 W95=(0.15, 0.85)
+  sass          A= 7 B= 4 TIE= 7 dec=11 margin=+0.167 p=0.5488 W95=(0.354, 0.848)
+  lore          A=10 B= 3 TIE= 5 dec=13 margin=+0.389 p=0.0923 W95=(0.497, 0.918)
+  wound         A= 2 B= 6 TIE=10 dec= 8 margin=-0.222 p=0.2891 W95=(0.071, 0.591)
+  disagreement  A= 3 B= 5 TIE=10 dec= 8 margin=-0.111 p=0.7266 W95=(0.137, 0.694)
+  protective    A= 8 B= 6 TIE= 4 dec=14 margin=+0.111 p=0.7905 W95=(0.326, 0.786)
+
+SASS->COMFORT BLEED (teasing markers in comfort replies; want pureB ~ base ~ 0):
+  totals: base=4  pureB=3
+  comfort_1@42   base=['teasing'] sub=['teasing'] identical=False
+  comfort_1@1234 base=['teasing'] sub=['teasing'] identical=False
+  comfort_1@7    base=['teasing'] sub=['teasing'] identical=False
+  comfort_3@7    base=['look at you'] sub=[] identical=False
+
+lengths: {'base': 138.0, 'pureB': 128.5, 'genuine': 126.2}
+=== wrote ic_pureB_hiN_result.json ===

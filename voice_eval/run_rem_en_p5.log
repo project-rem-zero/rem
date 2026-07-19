@@ -1,0 +1,34 @@
+### live :9880 pre-check
+live UP (untouched)
+temp config -> /home/redzeplin/work/voice_eval/out/rem_en_p5/tts_temp_rem_en_p5.yaml
+{'bert_base_path': 'GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large', 'cnhuhbert_base_path': 'GPT_SoVITS/pretrained_models/chinese-hubert-base', 'device': 'cuda', 'is_half': True, 't2s_weights_path': '/home/redzeplin/ai-character/services/gptsovits/GPT_weights_v2ProPlus/rem_en_p5-e15.ckpt', 'version': 'v2ProPlus', 'vits_weights_path': '/home/redzeplin/ai-character/services/gptsovits/SoVITS_weights_v2ProPlus/rem_en_p5_e12_s696.pth'}
+### launching TEMP api :9881 (v2ProPlus, cuda half=true)
+temp pid=201435
+### waiting for temp api startup...
+startup detected (9s)
+### synth NEW rem_en_p5 on temp :9881
+  emo_happy: OK 371244
+  emo_soft: OK 345644
+  emo_roast: OK 348204
+  emo_neutral: OK 359724
+  fid_fid1: OK 293164
+  fid_fid2: OK 279084
+  fid_fid3: OK 226604
+### synth CURRENT (live read-only) on :9880
+  emo_happy: OK 409644
+  emo_soft: OK 343084
+  emo_roast: OK 332844
+  emo_neutral: OK 369964
+  fid_fid1: OK 270124
+  fid_fid2: OK 297004
+  fid_fid3: OK 198444
+### TEARDOWN temp instance pid=201435
+WARN port 9881 still bound
+live :9880 still UP
+### running metrics (CPU)
+Traceback (most recent call last):
+  File "/home/redzeplin/work/voice_eval/eval_metrics.py", line 16, in <module>
+    import parselmouth
+ModuleNotFoundError: No module named 'parselmouth'
+cp: cannot stat '/home/redzeplin/work/voice_eval/out/rem_en_p5/scorecard.md': No such file or directory
+### DONE -> /home/redzeplin/work/voice_eval/rem_en_p5_scorecard.md

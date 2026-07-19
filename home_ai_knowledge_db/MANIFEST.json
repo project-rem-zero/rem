@@ -1,0 +1,20 @@
+{
+  "db": "home_ai_knowledge_db",
+  "description": "Ambient / always-on home AI for Rem: Jarvis/Cortana-style assistants, Home Assistant + LLM voice, open voice/agent projects (Leon, Rhasspy/Wyoming, Willow, Open Interpreter, AutoGPT), Neuro-sama always-on presence, multi-device/ambient computing, and proactive-but-not-annoying design.",
+  "host": "ricksanchez:~/work/home_ai_knowledge_db",
+  "vector_collection": "home_ai_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-06-27",
+  "entries": [
+    {"file": "entries/01-jarvis-cortana-ambient-pattern.md", "title": "Jarvis/Cortana-style ambient assistant pattern", "category": "home-ai", "tags": ["ambient", "proactivity", "persona", "context-awareness"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/02-home-assistant-assist-llm-voice.md", "title": "Home Assistant Assist + LLM voice", "category": "voice-assistant", "tags": ["home-assistant", "llm", "ollama", "voice-pe"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/03-leon-open-source-assistant.md", "title": "Leon (open-source personal assistant)", "category": "project", "tags": ["self-hosted", "skills-engine", "nodejs-python", "llm"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/04-rhasspy-wyoming-offline-voice.md", "title": "Rhasspy + Wyoming offline voice", "category": "voice-assistant", "tags": ["rhasspy", "wyoming", "offline", "satellites"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/05-willow-esp32-voice.md", "title": "Willow — ESP32-S3 voice hardware + Willow Inference Server (WIS)", "category": "project", "tags": ["esp32-s3", "voice-satellite", "local-stt", "home-assistant"], "status": "evaluate", "date": "2026-06-27"},
+    {"file": "entries/06-open-interpreter-01-device.md", "title": "Open Interpreter + the 01 Light Device", "category": "agentic", "tags": ["code-execution", "local-agent", "computer-control", "voice"], "status": "evaluate", "date": "2026-06-27"},
+    {"file": "entries/07-autogpt-agentic-home.md", "title": "AutoGPT / Agentic Autonomous Agents in the Home", "category": "agentic", "tags": ["autonomy", "agent-loop", "orchestration", "safety"], "status": "evaluate", "date": "2026-06-27"},
+    {"file": "entries/08-neuro-sama-always-on-presence.md", "title": "Neuro-sama-style always-on AI presence", "category": "presence", "tags": ["always-on", "autonomy", "companionship", "persona"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/09-ambient-computing-multi-device.md", "title": "Multi-Device Orchestration / Ambient Computing", "category": "ambient", "tags": ["multi-device", "presence-routing", "matter", "voice-satellites"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/10-proactive-not-annoying-design.md", "title": "Proactive-but-Not-Annoying Design for a Home AI", "category": "home-ai", "tags": ["proactivity", "interruptibility", "evi", "attention"], "status": "verified", "date": "2026-06-27"}
+  ]
+}

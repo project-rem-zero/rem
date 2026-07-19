@@ -1,0 +1,8 @@
+{
+ "neutral": {"text":"The mansion is quiet this morning, Master.", "strong":false},
+ "happy":   {"text":"You're finally home! I missed you so much today!", "strong":true},
+ "angry":   {"text":"How DARE you keep me waiting like that. Unforgivable.", "strong":true},
+ "sad":     {"text":"I thought... I thought you weren't coming back this time.", "strong":false},
+ "roast":   {"text":"Oh, you call THAT an effort? How adorable of you to try.", "strong":true},
+ "soft":    {"text":"I mean it, you know. I'm glad you're here with me.", "strong":false}
+}

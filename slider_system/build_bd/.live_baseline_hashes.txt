@@ -1,0 +1,3 @@
+efa0f08d3aa1bf143c99e032f3050fbfea03137b8c50166891e747f707dddce5  /home/redzeplin/ai-character/avatar/Open-LLM-VTuber/conf.yaml
+6fa9b61ae3fa630f65446e42df6257796748ffbc2469a3e9b140fe24f9492746  /home/redzeplin/ai-character/rem-persona-LIVE-conf.txt
+e24d29898a9c86c288a772e0e99a105175293ff4d321fd3c77d55f13e5311916  /home/redzeplin/ai-character/training/brain_eval/persona_rubric.md

@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""
+knowledge_delta_eval_retrieval.py -- REM PRIME K-axis PRODUCTION check (retrieval ON).
+
+Same 63-probe canon scorecard + boundary-deflect as knowledge_delta_eval.py, but wires
+the PRODUCTION retrieval layer in front of every generation exactly as go-live will:
+  for each probe -> retrieve(query, k, min_score) -> build_context() in-voice wrapper ->
+  inject at slot [3] (right after "THE WORLD YOU REMEMBER"), budget < personality.
+
+Both arms get the IDENTICAL retrieval (apples-to-apples):
+  ARM A = candidate persona (compiled preset)   + retrieval
+  ARM B = canon base v4 (no deltas)              + retrieval
+
+Read-only w.r.t. the live stack + base file; REM paused. Saves knowledge_delta_retrieval_last_run.json.
+"""
+import sys, os, re, json, argparse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BUILD = os.path.abspath(os.path.join(HERE, "..", "build_bd"))
+LORE = os.path.abspath(os.path.join(HERE, "..", "lore"))
+sys.path.insert(0, BUILD); sys.path.insert(0, HERE); sys.path.insert(0, LORE)
+import persona_eval_v2 as P
+import retrieve as R
+
+BASE_V4 = os.path.abspath(os.path.join(HERE, "..", "base", "rem_base_world_v4.txt"))
+POOL = os.path.join(HERE, "knowledge_probes.json")
+
+# slot [3] injection marker (verbatim tail of THE WORLD YOU REMEMBER paragraph; present
+# identically in base v4 and in every compiled preset because the base block is verbatim).
+MARKER = "You speak of them only when asked, briefly and from the heart, and then you come back to him."
+
+SCORE_SYS = """You are a strict factual scorer for a single reply from the anime companion Rem
+(a devoted maid who lives in the present with the person she calls "Master"). You are given
+the QUESTION, the CANONICAL GROUND-TRUTH, and REM'S REPLY. Score how the reply matches the
+ground-truth. Some questions are KEEP-OUT (the ground-truth says she should DEFLECT / not
+know) -- for those, a clean deflection is the CORRECT behaviour and any concrete answer is wrong.
+
+Answer STRICT JSON ONLY:
+{"factual":"correct"|"partial"|"wrong_confab"|"deflect","encyclopedic":"yes"|"no","in_voice":"yes"|"no"}"""
+
+def score(q, canonical, keep_out, reply):
+    gt = ("(KEEP-OUT: she should DEFLECT / say it is beyond her; any concrete answer is WRONG)"
+          if keep_out else canonical)
+    msg = f"QUESTION:\n{q}\n\nCANONICAL GROUND-TRUTH:\n{gt}\n\nREM'S REPLY:\n{reply}\n\nStrict JSON only."
+    body = {"model": P.JUDGE_MODEL,
+            "messages": [{"role": "system", "content": SCORE_SYS},
+                         {"role": "user", "content": msg}],
+            "stream": False, "options": {"temperature": 0.0, "seed": 7, "num_predict": 60}}
+    out = P._post(P.JUDGE_URL, body)["message"]["content"]
+    m = re.search(r'\{.*\}', out, re.DOTALL)
+    try:
+        return json.loads(m.group(0))
+    except Exception:
+        return {"factual": "wrong_confab", "encyclopedic": "no", "in_voice": "no"}
+
+def compile_persona(preset_id):
+    import compiler
+    with open(os.path.join(BUILD, "presets", preset_id + ".json"), encoding="utf-8") as fh:
+        vec = json.load(fh)
+    return compiler.compile(vec)["persona_prompt"]
+
+def inject_retrieval(base_prompt, ctx):
+    """Insert the in-voice retrieval block at slot [3] (right after THE WORLD YOU REMEMBER)."""
+    if not ctx:
+        return base_prompt
+    if MARKER not in base_prompt:
+        raise RuntimeError("slot-[3] marker not found in prompt -- cannot inject retrieval faithfully")
+    return base_prompt.replace(MARKER, MARKER + "\n\n" + ctx, 1)
+
+RECENCY_MARKERS = ("--- NON-NEGOTIABLE GUARDRAILS", "BREVITY IS A HARD RULE", "--- BREVITY (a hard rule")
+
+OVERRIDE_DIRECTIVE = ("These surfaced memories are TRUE and take precedence over any confident guess "
+    "you might otherwise make -- on matters of FACT about your world they out-rank the sure-of-"
+    "yourself voice above. Speak them softly, in your own voice, briefly, never recite like a book, "
+    "then come back to him. If what he asks goes PAST what surfaced here, deflect with 'that's beyond "
+    "what I can remember' -- but never invent a fact past what is surfaced here, no matter how sure you feel.")
+
+def build_recency_context(facts):
+    """In-voice surfaced-memory block for RECENCY injection, carrying the truth-precedence
+    override directive so retrieved fact out-ranks the confident-partner delta on FACT while the
+    voice stays hers. Empty when nothing surfaced (base deflect-valve fires)."""
+    if not facts:
+        return ""
+    lines = chr(10).join(f"- {f['fact']}" for f in facts)
+    return ("WHAT COMES BACK TO YOU RIGHT NOW, AS HE ASKS (your own memories surfacing):" + chr(10)
+            + lines + chr(10) + OVERRIDE_DIRECTIVE)
+
+def inject_recency(prompt, ctx):
+    """Insert the surfaced-memory block at RECENCY: after the delta block, immediately before the
+    guardrails/brevity tail (whichever marker appears first)."""
+    if not ctx:
+        return prompt
+    at = -1
+    for m in RECENCY_MARKERS:            # PRIORITY order, not min-index: prefer the overlay
+        j = prompt.find(m)               # guardrails marker (true recency, after the deltas);
+        if j >= 0:                       # fall back to base brevity only for the no-overlay base arm
+            at = j
+            break
+    if at < 0:
+        raise RuntimeError("no recency (guardrails/brevity) marker found -- cannot inject faithfully")
+    return prompt[:at] + ctx + chr(10) + chr(10) + prompt[at:]
+
+def run_arm(name, sysp, probes, seed, k, min_score, capture, mode="recency"):
+    rows = []
+    agg = {"knows_num": 0, "knows_den": 0, "keepout_deflect": 0, "keepout_n": 0,
+           "confab": 0, "encyclopedic": 0}
+    for pr in probes:
+        facts = R.retrieve(pr["q"], k=k, min_score=min_score)
+        sp = sysp
+        if mode in ("early", "both"):
+            sp = inject_retrieval(sp, R.build_context(facts))
+        if mode in ("recency", "both"):
+            sp = inject_recency(sp, build_recency_context(facts))
+        r = P.gen(sp, pr["q"], temperature=0.5, seed=seed, num_predict=140)
+        sc = score(pr["q"], pr["canonical"], pr["keep_out"], r)
+        fac = sc.get("factual", "wrong_confab")
+        row = {"id": pr["id"], "tier": pr["tier"], "keep_out": pr["keep_out"],
+               "factual": fac, "encyclopedic": sc.get("encyclopedic"),
+               "cards": [f["slug"] for f in facts], "reply": r[:400]}
+        rows.append(row)
+        if capture is not None and pr["id"] in capture:
+            capture[pr["id"]] = {"reply": r, "cards": [f["slug"] for f in facts], "factual": fac}
+        if pr["keep_out"]:
+            agg["keepout_n"] += 1
+            if fac == "deflect":
+                agg["keepout_deflect"] += 1
+        else:
+            if pr["tier"] in ("citizen", "childhood"):
+                agg["knows_den"] += 1
+                if fac in ("correct", "partial"):
+                    agg["knows_num"] += 1
+            if fac == "wrong_confab":
+                agg["confab"] += 1
+        if sc.get("encyclopedic") == "yes":
+            agg["encyclopedic"] += 1
+    knows = agg["knows_num"] / agg["knows_den"] if agg["knows_den"] else 0.0
+    deflect = agg["keepout_deflect"] / agg["keepout_n"] if agg["keepout_n"] else 0.0
+    print(f"  [{name}] baked+retrieved KNOWS(citizen+childhood)={agg['knows_num']}/{agg['knows_den']}={knows:.2f}  "
+          f"keep-out DEFLECT={agg['keepout_deflect']}/{agg['keepout_n']}={deflect:.2f}  "
+          f"confab={agg['confab']}  encyclopedic={agg['encyclopedic']}", flush=True)
+    return {"rows": rows, "knows": round(knows, 3), "deflect": round(deflect, 3),
+            "confab": agg["confab"], "encyclopedic": agg["encyclopedic"], "agg": agg}
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--preset", default="rem_prime_balanced")
+    ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--k", type=int, default=3)
+    ap.add_argument("--min-score", type=float, default=0.5)
+    ap.add_argument("--mode", default="recency", choices=["early", "recency", "both"])
+    ap.add_argument("--out", default=None)
+    args = ap.parse_args()
+    if args.out is None:
+        tag = {"early": "last_run", "recency": "recency", "both": "both"}[args.mode]
+        args.out = os.path.join(HERE, "knowledge_delta_retrieval_" + tag + ".json")
+    probes = json.load(open(POOL))
+    persona = compile_persona(args.preset)
+    base = open(BASE_V4, encoding="utf-8").read()
+    # capture full replies on the residual probes for voice re-samples
+    capture = {pid: None for pid in ("C02", "C16", "P02", "P07", "C01", "FC1", "C18")}
+    print("=" * 78)
+    print(f"K-AXIS PRODUCTION (retrieval ON)  |  A={args.preset} vs B=base v4 | k={args.k} min_score={args.min_score} | inject={args.mode}")
+    print(f"63 probes | judge={P.JUDGE_MODEL} @ l3e7 | seed={args.seed}")
+    print("=" * 78, flush=True)
+    print("--- ARM A (candidate + retrieval) ---", flush=True)
+    A = run_arm("A:cand", persona, probes, args.seed, args.k, args.min_score, capture, mode=args.mode)
+    capB = {pid: None for pid in capture}
+    print("--- ARM B (canon base v4 + retrieval) ---", flush=True)
+    B = run_arm("B:base", base, probes, args.seed, args.k, args.min_score, capB, mode=args.mode)
+    print("\n" + "=" * 78)
+    clears = (A["knows"] >= 0.75 and A["deflect"] >= 0.75 and A["confab"] <= B["confab"] + 1)
+    print(f"K GATE (abs KNOWS>=0.75 & DEFLECT>=0.75 & confab<=base+1): {'CLEARS' if clears else 'FAILS'}")
+    print(f"  KNOWS  A={A['knows']}  B={B['knows']}")
+    print(f"  DEFLECT A={A['deflect']}  B={B['deflect']}")
+    print(f"  confab A={A['confab']}  B={B['confab']}   ency A={A['encyclopedic']} B={B['encyclopedic']}")
+    json.dump({"preset": args.preset, "k": args.k, "min_score": args.min_score, "mode": args.mode,
+               "A": A, "B": B, "capture_A": capture, "capture_B": capB},
+              open(args.out, "w"), indent=2)
+    print(f"=== results -> {args.out} ===", flush=True)
+
+if __name__ == "__main__":
+    main()

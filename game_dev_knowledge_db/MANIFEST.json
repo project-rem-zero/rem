@@ -1,0 +1,101 @@
+{
+ "db": "game_dev_knowledge_db",
+ "description": "Project Emergence (UE5.8 survival-extraction game): verified research on genre systems, engine architecture, reusable content, and the build pipeline.",
+ "host": "ricksanchez:~/work/game_dev_knowledge_db",
+ "vector_collection": "game_dev_kb",
+ "embedding_model": "nomic-embed-text",
+ "updated": "2026-07-17",
+ "entries": [
+  {
+   "file": "entries/01-genre-systems.md",
+   "title": "01 — Survival-extraction genre systems (verified 2026-07-08)",
+   "category": "genre-systems",
+   "tags": [
+    "emergence",
+    "game-dev",
+    "verified-2026-07-08"
+   ]
+  },
+  {
+   "file": "entries/02-ue-architecture.md",
+   "title": "02 — UE5.8 architecture for our kernel+component approach (verified 2026-07-08)",
+   "category": "ue-architecture",
+   "tags": [
+    "emergence",
+    "game-dev",
+    "verified-2026-07-08"
+   ]
+  },
+  {
+   "file": "entries/03-templates-samples.md",
+   "title": "03 — Templates & samples reuse (verified 2026-07-08)",
+   "category": "templates-samples",
+   "tags": [
+    "emergence",
+    "game-dev",
+    "verified-2026-07-08"
+   ]
+  },
+  {
+   "file": "entries/04-free-assets-tools.md",
+   "title": "04 — Free assets, community tools, test level (verified 2026-07-08)",
+   "category": "free-assets-tools",
+   "tags": [
+    "emergence",
+    "game-dev",
+    "verified-2026-07-08"
+   ]
+  },
+  {
+   "file": "entries/05-pipeline-optimization.md",
+   "title": "05 — Build/test pipeline optimization (verified 2026-07-08, incl. two live TESTED-FAILED results)",
+   "category": "pipeline-optimization",
+   "tags": [
+    "emergence",
+    "game-dev",
+    "verified-2026-07-08"
+   ]
+  },
+  {
+   "file": "entries/06-godot-proto-loop.md",
+   "title": "06 — Godot-C# prototype track + autonomous build loop (2026-07-17)",
+   "category": "prototype",
+   "tags": [
+    "emergence",
+    "game-dev",
+    "godot",
+    "autonomous-loop",
+    "verified-2026-07-17"
+   ]
+  },
+  {
+   "file": "entries/07-fidelity-reviews.md",
+   "title": "07 — Fidelity reviews: damage/survival/weapon vs Tarkov/PZ/DayZ (2026-07-17)",
+   "category": "fidelity",
+   "tags": [
+    "emergence",
+    "game-dev",
+    "tarkov",
+    "project-zomboid",
+    "dayz",
+    "fidelity",
+    "verified-2026-07-17"
+   ]
+  },
+  {
+   "file": "entries/08-fidelity-reviews-2.md",
+   "title": "08 — Fidelity reviews round 2: raid/ammo/director vs Tarkov/Hunt/L4D/PZ (2026-07-17)",
+   "category": "fidelity",
+   "tags": [
+    "emergence",
+    "game-dev",
+    "tarkov",
+    "hunt",
+    "l4d",
+    "project-zomboid",
+    "fidelity",
+    "verified-2026-07-17"
+   ]
+  }
+ ]
+}

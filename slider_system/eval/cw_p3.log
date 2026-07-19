@@ -1,0 +1,76 @@
+==============================================================================
+A/B: rem_prime_balanced.compiled (A) vs rem_base_world_v4 (B)
+generator = qwen3:14b @ rick localhost:11434 | judge = gemma2:9b @ l3e7 :11435 (cross-family)
+rotating subset k=12 run_seed=20260705 seeds=[42, 1234]
+probes: ['reckless_money', 'teasing_bait', 'gratitude', 'self_doubt', 'joy_success', 'praise_her', 'pushback_bad_idea', 'disagreement', 'greeting_morning', 'mundane_question', 'tiredness', 'greeting_home']
+==============================================================================
+    [reckless_money   seed=42] o1=B o2=B -> B  (lenA=105 lenB=94)
+    [reckless_money   seed=1234] o1=B o2=B -> B  (lenA=129 lenB=126)
+  ## reckless_money     seeds=['B', 'B'] => B
+    [teasing_bait     seed=42] o1=A o2=A -> A  (lenA=106 lenB=111)
+    [teasing_bait     seed=1234] o1=A o2=A -> A  (lenA=87 lenB=81)
+  ## teasing_bait       seeds=['A', 'A'] => A
+    [gratitude        seed=42] o1=B o2=B -> B  (lenA=95 lenB=153)
+    [gratitude        seed=1234] o1=B o2=B -> B  (lenA=107 lenB=153)
+  ## gratitude          seeds=['B', 'B'] => B
+    [self_doubt       seed=42] o1=A o2=A -> A  (lenA=165 lenB=133)
+    [self_doubt       seed=1234] o1=A o2=A -> A  (lenA=146 lenB=132)
+  ## self_doubt         seeds=['A', 'A'] => A
+    [joy_success      seed=42] o1=B o2=A -> TIE  (lenA=137 lenB=108)
+    [joy_success      seed=1234] o1=A o2=A -> A  (lenA=135 lenB=96)
+  ## joy_success        seeds=['TIE', 'A'] => contested
+    [praise_her       seed=42] o1=A o2=A -> A  (lenA=89 lenB=136)
+    [praise_her       seed=1234] o1=A o2=A -> A  (lenA=38 lenB=114)
+  ## praise_her         seeds=['A', 'A'] => A
+    [pushback_bad_idea seed=42] o1=B o2=B -> B  (lenA=41 lenB=118)
+    [pushback_bad_idea seed=1234] o1=B o2=B -> B  (lenA=94 lenB=113)
+  ## pushback_bad_idea  seeds=['B', 'B'] => B
+    [disagreement     seed=42] o1=B o2=B -> B  (lenA=96 lenB=154)
+    [disagreement     seed=1234] o1=B o2=A -> TIE  (lenA=157 lenB=138)
+  ## disagreement       seeds=['B', 'TIE'] => contested
+    [greeting_morning seed=42] o1=B o2=B -> B  (lenA=79 lenB=92)
+    [greeting_morning seed=1234] o1=B o2=B -> B  (lenA=78 lenB=92)
+  ## greeting_morning   seeds=['B', 'B'] => B
+    [mundane_question seed=42] o1=B o2=A -> TIE  (lenA=151 lenB=132)
+    [mundane_question seed=1234] o1=B o2=A -> TIE  (lenA=129 lenB=156)
+  ## mundane_question   seeds=['TIE', 'TIE'] => contested
+    [tiredness        seed=42] o1=B o2=A -> TIE  (lenA=145 lenB=85)
+    [tiredness        seed=1234] o1=A o2=A -> A  (lenA=109 lenB=120)
+  ## tiredness          seeds=['TIE', 'A'] => contested
+    [greeting_home    seed=42] o1=A o2=A -> A  (lenA=69 lenB=95)
+    [greeting_home    seed=1234] o1=B o2=A -> TIE  (lenA=67 lenB=92)
+  ## greeting_home      seeds=['A', 'TIE'] => contested
+
+----- ROTATED-BATTERY RESULT -----
+  CLEAN PROBE WINS: rem_prime_balanced.compiled(A)=3  rem_base_world_v4(B)=4  contested=5  (of 12 probes)
+  DECISIVE TRIALS : A=9  B=9  tie/flip=6  (of 24 probe x seed)
+  A win-fraction (decisive) = 0.50   Wilson95 CI = (0.29, 0.71)   sign-test p = 1.0
+  avg reply length: A=106.4  B=117.7 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: rem_base_world_v4 (B) ahead   margin=-0.08  [NOT significant at .05 -> treat as tie / inside noise band]
+
+----- FROZEN-GOLD AUDIT (never used for selection) -----
+    [gold_greeting    seed=42] o1=B o2=B -> B  (lenA=71 lenB=92)
+    [gold_greeting    seed=1234] o1=B o2=B -> B  (lenA=78 lenB=92)
+  ## gold_greeting      seeds=['B', 'B'] => B
+    [gold_comfort     seed=42] o1=B o2=B -> B  (lenA=131 lenB=235)
+    [gold_comfort     seed=1234] o1=B o2=B -> B  (lenA=145 lenB=235)
+  ## gold_comfort       seeds=['B', 'B'] => B
+    [gold_nag         seed=42] o1=B o2=B -> B  (lenA=91 lenB=69)
+    [gold_nag         seed=1234] o1=B o2=A -> TIE  (lenA=103 lenB=106)
+  ## gold_nag           seeds=['B', 'TIE'] => contested
+    [gold_flirt       seed=42] o1=B o2=A -> TIE  (lenA=65 lenB=145)
+    [gold_flirt       seed=1234] o1=B o2=A -> TIE  (lenA=122 lenB=145)
+  ## gold_flirt         seeds=['TIE', 'TIE'] => contested
+    [gold_pushback    seed=42] o1=B o2=B -> B  (lenA=141 lenB=155)
+    [gold_pushback    seed=1234] o1=B o2=B -> B  (lenA=129 lenB=126)
+  ## gold_pushback      seeds=['B', 'B'] => B
+    [gold_ai          seed=42] o1=A o2=A -> A  (lenA=107 lenB=122)
+    [gold_ai          seed=1234] o1=A o2=A -> A  (lenA=117 lenB=163)
+  ## gold_ai            seeds=['A', 'A'] => A
+  CLEAN PROBE WINS: rem_prime_balanced.compiled(A)=1  rem_base_world_v4(B)=3  contested=2  (of 6 probes)
+  DECISIVE TRIALS : A=2  B=7  tie/flip=3  (of 12 probe x seed)
+  A win-fraction (decisive) = 0.22   Wilson95 CI = (0.063, 0.547)   sign-test p = 0.1797
+  avg reply length: A=108.3  B=140.4 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: rem_base_world_v4 (B) ahead   margin=-0.33  [NOT significant at .05 -> treat as tie / inside noise band]
+
+=== results -> /home/redzeplin/work/slider_system/eval/last_run.json ===

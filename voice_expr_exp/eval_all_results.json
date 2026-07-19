@@ -1,0 +1,247 @@
+{
+  "baselines": {
+    "same_speaker_ceiling": 0.8687,
+    "diff_speaker_floor": 0.732,
+    "centroid_n": 50
+  },
+  "voices": {
+    "current_rem_enp3_v2(live)": {
+      "fid_mean_common3": 0.9056,
+      "st_mean_common3": 4.6,
+      "cv_mean_common3": 0.095,
+      "wer_mean_common3": 2.154,
+      "per_line": {
+        "fixed": {
+          "fid": 0.9111,
+          "st": 4.63,
+          "cv": 0.081,
+          "wer": 2.286
+        },
+        "roast": {
+          "fid": 0.9115,
+          "st": 4.4,
+          "cv": 0.089,
+          "wer": 1.882
+        },
+        "soft": {
+          "fid": 0.8943,
+          "st": 4.77,
+          "cv": 0.115,
+          "wer": 2.294
+        }
+      }
+    },
+    "rem_bd1_v2ProPlus": {
+      "fid_mean_common3": 0.887,
+      "st_mean_common3": 5.19,
+      "cv_mean_common3": 0.09,
+      "wer_mean_common3": 2.237,
+      "per_line": {
+        "fixed": {
+          "fid": 0.8863,
+          "st": 5.39,
+          "cv": 0.09,
+          "wer": 2.476
+        },
+        "roast": {
+          "fid": 0.8829,
+          "st": 5.62,
+          "cv": 0.099,
+          "wer": 2.059
+        },
+        "soft": {
+          "fid": 0.8919,
+          "st": 4.56,
+          "cv": 0.082,
+          "wer": 2.176
+        }
+      }
+    },
+    "rem_bd1v2_v2base": {
+      "fid_mean_common3": 0.9045,
+      "st_mean_common3": 5.63,
+      "cv_mean_common3": 0.106,
+      "wer_mean_common3": 2.078,
+      "per_line": {
+        "fixed": {
+          "fid": 0.903,
+          "st": 6.18,
+          "cv": 0.116,
+          "wer": 2.0
+        },
+        "roast": {
+          "fid": 0.9053,
+          "st": 5.06,
+          "cv": 0.088,
+          "wer": 2.0
+        },
+        "soft": {
+          "fid": 0.9052,
+          "st": 5.65,
+          "cv": 0.114,
+          "wer": 2.235
+        }
+      }
+    },
+    "IndexTTS2_zeroshot": {
+      "fid_mean_common3": 0.8776,
+      "st_mean_common3": 10.81,
+      "cv_mean_common3": 0.163,
+      "wer_mean_common3": 0.114,
+      "per_line": {
+        "fixed": {
+          "fid": 0.906,
+          "st": 6.82,
+          "cv": 0.116,
+          "wer": 0.048
+        },
+        "roast": {
+          "fid": 0.8468,
+          "st": 8.21,
+          "cv": 0.134,
+          "wer": 0.059
+        },
+        "soft": {
+          "fid": 0.8799,
+          "st": 17.39,
+          "cv": 0.238,
+          "wer": 0.235
+        },
+        "happy": {
+          "fid": 0.7673,
+          "st": 9.21,
+          "cv": 0.167,
+          "wer": 0.0
+        }
+      }
+    },
+    "Chatterbox_lo": {
+      "fid_mean_common3": 0.8798,
+      "st_mean_common3": 6.66,
+      "cv_mean_common3": 0.124,
+      "wer_mean_common3": 0.055,
+      "per_line": {
+        "fixed": {
+          "fid": 0.8985,
+          "st": 7.72,
+          "cv": 0.14,
+          "wer": 0.048
+        },
+        "roast": {
+          "fid": 0.8577,
+          "st": 6.51,
+          "cv": 0.118,
+          "wer": 0.118
+        },
+        "soft": {
+          "fid": 0.8832,
+          "st": 5.76,
+          "cv": 0.113,
+          "wer": 0.0
+        },
+        "happy": {
+          "fid": 0.9083,
+          "st": 7.86,
+          "cv": 0.157,
+          "wer": 0.0
+        }
+      }
+    },
+    "Chatterbox_med": {
+      "fid_mean_common3": 0.8886,
+      "st_mean_common3": 8.01,
+      "cv_mean_common3": 0.144,
+      "wer_mean_common3": 0.039,
+      "per_line": {
+        "fixed": {
+          "fid": 0.8966,
+          "st": 9.89,
+          "cv": 0.185,
+          "wer": 0.0
+        },
+        "roast": {
+          "fid": 0.8711,
+          "st": 7.11,
+          "cv": 0.126,
+          "wer": 0.118
+        },
+        "soft": {
+          "fid": 0.8981,
+          "st": 7.03,
+          "cv": 0.122,
+          "wer": 0.0
+        },
+        "happy": {
+          "fid": 0.9093,
+          "st": 10.3,
+          "cv": 0.187,
+          "wer": 0.0
+        }
+      }
+    },
+    "Chatterbox_hi": {
+      "fid_mean_common3": 0.8862,
+      "st_mean_common3": 8.68,
+      "cv_mean_common3": 0.165,
+      "wer_mean_common3": 0.091,
+      "per_line": {
+        "fixed": {
+          "fid": 0.8934,
+          "st": 8.37,
+          "cv": 0.161,
+          "wer": 0.095
+        },
+        "roast": {
+          "fid": 0.8786,
+          "st": 8.78,
+          "cv": 0.164,
+          "wer": 0.176
+        },
+        "soft": {
+          "fid": 0.8867,
+          "st": 8.88,
+          "cv": 0.169,
+          "wer": 0.0
+        },
+        "happy": {
+          "fid": 0.9111,
+          "st": 10.9,
+          "cv": 0.165,
+          "wer": 0.0
+        }
+      }
+    },
+    "current_matchedref(ExpA)": {
+      "fid_mean_common3": 0.8944,
+      "st_mean_common3": 5.55,
+      "cv_mean_common3": 0.104,
+      "wer_mean_common3": 1.213,
+      "per_line": {
+        "fixed": {
+          "fid": 0.9111,
+          "st": 4.63,
+          "cv": 0.081,
+          "wer": 2.286
+        },
+        "roast": {
+          "fid": 0.9044,
+          "st": 7.64,
+          "cv": 0.13,
+          "wer": 0.647
+        },
+        "soft": {
+          "fid": 0.8676,
+          "st": 4.37,
+          "cv": 0.1,
+          "wer": 0.706
+        },
+        "happy": {
+          "fid": 0.8337,
+          "st": 2.95,
+          "cv": 0.053,
+          "wer": 1.0
+        }
+      }
+    }
+  }
+}

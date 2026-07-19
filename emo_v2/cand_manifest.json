@@ -1,0 +1,170 @@
+{
+ "happy": {
+  "src": "rem_p1_0150.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/happy.wav",
+  "prompt_text": "Are you okay?  Of course I am! I won after all!  One?  Yeah, it was easy!",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 8.92,
+   "f0_med": 297,
+   "f0_range_st": 30.9,
+   "f0_cv": 0.4,
+   "int_dyn_db": 34.9,
+   "voiced": 0.6
+  }
+ },
+ "happy_alt": {
+  "src": "rem_p1_0059.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/happy_alt.wav",
+  "prompt_text": "But while I understand why you want to invite her, I don't think she'd agree that easily.  Yeah, to be honest, I'm not really sure how I can convince her.",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 8.27,
+   "f0_med": 232,
+   "f0_range_st": 17.0,
+   "f0_cv": 0.31,
+   "int_dyn_db": 37.9,
+   "voiced": 0.69
+  }
+ },
+ "soft": {
+  "src": "rem_p1_0104.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/soft.wav",
+  "prompt_text": "Then that's how it is!  Yes, I'm going to treasure each and every memory I made here.  So, thank you.",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 6.39,
+   "f0_med": 257,
+   "f0_range_st": 13.8,
+   "f0_cv": 0.2,
+   "int_dyn_db": 50.7,
+   "voiced": 0.6
+  }
+ },
+ "soft_alt": {
+  "src": "rem_p3_0047.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/soft_alt.wav",
+  "prompt_text": "and employment terms for spirits are pretty severe.  We'll be fine without, Puck.  We need to keep moving forward on this.  Sorry, but...",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 6.59,
+   "f0_med": 265,
+   "f0_range_st": 16.5,
+   "f0_cv": 0.26,
+   "int_dyn_db": 42.5,
+   "voiced": 0.58
+  }
+ },
+ "roast": {
+  "src": "rem_p1_0132.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/roast.wav",
+  "prompt_text": "A passing grade then.  Needless to say you fail, Barasue.  You may not cross this mansion's threshold.  What was the point of even coming back in the first place then?",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 8.25,
+   "f0_med": 224,
+   "f0_range_st": 20.8,
+   "f0_cv": 0.41,
+   "int_dyn_db": 31.3,
+   "voiced": 0.62
+  }
+ },
+ "roast_alt": {
+  "src": "rem_p1_0131.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/roast_alt.wav",
+  "prompt_text": "I said you're annoying.  Holy shit.  And it's truly a pleasure to meet you.  You seem to know your place, unlike Barasue.  Very good.",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 7.84,
+   "f0_med": 200,
+   "f0_range_st": 20.9,
+   "f0_cv": 0.46,
+   "int_dyn_db": 28.5,
+   "voiced": 0.64
+  }
+ },
+ "roast_cold": {
+  "src": "rem_p3_0074.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/roast_cold.wav",
+  "prompt_text": "But I would advise against doing anything stupid unless you want to get hurt.  As if you didn't intend to kill me either way.",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 6.61,
+   "f0_med": 266,
+   "f0_range_st": 14.0,
+   "f0_cv": 0.26,
+   "int_dyn_db": 34.2,
+   "voiced": 0.64
+  }
+ },
+ "neutral": {
+  "src": "rem_p3_0049.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/neutral.wav",
+  "prompt_text": "Don't do anything reckless, alright?  If it comes down to it, you can always use the ode to summon me again.  I'm leaving things in your hands, Subaru. Good luck!",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 7.94,
+   "f0_med": 267,
+   "f0_range_st": 13.2,
+   "f0_cv": 0.24,
+   "int_dyn_db": 38.4,
+   "voiced": 0.68
+  }
+ },
+ "neutral_alt": {
+  "src": "rem_p3_0071.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/neutral_alt.wav",
+  "prompt_text": "You'll probably get in trouble for this, won't you?  These things can't be helped.  The way I see it, this was my employer's fault for trying to underpay.",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 7.44,
+   "f0_med": 250,
+   "f0_range_st": 15.9,
+   "f0_cv": 0.31,
+   "int_dyn_db": 37.7,
+   "voiced": 0.67
+  }
+ },
+ "happy2": {
+  "src": "rem_p1_0142.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/happy2.wav",
+  "prompt_text": "Wasn't I charming you could never be well, maybe just a little so I just wanted to say thank you  Alright then",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 8.67,
+   "f0_med": 295,
+   "f0_range_st": 23.1,
+   "f0_cv": 0.3,
+   "int_dyn_db": 41.3,
+   "voiced": 0.7
+  }
+ },
+ "happy3": {
+  "src": "rem_p3_0084.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/happy3.wav",
+  "prompt_text": "That's it for today's video.  I'm going to show you how to do it.  I'm going to show you how to do it.",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 6.35,
+   "f0_med": 280,
+   "f0_range_st": 22.5,
+   "f0_cv": 0.36,
+   "int_dyn_db": 33.8,
+   "voiced": 0.68
+  }
+ },
+ "soft2": {
+  "src": "rem_p3_0059.wav",
+  "ref": "/home/redzeplin/work/emo_v2/cand/soft2.wav",
+  "prompt_text": "I'm sorry to keep you waiting, old man.  My target was more persistent than I thought.  Took a lot of shit.  Hey, did you water down the smoke or what, old man,  Rom?  Because there's definitely something wrong with it.",
+  "prompt_lang": "en",
+  "in_prosody": {
+   "dur": 8.75,
+   "f0_med": 255,
+   "f0_range_st": 15.2,
+   "f0_cv": 0.32,
+   "int_dyn_db": 38.0,
+   "voiced": 0.68
+  }
+ }
+}

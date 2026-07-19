@@ -1,0 +1,1174 @@
+{
+  "db": "vision_knowledge_db",
+  "description": "Companion vision for Rem: local VLMs, proactive glance loop, scene-change detection, character/face ID, privacy, comparable projects.",
+  "host": "ricksanchez:~/work/vision_knowledge_db",
+  "vector_collection": "vision_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-06-27",
+  "entries": [
+    {
+      "file": "entries/01-local-vlms-qwen25vl-family.md",
+      "title": "Local/Open VLMs for Companion Vision (Qwen2.5-VL family + peers)",
+      "category": "vlm",
+      "tags": [
+        "qwen2.5-vl",
+        "ocr",
+        "ollama",
+        "vram"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/02-small-edge-vlms.md",
+      "title": "Small / Edge VLMs (Moondream2, SmolVLM, Florence-2, MiniCPM-V)",
+      "category": "vlm",
+      "tags": [
+        "edge",
+        "moondream",
+        "smolvlm",
+        "florence-2"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/03-proactive-glance-loop.md",
+      "title": "Proactive Screen/Camera Glance Loop",
+      "category": "glance-loop",
+      "tags": [
+        "proactive",
+        "cadence",
+        "latency",
+        "autonomy"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/04-scene-change-detection.md",
+      "title": "Scene-Change Detection for the Glance Loop",
+      "category": "perception",
+      "tags": [
+        "scene-change",
+        "phash",
+        "jaccard",
+        "pyscenedetect"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/05-anime-character-id-rem-vs-ram.md",
+      "title": "Anime Character ID \u2014 the Rem-vs-Ram Problem",
+      "category": "face-id",
+      "tags": [
+        "anime",
+        "ccip",
+        "wd14",
+        "rem-likeness"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/06-user-face-recognition.md",
+      "title": "Recognizing the User's Face (InsightFace / ArcFace)",
+      "category": "face-id",
+      "tags": [
+        "insightface",
+        "arcface",
+        "embeddings",
+        "few-shot"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/07-privacy-always-watching-companion.md",
+      "title": "Privacy for an Always-Watching Companion",
+      "category": "privacy",
+      "tags": [
+        "on-device",
+        "retention",
+        "consent",
+        "redaction"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/08-comparable-projects-vision.md",
+      "title": "How Comparable Companions Do Vision",
+      "category": "project",
+      "tags": [
+        "neuro-sama",
+        "open-llm-vtuber",
+        "mekahime",
+        "airi"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/09-rejected-llama32-vision-mllama.md",
+      "title": "Rejected: llama3.2-vision (mllama) as Rem's Eye on the 3090",
+      "category": "vlm",
+      "tags": [
+        "rejected",
+        "llama3.2-vision",
+        "mllama",
+        "ollama"
+      ],
+      "status": "rejected",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/10-phash-pregate-before-vlm.md",
+      "title": "pHash Pre-Gate Before the VLM Glance Call",
+      "category": "perception",
+      "tags": [
+        "phash",
+        "pre-gate",
+        "glance-loop",
+        "gpu-cost"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/11-owner-faceid-enrollment-z.md",
+      "title": "Local Few-Shot FACE-ID Enrollment of Owner \"z\" (InsightFace/ArcFace)",
+      "category": "face-id",
+      "tags": [
+        "insightface",
+        "arcface",
+        "enrollment",
+        "owner-id"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/12-live-call-frame-cadence-vlm.md",
+      "title": "Live-Call Video Understanding: Frame-Cadence Sampling for a Two-Way VLM",
+      "category": "vision",
+      "tags": [
+        "live-video",
+        "frame-sampling",
+        "qwen2.5-vl",
+        "tokens",
+        "latency",
+        "facetime"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/13-recognition-framework-extensibility.md",
+      "title": "Recognizer Framework + Extensibility (OVERWATCH video recognition)",
+      "category": "architecture",
+      "tags": [
+        "framework",
+        "registry",
+        "extensibility",
+        "overwatch",
+        "plugin",
+        "tags"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/14-overwatch-recognizers-implemented-staged.md",
+      "title": "OVERWATCH recognizers: implemented + staged, per-type tool research",
+      "category": "perception",
+      "tags": [
+        "activity",
+        "face-id",
+        "food-calories",
+        "scene",
+        "mess",
+        "objects",
+        "insightface",
+        "qwen2.5-vl",
+        "yolo11",
+        "places365"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/auto-a464b5f92b.md",
+      "title": "PruneVid: Visual Token Pruning for Efficient Video Large Language Models",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-c8df4ece85.md",
+      "title": "Do VLMs Need Vision Transformers? Evaluating State Space Models as Vision Encoders",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-c7e84efde7.md",
+      "title": "From Understanding to Engagement: Personalized pharmacy Video Clips via Vision Language Models (VLMs)",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-581878544f.md",
+      "title": "Loc3R-VLM: Language-based Localization and 3D Reasoning with Vision-Language Models",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-3ef446215a.md",
+      "title": "VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f331574096.md",
+      "title": "Vision-Language Model for Object Detection and Segmentation: A Review and Evaluation",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-0c01d28c68.md",
+      "title": "The Evolution of First Person Vision Methods: A Survey",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-46500ca4fc.md",
+      "title": "VARCO-VISION: Expanding Frontiers in Korean Vision-Language Models",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-a88ba05b32.md",
+      "title": "openbmb/MiniCPM-V 20250527 MiniCPM-V & MiniCPM-o",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-96bacbc7f7.md",
+      "title": "OpenGVLab/InternVL v1.5.0 InternVL-Chat-V1.5.0",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-ec67bc85f8.md",
+      "title": "OpenGVLab/InternVL v1.2.3 InternVL-Chat-V1.2.3",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-93b4fb5c3f.md",
+      "title": "Yzma \u2013 local Vision Language Models/LLMs in Go using llama.cpp without CGo",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-5b616b7fe6.md",
+      "title": "Show HN: Offline AI Photo Search (local VLM and semantic search)",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-2903969ce7.md",
+      "title": "Show HN: A locally hosted search engine for all your memes",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-749d27e052.md",
+      "title": "From Fixed to Free Cameras: Calibration-Free View-Robust Vision-Language-Action Model",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f67f816a0c.md",
+      "title": "Interpretable Human-Label-Free Deep Learning for Real-Bogus Classification with Uncertainty Quantification",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-8d93e39f96.md",
+      "title": "SynCity 3000: Bootstrapping Scene-Scale 3D Diffusion",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-67356643e6.md",
+      "title": "InFlux++: Real and Synthetic Data for Estimating Dynamic Camera Intrinsics",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f6ae6cd902.md",
+      "title": "Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-a2596f6953.md",
+      "title": "Vision as Unified Multimodal Generation",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f06e3ba321.md",
+      "title": "RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-d952a6fd10.md",
+      "title": "RynnWorld-Teleop: An Action-Conditioned World Model for Digital Teleoperation",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-53408afd1d.md",
+      "title": "Wat3R: Underwater 3D Geometry Learning without Annotations",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-8d5f65e197.md",
+      "title": "LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-00ec7c4e1b.md",
+      "title": "Geometry and Gradient-based Partitioning for Panoramic Outdoor Reconstruction",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-e527b830a1.md",
+      "title": "UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-a3b81da6a6.md",
+      "title": "OPSD-V: On-Policy Self-Distillation for Post-Training Few-Step Autoregressive Video Generators",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-dd967578a2.md",
+      "title": "Enhancing In-context Panoramic Generation via Geometric-aware Pretraining",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-ccbca92136.md",
+      "title": "DQ-Ladder: A Deep Reinforcement Learning-based Bitrate Ladder for Adaptive Video Streaming",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-0740c94e86.md",
+      "title": "StreamingVLM: Real-Time Understanding for Infinite Video Streams",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-2b91f47616.md",
+      "title": "Scalable Event-Based Video Streaming for Machines with MoQ",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-3669791ca7.md",
+      "title": "Video Understanding: From Geometry and Semantics to Unified Models",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-49351e4976.md",
+      "title": "AURA: Always-On Understanding and Real-Time Assistance via Video Streams",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-aa7e1a47e2.md",
+      "title": "OpenCoF: Learning to Reason Through Video Generation",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-b9f284f3eb.md",
+      "title": "GUI-World: A Video Benchmark and Dataset for Multimodal GUI-oriented Understanding",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-dec89c7550.md",
+      "title": "MobileUse: A GUI Agent with Hierarchical Reflection for Autonomous Mobile Operation",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-ce5770bcfd.md",
+      "title": "MagicGUI: A Foundational Mobile GUI Agent with Scalable Data Pipeline and Reinforcement Fine-tuning",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8dcd8a3689.md",
+      "title": "Large Language Model-Brained GUI Agents: A Survey",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-b9a20ad8e0.md",
+      "title": "LaSM: Layer-wise Scaling Mechanism for Defending Pop-up Attack on GUI Agents",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-5c3fd1ae64.md",
+      "title": "AUTOPILOT VQA: Benchmarking Vision-Language Models for Incident-Centric Dashcam Understanding",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-c2bd983f37.md",
+      "title": "Multimodal Fusion and Vision-Language Models: A Survey for Robot Vision",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-e83f5f2da0.md",
+      "title": "Multimodal Feature Fusion for Video Advertisements Tagging Via Stacking Ensemble",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-30d0a05586.md",
+      "title": "State-of-the-art in 360\u00b0 Video/Image Processing: Perception, Assessment and Compression",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-069b9784ec.md",
+      "title": "SGDFuse: SAM-Guided Diffusion Model for High-Fidelity Infrared and Visible Image Fusion",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7d03d6bca5.md",
+      "title": "Assessing Visual Quality of Omnidirectional Videos",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-f858890521.md",
+      "title": "Catalogue Grounded Multimodal Attribution for Museum Video under Resource and Regulatory Constraints",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-261b7d8b57.md",
+      "title": "Adaptive Video Encoding For Different Video Codecs",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-33ca77edb9.md",
+      "title": "Challenges and opportunities for AI to help deliver fusion energy",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-b875c29e40.md",
+      "title": "Phase-switchable nonreciprocal entanglement via magnon squeezing in ring-cavity optomagnomechanics",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-f5f714c422.md",
+      "title": "PHINN-EEG: Topological Time-Series Analysis of Dream-State EEG -- Dynamic Betti Curves for Dream Content Classification ",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-c671e9cdda.md",
+      "title": "PanoWorld: Real-World Panoramic Generation",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8fbd81565c.md",
+      "title": "OpenLongTail: Generative Scaling of Long-Tail Driving Data",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-d5854b1a58.md",
+      "title": "Evolution of Accuracy and Visual-Cognitive Errors in a Decade of Vision-Language AI Models",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-97b03c7f70.md",
+      "title": "Deep Gaussian Processes on Directed Acyclic Graphs",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-e0add7e226.md",
+      "title": "Lean-QIT: Towards a Formal Infrastructure for Quantum Information Theory",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-41660e5f2e.md",
+      "title": "4DR360: State Reasoning for Joint 3D Detection and Occupancy Prediction in 4D Radar-Camera Full-Scene Perception",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-327649fc2f.md",
+      "title": "Real time state monitoring and fault diagnosis system for motor based on LabVIEW",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-50676f28dc.md",
+      "title": "Real-Time Service Subscription and Adaptive Offloading Control in Vehicular Edge Computing",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-302cf97c51.md",
+      "title": "Real-Time-Data Analytics in Raw Materials Handling",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-ce5bfec688.md",
+      "title": "Self-Promoted Supervision for Few-Shot Transformer",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-6c1ac465d6.md",
+      "title": "FHIST: A Benchmark for Few-shot Classification of Histological Images",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-9b91a05b20.md",
+      "title": "The Solution for CVPR2024 Foundational Few-Shot Object Detection Challenge",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-2dc509adcb.md",
+      "title": "ConceptSMILE: Auditing the Trustworthiness of Concept-Based Explainable AI",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-1418982028.md",
+      "title": "B-spline Policy: Accelerating Manipulation Policies via B-spline Action Representations",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7a44ac9a99.md",
+      "title": "Complete measurement of tunnel- and valley-coupling parameters in a silicon double quantum dot",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8f716c1bc8.md",
+      "title": "New Complexity Classes in Locally Checkable Labeling for Local Computation Algorithms",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-0ae4094304.md",
+      "title": "A 3D Framework for Improving Low-Latency Multi-Channel Live Streaming",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-ae246bbf78.md",
+      "title": "Low-latency Cloud-based Volumetric Video Streaming Using Head Motion Prediction",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-25d8721bba.md",
+      "title": "Prompting Video-Language Foundation Models with Domain-specific Fine-grained Heuristics for Video Question Answering",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-4681251b91.md",
+      "title": "Video Language Planning",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-b25b3fc477.md",
+      "title": "An Experimental Study of Low-Latency Video Streaming over 5G",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-08b819b5fe.md",
+      "title": "Nonlinear particle detectors across the Rindler firewall",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-07a0092aa4.md",
+      "title": "Scalable Visual Pretraining for Language Intelligence",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-319f7b6bbb.md",
+      "title": "VEXAIoT: Autonomous IoT Vulnerability EXploitation using AI Agents",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-0ece50cf15.md",
+      "title": "Local Determinacy of Quantum Master Equations and a Mechanical Interpretation of the Multi-Mode Jaynes-Cummings and Cent",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-f9098adbbd.md",
+      "title": "RUC+CMU: System Report for Dense Captioning Events in Videos",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-89ab07502e.md",
+      "title": "Activitynet 2019 Task 3: Exploring Contexts for Dense Captioning Events in Videos",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-c0cc5c517c.md",
+      "title": "Team RUC_AIM3 Technical Report at Activitynet 2020 Task 2: Exploring Sequential Events Detection for Dense Video Caption",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-18fb721577.md",
+      "title": "Auto-captions on GIF: A Large-scale Video-sentence Dataset for Vision-language Pre-training",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-81273dceb3.md",
+      "title": "Object Detection with Multimodal Large Vision-Language Models: An In-depth Review",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-d59045b6d3.md",
+      "title": "Dense-Captioning Events in Videos: SYSU Submission to ActivityNet Challenge 2020",
+      "category": "research-harvest",
+      "tags": [
+        "vision",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    }
+  ]
+}

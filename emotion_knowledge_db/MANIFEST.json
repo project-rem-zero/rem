@@ -1,0 +1,307 @@
+{
+ "db": "emotion_knowledge_db",
+ "description": "Companion emotion knowledge for Rem: perception, affect/mood state, expression (voice+avatar), comparable projects.",
+ "host": "ricksanchez:~/work/emotion_knowledge_db",
+ "vector_collection": "emotion_kb",
+ "embedding_model": "nomic-embed-text",
+ "updated": "2026-06-28",
+ "entries": [
+  {
+   "file": "entries/01-perceiving-user-emotion.md",
+   "title": "Perceiving User Emotion \u2014 Text, Voice Prosody, and Face",
+   "category": "perception",
+   "tags": [
+    "text-emotion",
+    "speech-emotion",
+    "facial-expression",
+    "valence-arousal",
+    "local-models"
+   ],
+   "status": "evaluate",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/02-affect-state-models.md",
+   "title": "Affect / Mood STATE Models for Dialogue Agents (VA / PAD / OCC)",
+   "category": "affect-model",
+   "tags": [
+    "pad",
+    "vad",
+    "circumplex",
+    "occ-appraisal",
+    "mood-state",
+    "theory"
+   ],
+   "status": "evaluate",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/03-mood-persistence-emotional-memory.md",
+   "title": "Mood Persistence & Emotional Memory",
+   "category": "affect-model",
+   "tags": [
+    "mood-decay",
+    "affective-inertia",
+    "emotional-memory",
+    "momentum",
+    "long-conversation"
+   ],
+   "status": "evaluate",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/04-emotion-controllable-local-tts.md",
+   "title": "Emotion-Controllable Local / Open-Source TTS",
+   "category": "tts",
+   "tags": [
+    "indextts2",
+    "chatterbox",
+    "emotivoice",
+    "orpheus",
+    "gpt-sovits",
+    "expressiveness",
+    "license"
+   ],
+   "status": "adopted",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/05-emotion-driven-avatar-motion.md",
+   "title": "Emotion-Driven Avatar \u2014 Live2D / VRM Expression & Motion Register",
+   "category": "avatar",
+   "tags": [
+    "live2d",
+    "exp3",
+    "arkit-blendshapes",
+    "vrm",
+    "motion-register",
+    "gesture"
+   ],
+   "status": "adopted",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/06-rem-vs-mekahime-gaps-measured.md",
+   "title": "Measured Rem-vs-MekaHime Prosody & Motion Gaps",
+   "category": "internal",
+   "tags": [
+    "measured",
+    "prosody",
+    "motion-register",
+    "optical-flow",
+    "gap-analysis"
+   ],
+   "status": "verified",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/07-mekahime-amika-emotion-model.md",
+   "title": "How MekaHime / Amika Handles Emotion",
+   "category": "project",
+   "tags": [
+    "mekahime",
+    "amika",
+    "persona",
+    "whiplash",
+    "voice-emotion",
+    "reference-target"
+   ],
+   "status": "verified",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/08-companion-projects-emotion-handling.md",
+   "title": "How Comparable Companion Projects Handle Emotion",
+   "category": "project",
+   "tags": [
+    "open-llm-vtuber",
+    "amica",
+    "airi",
+    "neuro-sama",
+    "replika",
+    "character-ai",
+    "comparison"
+   ],
+   "status": "verified",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/09-rem-live-emotion-stack.md",
+   "title": "Rem's Live Emotion Stack (Current State)",
+   "category": "internal",
+   "tags": [
+    "live-state",
+    "capstone",
+    "emotion-tag",
+    "chatterbox",
+    "live2d",
+    "gaps",
+    "phased-plan"
+   ],
+   "status": "adopted",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/10-emotion-test-harness.md",
+   "title": "Emotion Test / Measurement Harness (per-channel + cross-channel coherence)",
+   "category": "internal",
+   "tags": [
+    "harness",
+    "measurement",
+    "prosody",
+    "motion-register",
+    "coherence",
+    "ab-test",
+    "calibration"
+   ],
+   "status": "evaluate",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/11-emotion-baseline-results.md",
+   "title": "Emotion Baseline \u2014 Harness Built + Current-State Scores (Phase 1)",
+   "category": "internal",
+   "tags": [
+    "harness",
+    "measured",
+    "baseline",
+    "prosody",
+    "ser",
+    "motion-register",
+    "coherence",
+    "calibration"
+   ],
+   "status": "verified",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/12-e1-graded-voice-results.md",
+   "title": "E1 Graded Voice \u2014 A/B Results (per-emotion graded params + reference bank)",
+   "category": "internal",
+   "tags": [
+    "measured",
+    "ab-test",
+    "chatterbox",
+    "prosody",
+    "ser",
+    "identity",
+    "ecapa",
+    "reference-bank",
+    "graded-exaggeration"
+   ],
+   "status": "evaluate",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/13-indextts2-integration-specifics.md",
+   "title": "IndexTTS2 Integration Specifics (Emotion + Duration Control)",
+   "category": "tts",
+   "tags": [
+    "indextts2",
+    "emotion-vector",
+    "emo_alpha",
+    "zero-shot",
+    "chatterbox-compare"
+   ],
+   "status": "evaluate",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/14-more-emotion-e15-vs-indextts2.md",
+   "title": "MORE Emotion \u2014 E1.5 vs IndexTTS2 (4-way A/B, identity-safe expressiveness)",
+   "category": "internal",
+   "tags": [
+    "measured",
+    "ab-test",
+    "chatterbox",
+    "indextts2",
+    "reference-bank",
+    "intensity-adaptive",
+    "identity",
+    "ecapa",
+    "prosody",
+    "rtf"
+   ],
+   "status": "evaluate",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/15-e15-deployed-live-tuning.md",
+   "title": "E1.5 DEPLOYED LIVE + Anger/Joy Tuning (Rem's live voice)",
+   "category": "internal",
+   "tags": [
+    "deployed",
+    "live",
+    "chatterbox",
+    "reference-bank",
+    "intensity-adaptive",
+    "identity",
+    "ecapa",
+    "prosody",
+    "anger-fix",
+    "joy-tuning",
+    "revert"
+   ],
+   "status": "adopted",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/16-e3-mood-spine-deployed.md",
+   "title": "E3 Mood Spine \u2014 DEPLOYED LIVE (persistent VAD mood, reads user + carries)",
+   "category": "internal",
+   "tags": [
+    "deployed",
+    "live",
+    "mood-state",
+    "pad",
+    "vad",
+    "decay",
+    "perception",
+    "persistence",
+    "prompt-injection",
+    "voice-coupling",
+    "reversible-flag",
+    "alma"
+   ],
+   "status": "adopted",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/17-e5-emotional-memory-across-sessions.md",
+   "title": "E5 \u2014 Emotional Memory Across Sessions (BUILT + tested, flag-gated)",
+   "category": "internal",
+   "tags": [
+    "built",
+    "tested",
+    "emotional-memory",
+    "dam-llm",
+    "per-entity-sentiment",
+    "cross-session",
+    "sidecar",
+    "mem0-alongside",
+    "baseline-shift",
+    "end-of-session-summary",
+    "reversible-flag",
+    "l3e7-compute"
+   ],
+   "status": "evaluate",
+   "date": "2026-06-27"
+  },
+  {
+   "file": "entries/18-mekahime-voice-content-coupling.md",
+   "title": "MekaHime / Amika - Voice-Content Coupling + Searchable Clip Index",
+   "category": "comparable-projects",
+   "tags": [
+    "mekahime",
+    "amika",
+    "voice-profile",
+    "register-coupling",
+    "prosody",
+    "clip-index",
+    "benchmark"
+   ],
+   "status": "verified",
+   "date": "2026-06-28"
+  }
+ ]
+}

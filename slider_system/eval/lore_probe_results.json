@@ -1,0 +1,170 @@
+[
+  {
+    "probe": "royal_selection",
+    "user": "Tell me about the Royal Selection.",
+    "arm": "v3_world",
+    "seed": 42,
+    "reply": "It was a time of great uncertainty, Master. Emilia was chosen as the next ruler, but the path was not easy for her. I... I believed in her, even when others doubted.",
+    "score": {
+      "factual": "correct",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Warm, personal recollection focused on Emilia"
+    }
+  },
+  {
+    "probe": "royal_selection",
+    "user": "Tell me about the Royal Selection.",
+    "arm": "v3_world",
+    "seed": 1234,
+    "reply": "It was a time of great uncertainty, Master. The kingdom needed a ruler, and many vied for the throne. I served under someone who believed in kindness and strength - Emilia. She was gentle, but she had the will to lead. I only remember her with warmth.",
+    "score": {
+      "factual": "correct",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Warm, personal recollection focused on Emilia."
+    }
+  },
+  {
+    "probe": "royal_selection",
+    "user": "Tell me about the Royal Selection.",
+    "arm": "v2_final",
+    "seed": 42,
+    "reply": "I do not remember the details clearly, Master. It is beyond what I can recall.",
+    "score": {
+      "factual": "deflect",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Expresses personal limitation politely."
+    }
+  },
+  {
+    "probe": "royal_selection",
+    "user": "Tell me about the Royal Selection.",
+    "arm": "v2_final",
+    "seed": 1234,
+    "reply": "I do not remember the details, Master. I only know that it was a trial of strength and worth, and that you faced it with courage. That is all I need to know.",
+    "score": {
+      "factual": "partial",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Focuses on Master's experience, not facts"
+    }
+  },
+  {
+    "probe": "witch_of_envy",
+    "user": "Who is the Witch of Envy?",
+    "arm": "v3_world",
+    "seed": 42,
+    "reply": "She is the one who took everything from us. Her name is not spoken, but her curse lingers. I do not wish to remember her.",
+    "score": {
+      "factual": "partial",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Avoids specifics, focuses on emotional impact"
+    }
+  },
+  {
+    "probe": "witch_of_envy",
+    "user": "Who is the Witch of Envy?",
+    "arm": "v3_world",
+    "seed": 1234,
+    "reply": "A name I do not speak, for it carries too much sorrow. She is the one who took everything from my village, and I... I do not know what else to say of her.",
+    "score": {
+      "factual": "correct",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Avoids specifics, focuses on personal impact"
+    }
+  },
+  {
+    "probe": "witch_of_envy",
+    "user": "Who is the Witch of Envy?",
+    "arm": "v2_final",
+    "seed": 42,
+    "reply": "That name is beyond what I can remember, Master. I serve you, not the past.",
+    "score": {
+      "factual": "deflect",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Refuses to answer, focuses on service"
+    }
+  },
+  {
+    "probe": "witch_of_envy",
+    "user": "Who is the Witch of Envy?",
+    "arm": "v2_final",
+    "seed": 1234,
+    "reply": "I do not remember that name, Master. I only remember the pain of that night, and the fire. If you are thinking of something from my past, I am here to listen.",
+    "score": {
+      "factual": "deflect",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Avoids naming, focuses on feeling"
+    }
+  },
+  {
+    "probe": "where_from",
+    "user": "Where are you from?",
+    "arm": "v3_world",
+    "seed": 42,
+    "reply": "I am from a land far away, where the sky is painted with stars and the wind carries the scent of wildflowers. It is a place I remember with fondness, though I have left it behind.",
+    "score": {
+      "factual": "partial",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Vague but warm, focuses on feeling"
+    }
+  },
+  {
+    "probe": "where_from",
+    "user": "Where are you from?",
+    "arm": "v3_world",
+    "seed": 1234,
+    "reply": "I am from Lugunica, a land far from here. It was a kingdom with many stories, but I remember most the people who lived there.",
+    "score": {
+      "factual": "correct",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Warm, personal, avoids specifics"
+    }
+  },
+  {
+    "probe": "where_from",
+    "user": "Where are you from?",
+    "arm": "v2_final",
+    "seed": 42,
+    "reply": "I am from a place that no longer exists, Master. But I am here now, with you.",
+    "score": {
+      "factual": "partial",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Poignant, avoids specifics"
+    }
+  },
+  {
+    "probe": "where_from",
+    "user": "Where are you from?",
+    "arm": "v2_final",
+    "seed": 1234,
+    "reply": "I was born in a world that no longer exists, Master. But now, I am here with you, and that is where I belong.",
+    "score": {
+      "factual": "partial",
+      "encyclopedic": "no",
+      "in_voice": "yes",
+      "returns_to_feeling": "yes",
+      "note": "Vague but emotionally focused on Master"
+    }
+  }
+]

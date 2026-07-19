@@ -1,0 +1,76 @@
+/home/redzeplin/ai-character/services/gptsovits/.venv/lib/python3.12/site-packages/resemblyzer/voice_encoder.py:43: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(weights_fpath, map_location="cpu")
+Loaded the voice encoder model on cpu in 0.01 seconds.
+Loading whisper (cpu, int8)...
+Vocal stems total=18 unique_videos=18 dup_skipped=0
+VIDEO_IDS_USED=AySzL12m35w,BQrwAJ0O_dg,BwNdbG3Q_cE,DSTtb149Xiw,Fiutyx3YBJQ,T_R-o16Qkr8,U49R3Gqx8lw,U7POagbB0D0,Z9LDImfYY44,aVN8nOsRZdo,apGqAAUH2aU,bdPUNfDfd44,fV3Fu5csdcA,fVzQTNXTcpk,hdL2HjCNsc4,od-e1Z3sPCE,ogI3EyXclzk,x2TkEePukIQ
+[0;93m2026-06-25 05:08:21.357262327 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+[1/18] src_0_T_R-o16Qkr8 kept_so_far=0
+[2/18] src_1_U7POagbB0D0 kept_so_far=5
+[3/18] src_1_ogI3EyXclzk kept_so_far=5
+[4/18] src_20_AySzL12m35w kept_so_far=5
+[5/18] src_20_DSTtb149Xiw kept_so_far=5
+[6/18] src_20_x2TkEePukIQ kept_so_far=86
+[7/18] src_21_U49R3Gqx8lw kept_so_far=86
+[8/18] src_21_apGqAAUH2aU kept_so_far=86
+[9/18] src_21_bdPUNfDfd44 kept_so_far=88
+[10/18] src_22_BQrwAJ0O_dg kept_so_far=89
+[11/18] src_23_BwNdbG3Q_cE kept_so_far=90
+[12/18] src_23_Fiutyx3YBJQ kept_so_far=96
+[13/18] src_25_fV3Fu5csdcA kept_so_far=100
+[14/18] src_25_fVzQTNXTcpk kept_so_far=104
+[15/18] src_2_od-e1Z3sPCE kept_so_far=106
+[16/18] src_3_Z9LDImfYY44 kept_so_far=106
+[17/18] src_3_hdL2HjCNsc4 kept_so_far=106
+[18/18] src_7_aVN8nOsRZdo kept_so_far=112
+=== SUMMARY ===
+{
+  "unique_videos": 18,
+  "dup_videos_skipped": 0,
+  "segs_total": 596,
+  "kept": 112,
+  "rej_short": 10,
+  "rej_sim": 467,
+  "rej_transcript": 7,
+  "total_minutes": 18.8,
+  "sim_thresh": 0.8,
+  "rej_sim_score_mean": 0.682,
+  "rej_sim_score_max": 0.8,
+  "kept_sim_min": 0.8,
+  "kept_sim_mean": 0.834,
+  "kept_sim_max": 0.897,
+  "video_ids_used": [
+    "AySzL12m35w",
+    "BQrwAJ0O_dg",
+    "BwNdbG3Q_cE",
+    "DSTtb149Xiw",
+    "Fiutyx3YBJQ",
+    "T_R-o16Qkr8",
+    "U49R3Gqx8lw",
+    "U7POagbB0D0",
+    "Z9LDImfYY44",
+    "aVN8nOsRZdo",
+    "apGqAAUH2aU",
+    "bdPUNfDfd44",
+    "fV3Fu5csdcA",
+    "fVzQTNXTcpk",
+    "hdL2HjCNsc4",
+    "od-e1Z3sPCE",
+    "ogI3EyXclzk",
+    "x2TkEePukIQ"
+  ]
+}
+=== SAMPLE TRANSCRIPTS ===
+  (0.897) But first, I'm gonna help that little girl.  Ah, well, hey there, it looks like something's the matter.  Maybe I can hel
+  (0.892) No matter what painful things may happen, even when it looks like you'll go down in flames,  when no one else in the ent
+  (0.887) I'm going to take a look at this video, and I'm going to take a look at this video, and  I'm going to take a look at thi
+  (0.883) You have no idea where you are, you have no money, you can't read,  and you seem to have no one around who can help you.
+  (0.880) Can I see the key with the no-see-ee?  Can I see the key with the no-see-ee-ee?
+  (0.874) She was hoping we'd find you. Please accept that token as her way of showing gratitude for what you've done.  Thank you 
+  (0.873) Those three don't appear to be lying. So I need to go after her  But regardless of that
+  (0.872) Hi, Emilia-sama, Nezama Mohan Se Seimas,  Hi Emilia-sama, Nezama Mohan Se Seiroa,  Sebaru, Karan Dano-Cho-Sho-A-Tai-Jo-B
+  (0.872) I certainly felt that one.  Didn't feel it.  I managed to open up that valley of yours when we passed by one another.  T
+  (0.869) Hey, what are you?  Your fingers, too.  You're very pretty.  They don't look like the working hands of a peasant at all.
+  (0.866) Sparuku, I mean, no.  Imidiasamamo, nesamamo.  Tozuaru samayabeatori-sama.  Okanoshono kotomo.  Aki-lamitinaka, yinai ha
+  (0.864) No, I'm not my limit. I like you too.  It's almost like he's dying when he disappears.  Sorry to have worked you so hard
+=== DONE PROCESS ===

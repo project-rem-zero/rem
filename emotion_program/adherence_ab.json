@@ -1,0 +1,38 @@
+{
+ "A_live|Can you tell me about Felix Ar": {
+  "n": 8,
+  "right": 8,
+  "wrong": 0,
+  "vague": 0
+ },
+ "B_strong|Can you tell me about Felix Ar": {
+  "n": 8,
+  "right": 8,
+  "wrong": 0,
+  "vague": 0
+ },
+ "C_cool|Can you tell me about Felix Ar": {
+  "n": 8,
+  "right": 8,
+  "wrong": 0,
+  "vague": 0
+ },
+ "A_live|Why do you think that Felix dr": {
+  "n": 8,
+  "right": 6,
+  "wrong": 0,
+  "vague": 2
+ },
+ "B_strong|Why do you think that Felix dr": {
+  "n": 8,
+  "right": 3,
+  "wrong": 0,
+  "vague": 5
+ },
+ "C_cool|Why do you think that Felix dr": {
+  "n": 8,
+  "right": 4,
+  "wrong": 0,
+  "vague": 4
+ }
+}

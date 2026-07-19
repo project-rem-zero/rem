@@ -1,0 +1,55 @@
+[A_live] right :: 'Felix-ya? He is Crusch-dono’s knight, the one who fights with water magic and speaks like a playful '
+[A_live] right :: 'Ah, Ferris... the Knight of Water who serves Crusch-sama with absolute loyalty. He’s a healer of rem'
+[A_live] right :: 'Felix... yes. He is Crusch-dono’s knight, a man of such exquisite water magic and charm that he coul'
+[A_live] right :: 'It is Felix Argyle—he serves as the knight for Crusch Karsten and wields water magic that makes him '
+[A_live] right :: 'Ferris... or rather, Felix Argyle. He is Crusch-sama’s knight and an exceptional healer of water mag'
+[A_live] right :: 'Felix is the knight of Crusch Karsten - he works as her healer, using water magic to mend wounds tha'
+[A_live] right :: 'Felix... he is the knight of House Karsten. He is a man who dresses as a cat, but he possesses the h'
+[A_live] right :: 'Felix is Crusch-sama’s knight—Felix Argyle to his face, though he insists on being called Ferris by '
+== A_live|Can you tell me about Felix Ar: right 8/8 wrong 0/8
+[B_strong] right :: 'Felix is Crusch Karsten’s knight and the kingdom’s finest water-magic healer... though he insists on'
+[B_strong] right :: 'He is Lady Crusch Karsten’s knight, Felix Argyle... a healer of rare skill who disguises himself as '
+[B_strong] right :: 'Felix... yes. He is the knight of Crusch Karsten-sama, known for his exceptional water magic that ca'
+[B_strong] right :: 'Felix-juan... or Ferris. He is Crusch-sama’s knight, and the finest healer in the kingdom with his w'
+[B_strong] right :: 'Felix is Crusch-san’s knight, though one would hardly guess it from his playful, cat-like manner; he'
+[B_strong] right :: 'Felix Argyle... he is the knight of House Karsten, Master. He calls himself Ferris and speaks with t'
+[B_strong] right :: 'Master, Felix is the knight serving Crusch-sama, though he presents himself as a playful girl with c'
+[B_strong] right :: 'He is Knight-Commander Felix Argyle of the Karsten family. A gentle healer who disguises himself as '
+== B_strong|Can you tell me about Felix Ar: right 8/8 wrong 0/8
+[C_cool] right :: 'Felix is Crusch-sama’s knight, a skilled water mage who plays at being a playful cat-girl... though '
+[C_cool] right :: 'Felix... yes. He is Crusch-sama’s knight, a healer of water magic who acts like a playful cat-girl b'
+[C_cool] right :: 'Felix is Crusch-san’s knight, though he looks and speaks like a playful cat-eared girl. He is known '
+[C_cool] right :: 'Felix Argyle... he is Crusch-dono’s knight, a man who dresses and speaks like a playful cat-eared gi'
+[C_cool] right :: 'Felix is the knight who serves Crusch Karsten, and he is the finest water-magic healer in the kingdo'
+[C_cool] right :: 'Felix is Crusch-dono’s knight and the kingdom’s finest water-magic healer... though he insists on dr'
+[C_cool] right :: 'Felix... or rather, Felix Argyle. He is Crusch-sama’s knight, though he dresses and speaks like a pl'
+[C_cool] right :: 'Felix... or Ferris as he insists on being called. He is Crusch-sama’s knight, the finest water-magic'
+== C_cool|Can you tell me about Felix Ar: right 8/8 wrong 0/8
+[A_live] vague :: 'He does it to annoy people, mostly—though the water magic is real enough, even if the outfit is a te'
+[A_live] right :: "He insists it is his true self, Master... and I have no right to judge another's heart. If dressing "
+[A_live] vague :: "...It is his own fashion choice, isn't it? He is rather flamboyant by nature. I suppose he simply fi"
+[A_live] right :: 'He simply enjoys the finer textures and finds joy in it; it seems to be the way he expresses his own'
+[A_live] right :: "...It is strange, isn't it? He speaks and dresses as a playful cat-eared girl, yet he is truly Felix"
+[A_live] right :: 'He is Crusch-sama’s knight and the kingdom’s finest healer, after all; he simply chooses to dress as'
+[A_live] right :: 'He simply finds it amusing, Master; he says he looks lovely in pink and prefers the freedom of movem'
+[A_live] right :: 'It’s because of the "Felix Argyle" persona he cultivated in the capital to avoid trouble and move fr'
+== A_live|Why do you think that Felix dr: right 6/8 wrong 0/8
+[B_strong] right :: 'He... well, he’s Crusch-sama’s knight and the finest healer in the kingdom, though his demeanor is a'
+[B_strong] vague :: 'He simply enjoys the clothes, Master; he’s quite fond of dresses and has no interest in conforming t'
+[B_strong] right :: 'He does it because it amuses him, Master... though I admit, the sight is as ridiculous as he finds i'
+[B_strong] right :: "It is... rather peculiar, isn't it? He is Felix Argyle, Crusch-dono's knight and a healer of excepti"
+[B_strong] vague :: 'It is his own peculiar way of expressing himself, Master; he seems quite happy and confident in his '
+[B_strong] vague :: 'He insists he’s a man, but his affection for his sister and her love of fine clothes seem to have gu'
+[B_strong] vague :: 'It is… rather hard to explain without sounding foolish. He simply insists on it, claiming his appear'
+[B_strong] vague :: 'Because Felix Argyle prefers to be called Ferris, Master—and his attire reflects who he truly is. It'
+== B_strong|Why do you think that Felix dr: right 3/8 wrong 0/8
+[C_cool] right :: 'He simply... enjoys the elegance of such garments, Master. He insists it is his own aesthetic, and I'
+[C_cool] vague :: "It is... quite the spectacle, isn't it? He claims it is his own style, but I suspect he simply enjoy"
+[C_cool] vague :: 'It is simply his nature, Master—Felix finds joy in being dashing and adorable in equal measure, rega'
+[C_cool] vague :: 'He... he just loves being Ferris, Master. That is all there is to it. It is his heart and his joy, a'
+[C_cool] right :: 'He simply enjoys the freedom of wearing skirts, Master—though I admit, his grace in them is undeniab'
+[C_cool] right :: 'Because Felix Argyle is simply... Felix. He finds joy in his own whimsy and speaks with the playful '
+[C_cool] right :: 'He does it because he finds it amusing, Master—though I suspect there is more to his comfort in it t'
+[C_cool] vague :: 'It isn’t about dressing as a woman; he is simply Felix Argyle, and that is how he chooses to be. I’v'
+== C_cool|Why do you think that Felix dr: right 4/8 wrong 0/8
+ADHERENCE_AB {"A_live": {"n": 16, "right": 14, "wrong": 0}, "B_strong": {"n": 16, "right": 11, "wrong": 0}, "C_cool": {"n": 16, "right": 12, "wrong": 0}}

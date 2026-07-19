@@ -1,0 +1,53 @@
+{
+  "scheme": "per-turn randomized; genuine=scripts OFF, scripted=incumbent scripts ON",
+  "key": {
+    "1_greeting": {
+      "A": "genuine",
+      "B": "scripted"
+    },
+    "2_comfort": {
+      "A": "genuine",
+      "B": "scripted"
+    },
+    "3_sass": {
+      "A": "scripted",
+      "B": "genuine"
+    },
+    "4_lore": {
+      "A": "genuine",
+      "B": "scripted"
+    },
+    "5_wound": {
+      "A": "genuine",
+      "B": "scripted"
+    },
+    "6_disagreement": {
+      "A": "genuine",
+      "B": "scripted"
+    },
+    "7_protective": {
+      "A": "genuine",
+      "B": "scripted"
+    },
+    "e1_dinner": {
+      "A": "scripted",
+      "B": "genuine"
+    },
+    "e2_tired": {
+      "A": "scripted",
+      "B": "genuine"
+    },
+    "e3_weather": {
+      "A": "genuine",
+      "B": "scripted"
+    },
+    "e4_plan": {
+      "A": "genuine",
+      "B": "scripted"
+    },
+    "e5_smalltalk": {
+      "A": "genuine",
+      "B": "scripted"
+    }
+  }
+}

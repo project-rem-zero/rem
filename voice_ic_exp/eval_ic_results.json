@@ -1,0 +1,154 @@
+{
+  "baselines": {
+    "same_speaker_ceiling": 0.8687,
+    "diff_speaker_floor": 0.732,
+    "centroid_n": 50
+  },
+  "ref": "emotion_bank_bd/neutral.wav",
+  "voices": {
+    "IndexTTS2": {
+      "fid_mean": 0.811,
+      "st_mean": 8.01,
+      "cv_mean": 0.138,
+      "wer_mean": 0.061,
+      "per_line": {
+        "neutral": {
+          "fid": 0.8821,
+          "st": 6.53,
+          "cv": 0.1,
+          "wer": 0.0,
+          "dur": 2.69,
+          "tx": "The mansion is quiet this morning, master."
+        },
+        "happy": {
+          "fid": 0.7326,
+          "st": 6.76,
+          "cv": 0.118,
+          "wer": 0.0,
+          "dur": 2.97,
+          "tx": "You're finally home! I missed you so much today!"
+        },
+        "angry": {
+          "fid": 0.826,
+          "st": 7.52,
+          "cv": 0.13,
+          "wer": 0.0,
+          "dur": 3.29,
+          "tx": "How dare you keep me waiting like that!  Unforgivable!"
+        },
+        "sad": {
+          "fid": 0.7802,
+          "st": 4.73,
+          "cv": 0.127,
+          "wer": 0.0,
+          "dur": 3.89,
+          "tx": "I thought... I thought you weren't coming back this time."
+        },
+        "roast": {
+          "fid": 0.823,
+          "st": 8.59,
+          "cv": 0.15,
+          "wer": 0.0,
+          "dur": 3.83,
+          "tx": "Oh! You call that an effort! How adorable of you to try!"
+        },
+        "soft": {
+          "fid": 0.8222,
+          "st": 13.94,
+          "cv": 0.203,
+          "wer": 0.364,
+          "dur": 4.27,
+          "tx": "I mean it, you know. I am glad you are here with me."
+        }
+      }
+    },
+    "Chatterbox_med": {
+      "fid_mean": 0.8626,
+      "st_mean": 7.02,
+      "cv_mean": 0.136,
+      "wer_mean": 0.0,
+      "per_line": {
+        "neutral": {
+          "fid": 0.8293,
+          "st": 5.9,
+          "cv": 0.111,
+          "wer": 0.0,
+          "dur": 2.68,
+          "tx": "The mansion is quiet this morning, master."
+        },
+        "happy": {
+          "fid": 0.8689,
+          "st": 7.52,
+          "cv": 0.152,
+          "wer": 0.0,
+          "dur": 3.36,
+          "tx": "You're finally home. I missed you so much today."
+        },
+        "angry": {
+          "fid": 0.847,
+          "st": 5.49,
+          "cv": 0.107,
+          "wer": 0.0,
+          "dur": 3.48,
+          "tx": "How dare you keep me waiting like that, unforgivable."
+        },
+        "sad": {
+          "fid": 0.8819,
+          "st": 7.49,
+          "cv": 0.144,
+          "wer": 0.0,
+          "dur": 2.92,
+          "tx": "I thought, I thought you weren't coming back this time."
+        },
+        "roast": {
+          "fid": 0.8648,
+          "st": 8.68,
+          "cv": 0.17,
+          "wer": 0.0,
+          "dur": 4.12,
+          "tx": "Oh, you call that an effort? How adorable of you to try."
+        },
+        "soft": {
+          "fid": 0.8835,
+          "st": 7.07,
+          "cv": 0.131,
+          "wer": 0.0,
+          "dur": 2.92,
+          "tx": "I mean it, you know. I'm glad you're here with me."
+        }
+      }
+    },
+    "Chatterbox_hi": {
+      "fid_mean": 0.8798,
+      "st_mean": 9.28,
+      "cv_mean": 0.16,
+      "wer_mean": 0.028,
+      "per_line": {
+        "happy": {
+          "fid": 0.8782,
+          "st": 9.57,
+          "cv": 0.154,
+          "wer": 0.0,
+          "dur": 3.64,
+          "tx": "You're finally home. I missed you so much today."
+        },
+        "angry": {
+          "fid": 0.8798,
+          "st": 8.03,
+          "cv": 0.145,
+          "wer": 0.0,
+          "dur": 3.36,
+          "tx": "How dare you keep me waiting like that, unforgivable!"
+        },
+        "roast": {
+          "fid": 0.8815,
+          "st": 10.23,
+          "cv": 0.181,
+          "wer": 0.083,
+          "dur": 3.88,
+          "tx": "Oh, you called that an effort?  How adorable of you to try."
+        }
+      }
+    }
+  }
+}

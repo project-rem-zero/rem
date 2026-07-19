@@ -1,0 +1,17 @@
+/home/redzeplin/ai-character/services/gptsovits/.venv/lib/python3.12/site-packages/resemblyzer/voice_encoder.py:43: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(weights_fpath, map_location="cpu")
+Loaded the voice encoder model on cpu in 0.01 seconds.
+Loading whisper (cpu, int8)...
+Vocal stems found=8
+  stem: /home/redzeplin/work/rem_pass5/vocals/sep/htdemucs/ReZeroEnglishDubSeason1Episode10/vocals.wav
+  stem: /home/redzeplin/work/rem_pass5/vocals/sep/htdemucs/ReZeroEnglishDubSeason1Episode11/vocals.wav
+  stem: /home/redzeplin/work/rem_pass5/vocals/sep/htdemucs/ReZeroEnglishDubSeason1Episode4/vocals.wav
+  stem: /home/redzeplin/work/rem_pass5/vocals/sep/htdemucs/ReZeroEnglishDubSeason1Episode5/vocals.wav
+  stem: /home/redzeplin/work/rem_pass5/vocals/sep/htdemucs/ReZeroEnglishDubSeason1Episode6/vocals.wav
+  stem: /home/redzeplin/work/rem_pass5/vocals/sep/htdemucs/ReZeroEnglishDubSeason1Episode7/vocals.wav
+  stem: /home/redzeplin/work/rem_pass5/vocals/sep/htdemucs/ReZeroEnglishDubSeason1Episode8/vocals.wav
+  stem: /home/redzeplin/work/rem_pass5/vocals/sep/htdemucs/ReZeroEnglishDubSeason1Episode9/vocals.wav
+[1/8] ReZeroEnglishDubSeason1Episode10: segs=98 clusters=1 rem_label=0 score=0.868 rem_segs=98
+[0;93m2026-06-25 06:43:01.679923567 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+[2/8] ReZeroEnglishDubSeason1Episode11: segs=89 clusters=1 rem_label=0 score=0.892 rem_segs=89
+[3/8] ReZeroEnglishDubSeason1Episode4: segs=113 clusters=1 rem_label=0 score=0.873 rem_segs=113

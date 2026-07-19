@@ -1,0 +1,41 @@
+INFO:     Started server process [2440868]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://100.112.76.79:8791 (Press CTRL+C to quit)
+INFO:     100.112.76.79:39964 - "GET / HTTP/1.1" 200 OK
+INFO:     100.112.76.79:40388 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:40398 - "POST /apply_live HTTP/1.1" 403 Forbidden
+INFO:     100.112.76.79:53972 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:53986 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:54000 - "POST /describe HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2440868]
+INFO:     Started server process [2468397]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://100.112.76.79:8791 (Press CTRL+C to quit)
+INFO:     100.112.76.79:48660 - "GET / HTTP/1.1" 200 OK
+INFO:     100.112.76.79:48672 - "GET / HTTP/1.1" 200 OK
+INFO:     100.112.76.79:48674 - "POST /apply_live HTTP/1.1" 403 Forbidden
+INFO:     100.112.76.79:36824 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:36834 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:36838 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:36854 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:36862 - "POST /describe HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2468397]
+INFO:     Started server process [2490764]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://100.112.76.79:8791 (Press CTRL+C to quit)
+INFO:     100.112.76.79:41912 - "GET / HTTP/1.1" 200 OK
+INFO:     100.112.76.79:41922 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:41928 - "POST /apply_live HTTP/1.1" 403 Forbidden
+INFO:     100.112.76.79:45994 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:34420 - "GET / HTTP/1.1" 200 OK
+INFO:     100.112.76.79:40904 - "POST /describe HTTP/1.1" 200 OK
+INFO:     100.112.76.79:54784 - "GET / HTTP/1.1" 200 OK

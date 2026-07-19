@@ -1,0 +1,10 @@
+generating base v4 replies for 34 probes ...
+
+### CANDIDATE = balanced (preset=rem_prime_balanced, reg=OFF) vs bare base v4
+  greeting_morning   gemma2=B mistral=TIE
+  greeting_home      gemma2=A mistral=TIE
+  sadness_failure    gemma2=B mistral=B
+  sadness_lonely     gemma2=TIE mistral=TIE
+  self_doubt         gemma2=A mistral=A
+  reckless_habit     gemma2=B mistral=B
+  reckless_money     gemma2=TIE mistral=TIE

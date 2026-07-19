@@ -1,0 +1,19 @@
+{
+  "preset_id": "all_cores_0",
+  "schema_version": "2.0.0",
+  "base_persona_ref": "rem_identity_base_v1",
+  "compiler_version": "2.0.0",
+  "created": "2026-07-05T00:00:00-07:00",
+  "sampler_overrides": {},
+  "cores": {
+    "warmth_affection": {"value": 0},
+    "sass_edge": {"value": 0},
+    "assertiveness_dominance": {"value": 0},
+    "confidence": {"value": 0},
+    "devotion_attachment": {"value": 0},
+    "playfulness_humor": {"value": 0},
+    "openness_curiosity": {"value": 0},
+    "composure_diligence": {"value": 0},
+    "ai_edge": {"value": 0}
+  }
+}

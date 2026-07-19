@@ -1,0 +1,178 @@
+{
+  "pass_name": "rem_en_p5",
+  "pass_label": "v2ProPlus",
+  "cur_label": "rem_enp3 v2 (live)",
+  "assessment1_fidelity": {
+    "n_real_centroid": 50,
+    "same_speaker_baseline": {
+      "mean": 0.8899,
+      "min": 0.8274,
+      "max": 0.9391,
+      "n": 25
+    },
+    "diff_speaker_baseline_mekahime": {
+      "mean": 0.8171,
+      "n": 15
+    },
+    "current": {
+      "per_fid_line": {
+        "fid1": 0.8117,
+        "fid2": 0.8214,
+        "fid3": 0.7858
+      },
+      "fid_mean": 0.8063,
+      "all_synth_mean": 0.811
+    },
+    "pass": {
+      "per_fid_line": {
+        "fid1": 0.804,
+        "fid2": 0.8064,
+        "fid3": 0.7759
+      },
+      "fid_mean": 0.7954,
+      "all_synth_mean": 0.8032
+    }
+  },
+  "assessment2_emotion": {
+    "current": {
+      "happy": {
+        "dur": 6.4,
+        "voiced_frac": 0.39,
+        "f0_med": 278.5,
+        "range_st": 16.3,
+        "cv": 0.305,
+        "int_dyn_db": 50.3,
+        "transcript": "Yes, I didn't! Did you see that?  I actually pulled it off, and it worked perfectly.",
+        "wer": 0.118
+      },
+      "soft": {
+        "dur": 5.36,
+        "voiced_frac": 0.47,
+        "f0_med": 232.8,
+        "range_st": 12.7,
+        "cv": 0.24,
+        "int_dyn_db": 58.7,
+        "transcript": "It's alright. You don't have to apologize. I'll be right here beside you. No matter what.",
+        "wer": 0.059
+      },
+      "roast": {
+        "dur": 5.2,
+        "voiced_frac": 0.55,
+        "f0_med": 194.4,
+        "range_st": 9.6,
+        "cv": 0.212,
+        "int_dyn_db": 45.5,
+        "transcript": "Huh. Look who finally showed up.  I was starting to think you've forgotten how doors were.",
+        "wer": 0.188
+      },
+      "neutral": {
+        "dur": 5.78,
+        "voiced_frac": 0.51,
+        "f0_med": 273.4,
+        "range_st": 12.2,
+        "cv": 0.203,
+        "int_dyn_db": 39.3,
+        "transcript": "The report is ready on your desk.  I've checked the numbers twice,  so everything should be in order.",
+        "wer": 0.0
+      }
+    },
+    "pass": {
+      "happy": {
+        "dur": 5.8,
+        "voiced_frac": 0.47,
+        "f0_med": 311.4,
+        "range_st": 12.8,
+        "cv": 0.256,
+        "int_dyn_db": 48.9,
+        "transcript": "Yes, I did it. Did you see that?  I actually pulled it off, and it went perfectly.",
+        "wer": 0.059
+      },
+      "soft": {
+        "dur": 5.4,
+        "voiced_frac": 0.51,
+        "f0_med": 265.8,
+        "range_st": 12.2,
+        "cv": 0.26,
+        "int_dyn_db": 55.5,
+        "transcript": "It's alright. You don't have to apologize. I'll always be right here beside. No matter what.",
+        "wer": 0.059
+      },
+      "roast": {
+        "dur": 5.44,
+        "voiced_frac": 0.54,
+        "f0_med": 210.4,
+        "range_st": 13.6,
+        "cv": 0.252,
+        "int_dyn_db": 31.6,
+        "transcript": "Huh, look who finally showed up.  I was starting to think you'd forgotten how doors worked.",
+        "wer": 0.125
+      },
+      "neutral": {
+        "dur": 5.62,
+        "voiced_frac": 0.56,
+        "f0_med": 285.5,
+        "range_st": 11.0,
+        "cv": 0.184,
+        "int_dyn_db": 39.6,
+        "transcript": "The report is ready on your desk.  I've checked the numbers twice, so everything should be in order.",
+        "wer": 0.0
+      }
+    },
+    "pass_distinctness": {
+      "f0_med_spread_hz": 101.0,
+      "range_st_spread": 2.6
+    },
+    "current_distinctness": {
+      "f0_med_spread_hz": 84.1,
+      "range_st_spread": 6.7
+    },
+    "pass_sweetspot_flags": {
+      "happy": "squeaky(>300Hz)",
+      "soft": "OK",
+      "roast": "OK",
+      "neutral": "OK"
+    },
+    "current_sweetspot_flags": {
+      "happy": "OK",
+      "soft": "OK",
+      "roast": "low(<195Hz),flat(<10ST)",
+      "neutral": "OK"
+    }
+  },
+  "assessment3_mekahime": {
+    "mekahime_raw": {
+      "n": 48,
+      "f0_med_median": 248.0,
+      "range_st_median": 28.9,
+      "cv_median": 0.515,
+      "note": "raw json incl. male-interviewer contamination; README states Amika's clean expressive range ~15-18 ST, median ~251 Hz, cv ~0.5"
+    },
+    "clean_anchor": {
+      "range_st": 16.5,
+      "f0_med": 251.0,
+      "cv": 0.5
+    },
+    "pass_gap_per_emotion": {
+      "happy": {
+        "range_st_gap": -3.7,
+        "f0_med_gap_hz": 60.4,
+        "cv_gap": -0.244
+      },
+      "soft": {
+        "range_st_gap": -4.3,
+        "f0_med_gap_hz": 14.8,
+        "cv_gap": -0.24
+      },
+      "roast": {
+        "range_st_gap": -2.9,
+        "f0_med_gap_hz": -40.6,
+        "cv_gap": -0.248
+      },
+      "neutral": {
+        "range_st_gap": -5.5,
+        "f0_med_gap_hz": 34.5,
+        "cv_gap": -0.316
+      }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "db": "methodology_knowledge_db",
+  "description": "How to run the Rem build: eval-driven/measure-first dev, LLM-as-judge, ablation discipline, benchmarking, research loop.",
+  "host": "ricksanchez:~/work/methodology_knowledge_db",
+  "vector_collection": "methodology_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-07-07",
+  "entries": [
+    {
+      "file": "entries/01-eval-driven-development.md",
+      "title": "Eval-Driven Development \u2014 Build the Measuring Stick Before the Feature",
+      "category": "eval-driven",
+      "tags": [
+        "measure-first",
+        "regression-set",
+        "error-analysis",
+        "iterate-loop"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/02-llm-as-a-judge-methodology.md",
+      "title": "LLM-as-a-Judge \u2014 How to Run It So the Verdict Is Trustworthy",
+      "category": "llm-judge",
+      "tags": [
+        "pairwise",
+        "pointwise",
+        "bias-mitigation",
+        "agreement",
+        "mt-bench"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/03-ablation-discipline.md",
+      "title": "Ablation Discipline \u2014 Change One Variable, Attribute the Gain Honestly",
+      "category": "ablation",
+      "tags": [
+        "one-variable",
+        "confounds",
+        "negative-control",
+        "seeds",
+        "attribution"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/04-benchmarking-against-prior-art.md",
+      "title": "Benchmarking Against Prior Art \u2014 Pick Fair Baselines, Reproduce Honestly",
+      "category": "benchmarking",
+      "tags": [
+        "baselines",
+        "fair-comparison",
+        "contamination",
+        "mekahime-benchmark"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/05-research-before-build-living-kb.md",
+      "title": "Research-Before/After-Each-Step + a Living, Cited Knowledge Base",
+      "category": "methodology",
+      "tags": [
+        "literature-review",
+        "living-kb",
+        "citation-discipline",
+        "knowledge-capture"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/06-confirmation-bias-guardrails.md",
+      "title": "Guarding Against Confirmation Bias \u2014 Read the Data, Don't Back-Fill the Conclusion",
+      "category": "methodology",
+      "tags": [
+        "confirmation-bias",
+        "cherry-picking",
+        "pre-registration",
+        "stop-signs"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/07-objective-measurement-subjective.md",
+      "title": "Turning \"Feels Alive\" Into Numbers \u2014 Objective Measurement of Subjective Qualities",
+      "category": "methodology",
+      "tags": [
+        "quantify-vibes",
+        "prosody-acoustics",
+        "motion-metrics",
+        "mos-mushra",
+        "calibration"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/08-reproducibility-experiment-tracking.md",
+      "title": "Reproducibility & Experiment Tracking for a Solo Build",
+      "category": "methodology",
+      "tags": [
+        "seeds",
+        "versioned-config",
+        "run-logs",
+        "manifests",
+        "tracking"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/09-human-eval-owner-as-judge.md",
+      "title": "Human Eval & Preference Data \u2014 Owner-as-Judge, Blind, Small-N",
+      "category": "methodology",
+      "tags": [
+        "human-eval",
+        "blind-ab",
+        "n-of-1",
+        "inter-rater",
+        "structured-rubric"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/10-speculative-eval-first-rejected.md",
+      "title": "Speculative Eval-First & Pass-Rate Chasing \u2014 REJECTED Anti-Patterns",
+      "category": "eval-driven",
+      "tags": [
+        "anti-pattern",
+        "rejected",
+        "error-analysis-first",
+        "goodhart"
+      ],
+      "status": "rejected",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/11-decision-grade-significance-small-n.md",
+      "title": "Decision-Grade Significance for Small-N Companion Evals (N~30)",
+      "category": "methodology",
+      "tags": [
+        "significance",
+        "small-n",
+        "bootstrap",
+        "power",
+        "paired-tests"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/12-eval-harness-promptfoo-lm-eval.md",
+      "title": "Eval-Harness Patterns to Borrow \u2014 promptfoo (and lm-eval-harness)",
+      "category": "eval-driven",
+      "tags": [
+        "promptfoo",
+        "lm-eval-harness",
+        "assertions",
+        "llm-rubric",
+        "ci",
+        "red-team"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/13-autonomous-loop-redundancy-postmortem.md",
+      "title": "Autonomous R&D Loop Redundancy \u2014 Post-Mortem Lessons & Enforceable Guards",
+      "category": "methodology",
+      "tags": [
+        "autonomous-loops",
+        "redundancy",
+        "experiment-registry",
+        "preflight",
+        "novelty-gate",
+        "goodhart",
+        "verify-vs-records"
+      ],
+      "status": "adopted",
+      "date": "2026-07-05"
+    },
+    {
+      "file": "entries/14-nightly-loop-v2-honest-rebuild-2026-07-07.md",
+      "title": "Nightly Loop v2 \u2014 Honest Autonomous R&D Rebuild (2026-07-07)",
+      "category": "autonomous-loops",
+      "tags": [
+        "autonomous-loops",
+        "honest-verdicts",
+        "mechanism-novelty",
+        "sandbox-validation",
+        "fabrication-guard",
+        "deep-research",
+        "map-elites"
+      ],
+      "status": "adopted",
+      "date": "2026-07-07"
+    }
+  ]
+}

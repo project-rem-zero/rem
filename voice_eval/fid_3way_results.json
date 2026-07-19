@@ -1,0 +1,42 @@
+{
+  "centroid_n": 50,
+  "same_speaker_baseline": {
+    "mean": 0.8687,
+    "min": 0.7417,
+    "max": 0.9482,
+    "n": 25
+  },
+  "diff_speaker_baseline": {
+    "mean": 0.732,
+    "n": 15
+  },
+  "voices": {
+    "current_rem_enp3_v2": {
+      "per_fid": {
+        "fid1": 0.8908,
+        "fid2": 0.9033,
+        "fid3": 0.8727
+      },
+      "fid_mean": 0.8889,
+      "all_synth_mean": 0.8802
+    },
+    "rem_bd1_v2ProPlus": {
+      "per_fid": {
+        "fid1": 0.8903,
+        "fid2": 0.8709,
+        "fid3": 0.8504
+      },
+      "fid_mean": 0.8706,
+      "all_synth_mean": 0.8536
+    },
+    "rem_bd1v2_v2": {
+      "per_fid": {
+        "fid1": 0.9146,
+        "fid2": 0.9003,
+        "fid3": 0.8699
+      },
+      "fid_mean": 0.8949,
+      "all_synth_mean": 0.8924
+    }
+  }
+}

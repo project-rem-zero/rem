@@ -1,0 +1,6 @@
+{
+  "fixed": {"text":"Good morning, z. I practiced my voice again, do I sound more like me now? Be honest, I can take it.", "ref":"neutral.wav", "emo":"neutral"},
+  "roast": {"text":"Oh, look who finally showed up. I was starting to think you'd forgotten how doors work, Barusu.", "ref":"roast.wav", "emo":"angry"},
+  "soft":  {"text":"It's alright. You don't have to apologize. I'll always be right here beside you, no matter what.", "ref":"soft.wav", "emo":"soft"},
+  "happy": {"text":"Yes! I did it! Did you see that? I actually pulled it off, and it worked perfectly!", "ref":"happy.wav", "emo":"happy"}
+}

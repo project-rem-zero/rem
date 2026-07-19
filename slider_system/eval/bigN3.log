@@ -1,0 +1,31 @@
+[gen] base v4 x34 ...
+[gen] balanced (preset=rem_prime_balanced reg=False) x34 ...
+[gen] trimmed (preset=rem_prime reg=True) x34 ...
+
+[judge] gemma2:9b -- warming + judging all pairs ...
+   gemma2   balanced  A=17 B=12 TIE= 5 margin=+0.147 p=0.4583
+   gemma2   trimmed   A=16 B=10 TIE= 8 margin=+0.176 p=0.3269
+
+[judge] mistral-small3.2:24b-instruct-2506-q4_K_M -- warming + judging all pairs ...
+   mistral-small3.2 balanced  A=15 B=10 TIE= 9 margin=+0.147 p=0.4244
+   mistral-small3.2 trimmed   A=16 B=11 TIE= 7 margin=+0.147 p=0.4421
+
+====================================================================================
+TRIMMED Rem Prime persona-vs-base (A=candidate wins vs base). margin=(A-B)/N ; +=candidate ahead
+====================================================================================
+
+[balanced]  register_fired_on=[]
+  gemma2                     A=17 B=12 TIE= 5 | winfrac=0.586 margin=+0.147 sign_p=0.4583 Wilson95=(0.407, 0.745)
+  mistral-small3.2           A=15 B=10 TIE= 9 | winfrac=0.6 margin=+0.147 sign_p=0.4244 Wilson95=(0.407, 0.766)
+  POOLED (both judges)       A=32 B=22 TIE=14 | winfrac=0.593 margin=+0.147 sign_p=0.2203 Wilson95=(0.46, 0.713)
+
+[trimmed]  register_fired_on=['greeting_home', 'sadness_failure', 'gold_comfort']
+  gemma2                     A=16 B=10 TIE= 8 | winfrac=0.615 margin=+0.176 sign_p=0.3269 Wilson95=(0.425, 0.776)
+  mistral-small3.2           A=16 B=11 TIE= 7 | winfrac=0.593 margin=+0.147 sign_p=0.4421 Wilson95=(0.407, 0.755)
+  POOLED (both judges)       A=32 B=21 TIE=15 | winfrac=0.604 margin=+0.162 sign_p=0.169 Wilson95=(0.469, 0.724)
+
+--- DECISION INPUTS (pooled both judges) ---
+  balanced(reg off) margin=+0.147 sign_p=0.2203 base_sig_ahead=False
+  trimmed (reg on)  margin=+0.162 sign_p=0.169 base_sig_ahead=False
+  P PARITY (trimmed NOT sig worse than base): True
+=== wrote persona_bigN2_result.json ===

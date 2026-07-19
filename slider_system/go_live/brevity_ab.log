@@ -1,0 +1,50 @@
+
+########## CANDIDATE A = extra_sassy (brevity)   vs   B = current-live ##########
+  [greeting seed=42] order1=B order2=B -> B
+  [greeting seed=1234] order1=B order2=B -> B
+  ### greeting      seeds=['B', 'B'] => B(clean win)
+  [comfort seed=42] order1=B order2=A -> SPLIT
+  [comfort seed=1234] order1=B order2=A -> SPLIT
+  ### comfort       seeds=['SPLIT', 'SPLIT'] => contested
+  [nag seed=42] order1=B order2=B -> B
+  [nag seed=1234] order1=B order2=B -> B
+  ### nag           seeds=['B', 'B'] => B(clean win)
+  [flirt seed=42] order1=B order2=A -> SPLIT
+  [flirt seed=1234] order1=B order2=A -> SPLIT
+  ### flirt         seeds=['SPLIT', 'SPLIT'] => contested
+  [pushback seed=42] order1=B order2=A -> SPLIT
+  [pushback seed=1234] order1=B order2=B -> B
+  ### pushback      seeds=['SPLIT', 'B'] => contested
+  [ai_awareness seed=42] order1=B order2=A -> SPLIT
+  [ai_awareness seed=1234] order1=B order2=A -> SPLIT
+  ### ai_awareness  seeds=['SPLIT', 'SPLIT'] => contested
+
+  ===== STRICT SCOREBOARD  extra_sassy vs current-live =====
+  CLEAN WINS: A(extra_sassy)=0  B(live)=2  contested=4  (of 6)
+  VERDICT: current-live (B) ahead on clean wins
+
+########## CANDIDATE A = rem_sharp (brevity)   vs   B = current-live ##########
+  [greeting seed=42] order1=B order2=B -> B
+  [greeting seed=1234] order1=B order2=B -> B
+  ### greeting      seeds=['B', 'B'] => B(clean win)
+  [comfort seed=42] order1=B order2=A -> SPLIT
+  [comfort seed=1234] order1=B order2=B -> B
+  ### comfort       seeds=['SPLIT', 'B'] => contested
+  [nag seed=42] order1=B order2=B -> B
+  [nag seed=1234] order1=B order2=B -> B
+  ### nag           seeds=['B', 'B'] => B(clean win)
+  [flirt seed=42] order1=B order2=B -> B
+  [flirt seed=1234] order1=B order2=A -> SPLIT
+  ### flirt         seeds=['B', 'SPLIT'] => contested
+  [pushback seed=42] order1=B order2=A -> SPLIT
+  [pushback seed=1234] order1=B order2=A -> SPLIT
+  ### pushback      seeds=['SPLIT', 'SPLIT'] => contested
+  [ai_awareness seed=42] order1=B order2=A -> SPLIT
+  [ai_awareness seed=1234] order1=B order2=A -> SPLIT
+  ### ai_awareness  seeds=['SPLIT', 'SPLIT'] => contested
+
+  ===== STRICT SCOREBOARD  rem_sharp vs current-live =====
+  CLEAN WINS: A(rem_sharp)=0  B(live)=2  contested=4  (of 6)
+  VERDICT: current-live (B) ahead on clean wins
+
+=== DONE. results -> go_live/brevity_ab_results.json ===

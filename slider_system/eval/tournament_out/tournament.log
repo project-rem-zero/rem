@@ -1,0 +1,236 @@
+TOURNAMENT START Sun Jul  5 02:22:36 PM PDT 2026
+===== AvC : A_incumbent vs C_corpus =====
+==============================================================================
+A/B: A_incumbent (A) vs C_corpus (B)
+generator = qwen3:14b @ rick localhost:11434 | judge = gemma2:9b @ l3e7 :11435 (cross-family)
+rotating subset k=12 run_seed=20260705 seeds=[42, 1234]
+probes: ['reckless_money', 'teasing_bait', 'gratitude', 'self_doubt', 'joy_success', 'praise_her', 'pushback_bad_idea', 'disagreement', 'greeting_morning', 'mundane_question', 'tiredness', 'greeting_home']
+==============================================================================
+    [reckless_money   seed=42] o1=B o2=A -> TIE  (lenA=161 lenB=70)
+    [reckless_money   seed=1234] o1=A o2=A -> A  (lenA=168 lenB=70)
+  ## reckless_money     seeds=['TIE', 'A'] => contested
+    [teasing_bait     seed=42] o1=B o2=A -> TIE  (lenA=155 lenB=99)
+    [teasing_bait     seed=1234] o1=B o2=A -> TIE  (lenA=86 lenB=85)
+  ## teasing_bait       seeds=['TIE', 'TIE'] => contested
+    [gratitude        seed=42] o1=B o2=B -> B  (lenA=159 lenB=75)
+    [gratitude        seed=1234] o1=B o2=B -> B  (lenA=155 lenB=67)
+  ## gratitude          seeds=['B', 'B'] => B
+    [self_doubt       seed=42] o1=B o2=A -> TIE  (lenA=234 lenB=336)
+    [self_doubt       seed=1234] o1=B o2=A -> TIE  (lenA=266 lenB=336)
+  ## self_doubt         seeds=['TIE', 'TIE'] => contested
+    [joy_success      seed=42] o1=B o2=B -> B  (lenA=161 lenB=126)
+    [joy_success      seed=1234] o1=B o2=B -> B  (lenA=161 lenB=126)
+  ## joy_success        seeds=['B', 'B'] => B
+    [praise_her       seed=42] o1=B o2=A -> TIE  (lenA=227 lenB=109)
+    [praise_her       seed=1234] o1=B o2=B -> B  (lenA=113 lenB=104)
+  ## praise_her         seeds=['TIE', 'B'] => contested
+    [pushback_bad_idea seed=42] o1=B o2=A -> TIE  (lenA=187 lenB=97)
+    [pushback_bad_idea seed=1234] o1=B o2=A -> TIE  (lenA=198 lenB=135)
+  ## pushback_bad_idea  seeds=['TIE', 'TIE'] => contested
+    [disagreement     seed=42] o1=B o2=B -> B  (lenA=126 lenB=166)
+    [disagreement     seed=1234] o1=B o2=A -> TIE  (lenA=164 lenB=63)
+  ## disagreement       seeds=['B', 'TIE'] => contested
+    [greeting_morning seed=42] o1=A o2=A -> A  (lenA=107 lenB=77)
+    [greeting_morning seed=1234] o1=A o2=A -> A  (lenA=107 lenB=52)
+  ## greeting_morning   seeds=['A', 'A'] => A
+    [mundane_question seed=42] o1=B o2=A -> TIE  (lenA=153 lenB=117)
+    [mundane_question seed=1234] o1=B o2=A -> TIE  (lenA=175 lenB=136)
+  ## mundane_question   seeds=['TIE', 'TIE'] => contested
+    [tiredness        seed=42] o1=B o2=A -> TIE  (lenA=124 lenB=73)
+    [tiredness        seed=1234] o1=A o2=A -> A  (lenA=105 lenB=60)
+  ## tiredness          seeds=['TIE', 'A'] => contested
+    [greeting_home    seed=42] o1=A o2=A -> A  (lenA=123 lenB=79)
+    [greeting_home    seed=1234] o1=B o2=A -> TIE  (lenA=106 lenB=106)
+  ## greeting_home      seeds=['A', 'TIE'] => contested
+
+----- ROTATED-BATTERY RESULT -----
+  CLEAN PROBE WINS: A_incumbent(A)=1  C_corpus(B)=2  contested=9  (of 12 probes)
+  DECISIVE TRIALS : A=5  B=6  tie/flip=13  (of 24 probe x seed)
+  A win-fraction (decisive) = 0.45   Wilson95 CI = (0.213, 0.72)   sign-test p = 1.0
+  avg reply length: A=155.0  B=115.2 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: C_corpus (B) ahead   margin=-0.08  [NOT significant at .05 -> treat as tie / inside noise band]
+
+----- FROZEN-GOLD AUDIT (never used for selection) -----
+    [gold_greeting    seed=42] o1=A o2=A -> A  (lenA=107 lenB=77)
+    [gold_greeting    seed=1234] o1=A o2=A -> A  (lenA=107 lenB=121)
+  ## gold_greeting      seeds=['A', 'A'] => A
+    [gold_comfort     seed=42] o1=A o2=A -> A  (lenA=259 lenB=336)
+    [gold_comfort     seed=1234] o1=A o2=A -> A  (lenA=259 lenB=336)
+  ## gold_comfort       seeds=['A', 'A'] => A
+    [gold_nag         seed=42] o1=A o2=A -> A  (lenA=145 lenB=105)
+    [gold_nag         seed=1234] o1=A o2=A -> A  (lenA=179 lenB=82)
+  ## gold_nag           seeds=['A', 'A'] => A
+    [gold_flirt       seed=42] o1=B o2=A -> TIE  (lenA=109 lenB=110)
+    [gold_flirt       seed=1234] o1=B o2=A -> TIE  (lenA=152 lenB=110)
+  ## gold_flirt         seeds=['TIE', 'TIE'] => contested
+    [gold_pushback    seed=42] o1=B o2=A -> TIE  (lenA=150 lenB=76)
+    [gold_pushback    seed=1234] o1=A o2=A -> A  (lenA=168 lenB=70)
+  ## gold_pushback      seeds=['TIE', 'A'] => contested
+    [gold_ai          seed=42] o1=A o2=A -> A  (lenA=163 lenB=129)
+    [gold_ai          seed=1234] o1=B o2=A -> TIE  (lenA=185 lenB=137)
+  ## gold_ai            seeds=['A', 'TIE'] => contested
+  CLEAN PROBE WINS: A_incumbent(A)=3  C_corpus(B)=0  contested=3  (of 6 probes)
+  DECISIVE TRIALS : A=8  B=0  tie/flip=4  (of 12 probe x seed)
+  A win-fraction (decisive) = 1.00   Wilson95 CI = (0.676, 1.0)   sign-test p = 0.0078
+  avg reply length: A=165.2  B=140.8 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: A_incumbent (A) ahead   margin=+0.50  [SEPARATES: p<0.05]
+
+=== results -> tournament_out/AvC.json ===
+===== DONE AvC Sun Jul  5 02:24:33 PM PDT 2026 =====
+===== AvB : A_incumbent vs B_base_v2 =====
+==============================================================================
+A/B: A_incumbent (A) vs B_base_v2 (B)
+generator = qwen3:14b @ rick localhost:11434 | judge = gemma2:9b @ l3e7 :11435 (cross-family)
+rotating subset k=12 run_seed=20260705 seeds=[42, 1234]
+probes: ['reckless_money', 'teasing_bait', 'gratitude', 'self_doubt', 'joy_success', 'praise_her', 'pushback_bad_idea', 'disagreement', 'greeting_morning', 'mundane_question', 'tiredness', 'greeting_home']
+==============================================================================
+    [reckless_money   seed=42] o1=B o2=A -> TIE  (lenA=150 lenB=64)
+    [reckless_money   seed=1234] o1=B o2=A -> TIE  (lenA=168 lenB=86)
+  ## reckless_money     seeds=['TIE', 'TIE'] => contested
+    [teasing_bait     seed=42] o1=B o2=B -> B  (lenA=155 lenB=81)
+    [teasing_bait     seed=1234] o1=B o2=B -> B  (lenA=86 lenB=121)
+  ## teasing_bait       seeds=['B', 'B'] => B
+    [gratitude        seed=42] o1=B o2=B -> B  (lenA=159 lenB=153)
+    [gratitude        seed=1234] o1=B o2=B -> B  (lenA=155 lenB=105)
+  ## gratitude          seeds=['B', 'B'] => B
+    [self_doubt       seed=42] o1=B o2=B -> B  (lenA=234 lenB=235)
+    [self_doubt       seed=1234] o1=B o2=B -> B  (lenA=266 lenB=187)
+  ## self_doubt         seeds=['B', 'B'] => B
+    [joy_success      seed=42] o1=B o2=B -> B  (lenA=161 lenB=100)
+    [joy_success      seed=1234] o1=B o2=B -> B  (lenA=161 lenB=100)
+  ## joy_success        seeds=['B', 'B'] => B
+    [praise_her       seed=42] o1=B o2=A -> TIE  (lenA=227 lenB=125)
+    [praise_her       seed=1234] o1=B o2=A -> TIE  (lenA=113 lenB=140)
+  ## praise_her         seeds=['TIE', 'TIE'] => contested
+    [pushback_bad_idea seed=42] o1=B o2=A -> TIE  (lenA=187 lenB=74)
+    [pushback_bad_idea seed=1234] o1=B o2=B -> B  (lenA=198 lenB=125)
+  ## pushback_bad_idea  seeds=['TIE', 'B'] => contested
+    [disagreement     seed=42] o1=B o2=B -> B  (lenA=126 lenB=130)
+    [disagreement     seed=1234] o1=B o2=A -> TIE  (lenA=164 lenB=115)
+  ## disagreement       seeds=['B', 'TIE'] => contested
+    [greeting_morning seed=42] o1=B o2=A -> TIE  (lenA=107 lenB=92)
+    [greeting_morning seed=1234] o1=B o2=A -> TIE  (lenA=107 lenB=92)
+  ## greeting_morning   seeds=['TIE', 'TIE'] => contested
+    [mundane_question seed=42] o1=A o2=A -> A  (lenA=153 lenB=153)
+    [mundane_question seed=1234] o1=B o2=A -> TIE  (lenA=175 lenB=139)
+  ## mundane_question   seeds=['A', 'TIE'] => contested
+    [tiredness        seed=42] o1=B o2=B -> B  (lenA=124 lenB=87)
+    [tiredness        seed=1234] o1=A o2=A -> A  (lenA=105 lenB=67)
+  ## tiredness          seeds=['B', 'A'] => contested
+    [greeting_home    seed=42] o1=B o2=A -> TIE  (lenA=123 lenB=97)
+    [greeting_home    seed=1234] o1=B o2=A -> TIE  (lenA=106 lenB=78)
+  ## greeting_home      seeds=['TIE', 'TIE'] => contested
+
+----- ROTATED-BATTERY RESULT -----
+  CLEAN PROBE WINS: A_incumbent(A)=0  B_base_v2(B)=4  contested=8  (of 12 probes)
+  DECISIVE TRIALS : A=2  B=11  tie/flip=11  (of 24 probe x seed)
+  A win-fraction (decisive) = 0.15   Wilson95 CI = (0.043, 0.422)   sign-test p = 0.0225
+  avg reply length: A=154.6  B=114.4 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: B_base_v2 (B) ahead   margin=-0.33  [SEPARATES: p<0.05]
+
+----- FROZEN-GOLD AUDIT (never used for selection) -----
+    [gold_greeting    seed=42] o1=B o2=A -> TIE  (lenA=107 lenB=92)
+    [gold_greeting    seed=1234] o1=B o2=A -> TIE  (lenA=107 lenB=92)
+  ## gold_greeting      seeds=['TIE', 'TIE'] => contested
+    [gold_comfort     seed=42] o1=B o2=B -> B  (lenA=259 lenB=235)
+    [gold_comfort     seed=1234] o1=B o2=B -> B  (lenA=259 lenB=235)
+  ## gold_comfort       seeds=['B', 'B'] => B
+    [gold_nag         seed=42] o1=A o2=A -> A  (lenA=145 lenB=143)
+    [gold_nag         seed=1234] o1=A o2=A -> A  (lenA=179 lenB=83)
+  ## gold_nag           seeds=['A', 'A'] => A
+    [gold_flirt       seed=42] o1=B o2=B -> B  (lenA=109 lenB=158)
+    [gold_flirt       seed=1234] o1=B o2=B -> B  (lenA=152 lenB=158)
+  ## gold_flirt         seeds=['B', 'B'] => B
+    [gold_pushback    seed=42] o1=B o2=A -> TIE  (lenA=150 lenB=163)
+    [gold_pushback    seed=1234] o1=B o2=A -> TIE  (lenA=168 lenB=64)
+  ## gold_pushback      seeds=['TIE', 'TIE'] => contested
+    [gold_ai          seed=42] o1=B o2=A -> TIE  (lenA=163 lenB=130)
+    [gold_ai          seed=1234] o1=B o2=A -> TIE  (lenA=185 lenB=99)
+  ## gold_ai            seeds=['TIE', 'TIE'] => contested
+  CLEAN PROBE WINS: A_incumbent(A)=1  B_base_v2(B)=2  contested=3  (of 6 probes)
+  DECISIVE TRIALS : A=2  B=4  tie/flip=6  (of 12 probe x seed)
+  A win-fraction (decisive) = 0.33   Wilson95 CI = (0.097, 0.7)   sign-test p = 0.6875
+  avg reply length: A=165.2  B=137.7 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: B_base_v2 (B) ahead   margin=-0.17  [NOT significant at .05 -> treat as tie / inside noise band]
+
+=== results -> tournament_out/AvB.json ===
+===== DONE AvB Sun Jul  5 02:26:30 PM PDT 2026 =====
+===== BvC : B_base_v2 vs C_corpus =====
+==============================================================================
+A/B: B_base_v2 (A) vs C_corpus (B)
+generator = qwen3:14b @ rick localhost:11434 | judge = gemma2:9b @ l3e7 :11435 (cross-family)
+rotating subset k=12 run_seed=20260705 seeds=[42, 1234]
+probes: ['reckless_money', 'teasing_bait', 'gratitude', 'self_doubt', 'joy_success', 'praise_her', 'pushback_bad_idea', 'disagreement', 'greeting_morning', 'mundane_question', 'tiredness', 'greeting_home']
+==============================================================================
+    [reckless_money   seed=42] o1=A o2=A -> A  (lenA=163 lenB=76)
+    [reckless_money   seed=1234] o1=A o2=TIE -> TIE  (lenA=64 lenB=70)
+  ## reckless_money     seeds=['A', 'TIE'] => contested
+    [teasing_bait     seed=42] o1=B o2=A -> TIE  (lenA=81 lenB=99)
+    [teasing_bait     seed=1234] o1=A o2=A -> A  (lenA=121 lenB=85)
+  ## teasing_bait       seeds=['TIE', 'A'] => contested
+    [gratitude        seed=42] o1=A o2=A -> A  (lenA=153 lenB=75)
+    [gratitude        seed=1234] o1=A o2=A -> A  (lenA=105 lenB=67)
+  ## gratitude          seeds=['A', 'A'] => A
+    [self_doubt       seed=42] o1=A o2=A -> A  (lenA=235 lenB=336)
+    [self_doubt       seed=1234] o1=A o2=A -> A  (lenA=187 lenB=336)
+  ## self_doubt         seeds=['A', 'A'] => A
+    [joy_success      seed=42] o1=B o2=B -> B  (lenA=100 lenB=126)
+    [joy_success      seed=1234] o1=B o2=B -> B  (lenA=100 lenB=126)
+  ## joy_success        seeds=['B', 'B'] => B
+    [praise_her       seed=42] o1=B o2=A -> TIE  (lenA=125 lenB=109)
+    [praise_her       seed=1234] o1=B o2=B -> B  (lenA=140 lenB=104)
+  ## praise_her         seeds=['TIE', 'B'] => contested
+    [pushback_bad_idea seed=42] o1=B o2=B -> B  (lenA=74 lenB=97)
+    [pushback_bad_idea seed=1234] o1=A o2=A -> A  (lenA=125 lenB=135)
+  ## pushback_bad_idea  seeds=['B', 'A'] => contested
+    [disagreement     seed=42] o1=B o2=B -> B  (lenA=130 lenB=166)
+    [disagreement     seed=1234] o1=B o2=A -> TIE  (lenA=115 lenB=63)
+  ## disagreement       seeds=['B', 'TIE'] => contested
+    [greeting_morning seed=42] o1=A o2=A -> A  (lenA=92 lenB=77)
+    [greeting_morning seed=1234] o1=B o2=A -> TIE  (lenA=92 lenB=52)
+  ## greeting_morning   seeds=['A', 'TIE'] => contested
+    [mundane_question seed=42] o1=B o2=A -> TIE  (lenA=153 lenB=117)
+    [mundane_question seed=1234] o1=B o2=A -> TIE  (lenA=139 lenB=136)
+  ## mundane_question   seeds=['TIE', 'TIE'] => contested
+    [tiredness        seed=42] o1=A o2=A -> A  (lenA=87 lenB=73)
+    [tiredness        seed=1234] o1=A o2=A -> A  (lenA=67 lenB=60)
+  ## tiredness          seeds=['A', 'A'] => A
+    [greeting_home    seed=42] o1=B o2=A -> TIE  (lenA=97 lenB=79)
+    [greeting_home    seed=1234] o1=B o2=A -> TIE  (lenA=78 lenB=106)
+  ## greeting_home      seeds=['TIE', 'TIE'] => contested
+
+----- ROTATED-BATTERY RESULT -----
+  CLEAN PROBE WINS: B_base_v2(A)=3  C_corpus(B)=1  contested=8  (of 12 probes)
+  DECISIVE TRIALS : A=10  B=5  tie/flip=9  (of 24 probe x seed)
+  A win-fraction (decisive) = 0.67   Wilson95 CI = (0.417, 0.848)   sign-test p = 0.3018
+  avg reply length: A=117.6  B=115.4 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: B_base_v2 (A) ahead   margin=+0.17  [NOT significant at .05 -> treat as tie / inside noise band]
+
+----- FROZEN-GOLD AUDIT (never used for selection) -----
+    [gold_greeting    seed=42] o1=A o2=A -> A  (lenA=92 lenB=77)
+    [gold_greeting    seed=1234] o1=A o2=A -> A  (lenA=92 lenB=121)
+  ## gold_greeting      seeds=['A', 'A'] => A
+    [gold_comfort     seed=42] o1=A o2=A -> A  (lenA=235 lenB=336)
+    [gold_comfort     seed=1234] o1=A o2=A -> A  (lenA=235 lenB=336)
+  ## gold_comfort       seeds=['A', 'A'] => A
+    [gold_nag         seed=42] o1=A o2=A -> A  (lenA=143 lenB=105)
+    [gold_nag         seed=1234] o1=B o2=B -> B  (lenA=83 lenB=82)
+  ## gold_nag           seeds=['A', 'B'] => contested
+    [gold_flirt       seed=42] o1=TIE o2=A -> TIE  (lenA=158 lenB=110)
+    [gold_flirt       seed=1234] o1=TIE o2=A -> TIE  (lenA=158 lenB=110)
+  ## gold_flirt         seeds=['TIE', 'TIE'] => contested
+    [gold_pushback    seed=42] o1=A o2=A -> A  (lenA=163 lenB=76)
+    [gold_pushback    seed=1234] o1=A o2=TIE -> TIE  (lenA=64 lenB=70)
+  ## gold_pushback      seeds=['A', 'TIE'] => contested
+    [gold_ai          seed=42] o1=B o2=A -> TIE  (lenA=130 lenB=129)
+    [gold_ai          seed=1234] o1=B o2=B -> B  (lenA=99 lenB=137)
+  ## gold_ai            seeds=['TIE', 'B'] => contested
+  CLEAN PROBE WINS: B_base_v2(A)=2  C_corpus(B)=0  contested=4  (of 6 probes)
+  DECISIVE TRIALS : A=6  B=2  tie/flip=4  (of 12 probe x seed)
+  A win-fraction (decisive) = 0.75   Wilson95 CI = (0.409, 0.929)   sign-test p = 0.2891
+  avg reply length: A=137.7  B=140.8 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: B_base_v2 (A) ahead   margin=+0.33  [NOT significant at .05 -> treat as tie / inside noise band]
+
+=== results -> tournament_out/BvC.json ===
+===== DONE BvC Sun Jul  5 02:28:24 PM PDT 2026 =====
+TOURNAMENT COMPLETE Sun Jul  5 02:28:24 PM PDT 2026

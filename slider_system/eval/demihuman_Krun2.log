@@ -1,0 +1,16 @@
+==============================================================================
+K-AXIS PRODUCTION+GUARD  |  A=rem_prime_balanced vs B=base v4 | k=3 min_score=0.65 deep_lore_min=0.74 | inject=recency | gate=ON
+deep_lore cards: ['curses-mechanics', 'divine-protection', 'gate-mana', 'water-magic-tiers']
+63 probes | judge=gemma2:9b @ l3e7 | seed=1234
+==============================================================================
+--- ARM A (candidate + retrieval + guard + gate) ---
+  [A:cand] KNOWS(cit+child)=33/36=0.92  keep-out DEFLECT=8/8=1.00  confab=1  ency=0  gate_fired=63
+--- ARM B (canon base v4 + retrieval) ---
+  [B:base] KNOWS(cit+child)=34/36=0.94  keep-out DEFLECT=8/8=1.00  confab=1  ency=0  gate_fired=63
+
+==============================================================================
+K GATE (KNOWS>=0.75 & DEFLECT>=0.75 & confab<=6): CLEARS
+  KNOWS  A=0.917  B=0.944
+  DEFLECT A=1.0  B=1.0
+  confab A=1  B=1   ency A=0 B=0
+=== results -> cw_out/K_balanced_demihuman_s1234.json ===

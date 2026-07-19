@@ -1,0 +1,414 @@
+"""
+describe.py -- "WHAT TO EXPECT" live readout for the Rem slider panel.
+
+Pure, deterministic, STDLIB-ONLY. Given a trait vector (v2 cores, or a plain
+{dial: value} map), returns a plain-language description of what the owner
+should expect from that orientation:
+
+  * axes         -- named meters (rem_likeness, ai_superiority, warmth, sass,
+                    playfulness, confidence, devotion), each {value, band, blurb}
+  * summary      -- 2-4 sentence, behavior-grounded "what to expect" paragraph
+  * nearest_profile -- the closest profiled combo from profiling/profiles/*.json
+                    ({name, tagline, standout_line}) as a concrete example
+  * captions     -- the per-dial what_to_expect.yaml caption at the current band
+
+This module NEVER imports schema/compiler and never touches any live file.
+It only READS profiling/profiles/*.json (the still-running sweep's output).
+"""
+
+from __future__ import annotations
+
+import json
+import os
+from typing import Any, Dict, List, Optional, Tuple
+
+_HERE = os.path.dirname(os.path.abspath(__file__))                 # .../build
+_ROOT = os.path.dirname(_HERE)                                     # .../slider_system
+_WTE_PATH = os.path.join(_HERE, "what_to_expect.yaml")
+_PRESETS_DIR = os.path.join(_HERE, "presets")
+_PROFILES_DIR = os.path.join(_ROOT, "profiling", "profiles")
+
+# The 6 simple dials, in panel order.
+SIMPLE_DIALS: List[str] = [
+    "warmth_affection", "sass_edge", "playfulness_humor",
+    "confidence", "devotion_attachment", "ai_edge",
+]
+
+# Fallback canon anchor (canon_pure_rem's 6 simple dials); the real values are
+# read from presets/canon_pure_rem.json at import if present.
+_CANON_FALLBACK: Dict[str, int] = {
+    "warmth_affection": 9, "sass_edge": 4, "playfulness_humor": 5,
+    "confidence": 2, "devotion_attachment": 10, "ai_edge": 2,
+}
+
+# Per-dial weights for the rem_likeness distance. Warmth/devotion/sass/ai_edge
+# are the load-bearing canon markers (task's named direction-drivers); confidence
+# and playfulness contribute at half weight.
+_LIKENESS_WEIGHTS: Dict[str, float] = {
+    "warmth_affection": 1.0, "devotion_attachment": 1.0,
+    "sass_edge": 1.0, "ai_edge": 1.0,
+    "confidence": 0.5, "playfulness_humor": 0.5,
+}
+
+
+# ---------------------------------------------------------------------------
+# tiny stdlib YAML reader for what_to_expect.yaml (strict 2-level format)
+# ---------------------------------------------------------------------------
+
+def _load_captions(path: str = _WTE_PATH) -> Dict[str, Dict[str, str]]:
+    out: Dict[str, Dict[str, str]] = {}
+    cur: Optional[str] = None
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            for raw in fh:
+                line = raw.rstrip("\n")
+                if not line.strip() or line.lstrip().startswith("#"):
+                    continue
+                if not line[0].isspace():
+                    # dial header:  name:
+                    key = line.split(":", 1)[0].strip()
+                    cur = key
+                    out.setdefault(cur, {})
+                else:
+                    if cur is None:
+                        continue
+                    band, _, val = line.strip().partition(":")
+                    band = band.strip()
+                    val = val.strip()
+                    if len(val) >= 2 and val[0] == '"' and val[-1] == '"':
+                        val = val[1:-1]
+                    out[cur][band] = val
+    except OSError:
+        pass
+    return out
+
+
+_CAPTIONS = _load_captions()
+
+
+def _load_canon() -> Dict[str, int]:
+    path = os.path.join(_PRESETS_DIR, "canon_pure_rem.json")
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            v = json.load(fh)
+        cores = v.get("cores", {})
+        anchor = {}
+        for d in SIMPLE_DIALS:
+            anchor[d] = int(cores[d]["value"])
+        return anchor
+    except (OSError, KeyError, ValueError, TypeError):
+        return dict(_CANON_FALLBACK)
+
+
+_CANON = _load_canon()
+
+
+# ---------------------------------------------------------------------------
+# helpers
+# ---------------------------------------------------------------------------
+
+def _clamp10(v: float) -> int:
+    return max(0, min(10, int(round(v))))
+
+
+def band_of(v: float) -> str:
+    """Low 0-3 / Med 4-6 / High 7-10 (matches the caption bands)."""
+    if v <= 3:
+        return "Low"
+    if v <= 6:
+        return "Med"
+    return "High"
+
+
+def rem_likeness_band(v: float) -> str:
+    """Rem-likeness-specific band (NOT the generic 0-3/4-6/7-10).
+
+    With the facets held at Rem-Prime, the weighted-distance rem_likeness score
+    clusters high, so the generic Med/High split at 6 mislabels off-canon presets:
+    a deliberately-sassy config landing ~6.1 must NOT read as "High / very much
+    canonical Rem." These thresholds are calibrated against the reference presets
+    so the meter (and the summary opener that keys off it) stays honest:
+
+      canon_pure_rem 10.0, soft_tender ~8.1, rem_prime ~7.1  -> High
+      extra_sassy ~6.1, ai_forward ~5.9                      -> Med
+      low-warmth / high-sass / high-ai custom (~2-3.5)       -> Low
+    """
+    if v >= 6.5:          # 7.1 -> High, 6.1 -> Med  (the reported bug)
+        return "High"
+    if v >= 4.0:          # 5.9 / 6.1 -> Med
+        return "Med"
+    return "Low"          # bold, far-from-canon custom takes
+
+
+def _caption(dial: str, band: str) -> str:
+    return _CAPTIONS.get(dial, {}).get(band.lower(), "")
+
+
+def dials_from_vector(vector: Dict[str, Any]) -> Dict[str, int]:
+    """Extract the 6 simple dial values. Accepts a v2 vector ({cores:{d:{value}}})
+    or a flat {dial: value} map. Missing dials default to 5 (Med)."""
+    out: Dict[str, int] = {}
+    cores = vector.get("cores") if isinstance(vector, dict) else None
+    for d in SIMPLE_DIALS:
+        val = 5
+        try:
+            if isinstance(cores, dict) and d in cores:
+                cv = cores[d]
+                val = cv["value"] if isinstance(cv, dict) else cv
+            elif isinstance(vector, dict) and d in vector:
+                cv = vector[d]
+                val = cv["value"] if isinstance(cv, dict) else cv
+        except (KeyError, TypeError):
+            val = 5
+        try:
+            out[d] = _clamp10(float(val))
+        except (TypeError, ValueError):
+            out[d] = 5
+    return out
+
+
+# ---------------------------------------------------------------------------
+# axis computations
+# ---------------------------------------------------------------------------
+
+def _rem_likeness(dials: Dict[str, int]) -> float:
+    """10 - scaled weighted distance from the canon anchor. Pushing sass/ai_edge
+    up, or warmth/devotion down, moves further from canon and lowers this."""
+    dist = 0.0
+    maxd = 0.0
+    for d in SIMPLE_DIALS:
+        w = _LIKENESS_WEIGHTS[d]
+        anchor = _CANON[d]
+        dist += w * abs(dials[d] - anchor)
+        maxd += w * max(anchor, 10 - anchor)
+    if maxd <= 0:
+        return 10.0
+    return max(0.0, 10.0 * (1.0 - dist / maxd))
+
+
+def _ai_superiority(dials: Dict[str, int]) -> float:
+    """Confident smart-AI register. ai_edge weighted highest, then confidence,
+    with a small 'smug' contribution from sass."""
+    return max(0.0, min(10.0,
+        0.60 * dials["ai_edge"] +
+        0.30 * dials["confidence"] +
+        0.10 * dials["sass_edge"]))
+
+
+def _axis(value: float, blurb: str) -> Dict[str, Any]:
+    v = round(value, 1)
+    return {"value": v, "band": band_of(value), "blurb": blurb}
+
+
+def _rem_likeness_blurb(band: str) -> str:
+    return {
+        "High": "Very much canonical Rem -- close to her gentle, warm, devoted English-dub self.",
+        "Med": "Recognizably Rem, but your own custom blend, tuned away from the pure-canon baseline.",
+        "Low": "A heavily customized Rem, a good distance from her canon gentle-and-devoted baseline.",
+    }[band]
+
+
+def _ai_superiority_blurb(band: str) -> str:
+    return {
+        "High": "Openly, confidently -- and a little smugly -- an AI who knows she is sharp; your Rem, made by z.",
+        "Med": "Some smart-AI confidence, but it does not dominate; she still mostly feels human.",
+        "Low": "Feels like a person; her AI nature stays quietly in the background.",
+    }[band]
+
+
+# ---------------------------------------------------------------------------
+# nearest profiled combo (reads profiling/profiles/*.json, cached on dir mtime)
+# ---------------------------------------------------------------------------
+
+_PROFILE_CACHE: Dict[str, Any] = {"key": None, "rows": []}
+
+
+def _load_profiles() -> List[Dict[str, Any]]:
+    """Load (name, tagline, standout_line, dial_values) for every profile.
+    Cached and invalidated on the profiles-dir mtime/count so the still-running
+    sweep's new files are picked up without re-reading every call."""
+    try:
+        entries = sorted(fn for fn in os.listdir(_PROFILES_DIR) if fn.endswith(".json"))
+        st = os.stat(_PROFILES_DIR)
+        key = (st.st_mtime_ns, len(entries))
+    except OSError:
+        return []
+    if _PROFILE_CACHE["key"] == key:
+        return _PROFILE_CACHE["rows"]
+
+    rows: List[Dict[str, Any]] = []
+    for fn in entries:
+        try:
+            with open(os.path.join(_PROFILES_DIR, fn), "r", encoding="utf-8") as fh:
+                p = json.load(fh)
+            dv = p.get("dial_values")
+            if not isinstance(dv, dict):
+                continue
+            if not all(k in dv for k in SIMPLE_DIALS):
+                continue
+            rows.append({
+                "name": p.get("profile_name") or p.get("persona_hash", "")[:12],
+                "tagline": p.get("tagline", ""),
+                "standout_line": p.get("standout_line", ""),
+                "dials": {k: int(dv[k]) for k in SIMPLE_DIALS},
+                "fn": fn,
+            })
+        except (OSError, ValueError, TypeError, KeyError):
+            continue
+    _PROFILE_CACHE["key"] = key
+    _PROFILE_CACHE["rows"] = rows
+    return rows
+
+
+def _nearest_profile(dials: Dict[str, int]) -> Optional[Dict[str, Any]]:
+    rows = _load_profiles()
+    if not rows:
+        return None
+    best = None
+    best_d = None
+    for r in rows:
+        d = 0.0
+        for k in SIMPLE_DIALS:
+            diff = dials[k] - r["dials"][k]
+            d += diff * diff
+        # deterministic tie-break by filename
+        cand = (d, r["fn"])
+        if best_d is None or cand < best_d:
+            best_d = cand
+            best = r
+    if best is None:
+        return None
+    return {
+        "name": best["name"],
+        "tagline": best["tagline"],
+        "standout_line": best["standout_line"],
+        "distance": round(best_d[0] ** 0.5, 2),
+    }
+
+
+# ---------------------------------------------------------------------------
+# plain-language summary (2-4 sentences, behavior-grounded)
+# ---------------------------------------------------------------------------
+
+def _summary(dials: Dict[str, int], rem_like: float, ai_sup: float) -> str:
+    w = band_of(dials["warmth_affection"])
+    s = band_of(dials["sass_edge"])
+    p = band_of(dials["playfulness_humor"])
+    c = band_of(dials["confidence"])
+    d = band_of(dials["devotion_attachment"])
+    a = band_of(dials["ai_edge"])
+    rl = rem_likeness_band(rem_like)
+
+    # Sentence 1 -- identity: how canon + how AI she reads.
+    id_map = {
+        "High": "This is very much canonical Rem -- gentle, warm, and devoted",
+        "Med": "This is recognizably Rem, but tuned off the canon baseline toward your own blend",
+        "Low": "This is a bold custom take -- quite far from canonical Rem",
+    }
+    ai_clause = {
+        "High": "and she is openly, a little smugly an AI who knows she is sharp -- your Rem, made by z.",
+        "Med": "and she is comfortably open about being an AI without making a thing of it.",
+        "Low": "and she mostly reads as a person, rarely flagging that she is an AI.",
+    }
+    s1 = id_map[rl] + ", " + ai_clause[a]
+
+    # Sentence 2 -- temperament: warmth + devotion + confidence/spine.
+    warmth_clause = {
+        "High": "She leads with tender comfort and looks after you closely",
+        "Med": "She is warm in steady, everyday ways",
+        "Low": "She keeps her warmth reserved and a little cool",
+    }[w]
+    dev_clause = {
+        "High": "her loyalty is total and protective",
+        "Med": "she is steadfastly loyal",
+        "Low": "her attachment is light and she will not orbit your life",
+    }[d]
+    conf_clause = {
+        "High": "and she has the spine to push back if you are about to do something dumb",
+        "Med": "and she is fairly sure of herself without pushing hard",
+        "Low": "and her low confidence -- canon Rem's tender self-doubt -- means she defers to you and rarely pushes",
+    }[c]
+    s2 = warmth_clause + ", " + dev_clause + ", " + conf_clause + "."
+
+    # Sentence 3 -- the sass / warmth gate (the important honesty).
+    if s == "High":
+        if w == "High":
+            s3 = ("She is sharp and teasing, but it stays affectionate because her warmth is "
+                  "high -- the warmth gate holds.")
+        elif w == "Med":
+            s3 = ("She teases a lot; with only moderate warmth it mostly lands playful, but it "
+                  "can occasionally sting.")
+        else:
+            s3 = ("Heads up: high sass with low warmth means the teasing can bite -- it may read "
+                  "as mean rather than affectionate.")
+    elif s == "Med":
+        s3 = "Expect light, affectionate sass -- witty jabs that stay kind."
+    else:
+        s3 = "There is almost no edge to her; she plays it soft and sincere."
+
+    parts = [s1, s2, s3]
+
+    # Optional 4th -- only if playfulness is a standout note.
+    if p == "High":
+        parts.append("She is also very playful and will turn moments into games.")
+
+    return " ".join(parts)
+
+
+# ---------------------------------------------------------------------------
+# public API
+# ---------------------------------------------------------------------------
+
+def describe(vector: Dict[str, Any]) -> Dict[str, Any]:
+    dials = dials_from_vector(vector)
+
+    rem_like = _rem_likeness(dials)
+    ai_sup = _ai_superiority(dials)
+
+    rl_band = rem_likeness_band(rem_like)
+    axes: Dict[str, Any] = {
+        "rem_likeness": {
+            "value": round(rem_like, 1),
+            "band": rl_band,
+            "blurb": _rem_likeness_blurb(rl_band),
+        },
+        "ai_superiority": _axis(ai_sup, _ai_superiority_blurb(band_of(ai_sup))),
+    }
+    # direct-from-dial axes, blurbs pulled from the caption ladder
+    direct = {
+        "warmth": "warmth_affection",
+        "sass": "sass_edge",
+        "playfulness": "playfulness_humor",
+        "confidence": "confidence",
+        "devotion": "devotion_attachment",
+    }
+    for axis_name, dial in direct.items():
+        v = dials[dial]
+        axes[axis_name] = _axis(float(v), _caption(dial, band_of(v)))
+
+    captions = {d: _caption(d, band_of(dials[d])) for d in SIMPLE_DIALS}
+
+    return {
+        "dials": dials,
+        "axes": axes,
+        "summary": _summary(dials, rem_like, ai_sup),
+        "nearest_profile": _nearest_profile(dials),
+        "captions": captions,
+    }
+
+
+if __name__ == "__main__":
+    import sys
+    for pid in (sys.argv[1:] or ["canon_pure_rem", "extra_sassy", "ai_forward"]):
+        path = os.path.join(_PRESETS_DIR, f"{pid}.json")
+        with open(path, "r", encoding="utf-8") as fh:
+            vec = json.load(fh)
+        out = describe(vec)
+        print("=" * 70)
+        print(pid, "->", out["dials"])
+        for k, ax in out["axes"].items():
+            print(f"  {k:16s} {ax['value']:>5}  {ax['band']:4s}  {ax['blurb']}")
+        print("  SUMMARY:", out["summary"])
+        np = out["nearest_profile"]
+        if np:
+            print(f"  NEAREST: {np['name']} (d={np['distance']}) -- {np['standout_line']}")

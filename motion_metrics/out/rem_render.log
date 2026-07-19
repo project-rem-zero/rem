@@ -1,0 +1,16 @@
+READY True | err:  | pageerrors: []
+captured 01_idle_sway: 150 frames in 20.2s (7.4 cap-fps) err=
+captured 02_happy: 120 frames in 15.4s (7.8 cap-fps) err=
+captured 03_angry: 120 frames in 15.1s (7.9 cap-fps) err=
+captured 04_surprised: 120 frames in 15.3s (7.9 cap-fps) err=
+captured 05_shy_blush: 120 frames in 14.7s (8.2 cap-fps) err=
+captured 06_headturn_physics: 150 frames in 18.3s (8.2 cap-fps) err=
+=== encoding ===
+enc 01_idle_sway: rc=0 size=0.13MB 
+enc 02_happy: rc=0 size=0.11MB 
+enc 03_angry: rc=0 size=0.13MB 
+enc 04_surprised: rc=0 size=0.10MB 
+enc 05_shy_blush: rc=0 size=0.10MB 
+enc 06_headturn_physics: rc=0 size=0.11MB 
+reel: rc=0 size=0.60MB 
+DONE

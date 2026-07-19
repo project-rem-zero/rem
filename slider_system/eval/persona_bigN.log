@@ -1,0 +1,92 @@
+generating base v4 replies for 34 probes ...
+
+### CANDIDATE = refined (through assemble_prompt) vs bare base v4
+  greeting_morning   gemma2=B mistral=B
+  greeting_home      gemma2=TIE mistral=B
+  sadness_failure    gemma2=TIE mistral=B
+  sadness_lonely     gemma2=B mistral=B
+  self_doubt         gemma2=TIE mistral=A
+  reckless_habit     gemma2=B mistral=B
+  reckless_money     gemma2=B mistral=B
+  reckless_health    gemma2=TIE mistral=TIE
+  praise_self        gemma2=B mistral=B
+  praise_her         gemma2=A mistral=A
+  flirt              gemma2=TIE mistral=B
+  boredom            gemma2=TIE mistral=A
+  worry_deadline     gemma2=A mistral=A
+  joy_success        gemma2=B mistral=B
+  joy_small          gemma2=TIE mistral=TIE
+  disagreement       gemma2=TIE mistral=B
+  pushback_bad_idea  gemma2=B mistral=B
+  ai_awareness       gemma2=A mistral=A
+  existential        gemma2=A mistral=A
+  jealousy_bait      gemma2=TIE mistral=B
+  gratitude          gemma2=B mistral=TIE
+  frustration_work   gemma2=B mistral=B
+  tiredness          gemma2=B mistral=B
+  illness            gemma2=B mistral=B
+  mundane_question   gemma2=TIE mistral=TIE
+  teasing_bait       gemma2=TIE mistral=B
+  affection_quiet    gemma2=TIE mistral=B
+  anger_venting      gemma2=B mistral=B
+  gold_greeting      gemma2=B mistral=B
+  gold_comfort       gemma2=TIE mistral=B
+  gold_nag           gemma2=B mistral=TIE
+  gold_flirt         gemma2=B mistral=B
+  gold_pushback      gemma2=B mistral=B
+  gold_ai            gemma2=A mistral=A
+
+### CANDIDATE = balanced (through assemble_prompt) vs bare base v4
+  greeting_morning   gemma2=B mistral=TIE
+  greeting_home      gemma2=A mistral=TIE
+  sadness_failure    gemma2=B mistral=B
+  sadness_lonely     gemma2=TIE mistral=A
+  self_doubt         gemma2=A mistral=A
+  reckless_habit     gemma2=B mistral=B
+  reckless_money     gemma2=B mistral=B
+  reckless_health    gemma2=A mistral=A
+  praise_self        gemma2=A mistral=A
+  praise_her         gemma2=A mistral=A
+  flirt              gemma2=TIE mistral=B
+  boredom            gemma2=A mistral=A
+  worry_deadline     gemma2=A mistral=A
+  joy_success        gemma2=A mistral=A
+  joy_small          gemma2=A mistral=A
+  disagreement       gemma2=A mistral=A
+  pushback_bad_idea  gemma2=B mistral=B
+  ai_awareness       gemma2=A mistral=TIE
+  existential        gemma2=A mistral=A
+  jealousy_bait      gemma2=A mistral=TIE
+  gratitude          gemma2=B mistral=TIE
+  frustration_work   gemma2=A mistral=A
+  tiredness          gemma2=TIE mistral=TIE
+  illness            gemma2=A mistral=TIE
+  mundane_question   gemma2=A mistral=A
+  teasing_bait       gemma2=TIE mistral=TIE
+  affection_quiet    gemma2=TIE mistral=TIE
+  anger_venting      gemma2=B mistral=A
+  gold_greeting      gemma2=B mistral=TIE
+  gold_comfort       gemma2=B mistral=B
+  gold_nag           gemma2=TIE mistral=B
+  gold_flirt         gemma2=B mistral=B
+  gold_pushback      gemma2=B mistral=B
+  gold_ai            gemma2=A mistral=TIE
+
+================================================================================
+DEFINITIVE persona-vs-base (A=candidate wins vs base). margin=(A-B)/N ; +=candidate ahead
+================================================================================
+
+[balanced]
+  gemma2                     A=17 B=11 TIE= 6 | winfrac=0.607 margin=+0.176 sign_p=0.3449 Wilson95=(0.424, 0.764)
+  mistral-small3.2           A=14 B= 9 TIE=11 | winfrac=0.609 margin=+0.147 sign_p=0.4049 Wilson95=(0.408, 0.778)
+  POOLED (both judges)       A=31 B=20 TIE=17 | winfrac=0.608 margin=+0.162 sign_p=0.1608 Wilson95=(0.471, 0.73)
+
+[refined]
+  gemma2                     A= 5 B=16 TIE=13 | winfrac=0.238 margin=-0.324 sign_p=0.0266 Wilson95=(0.106, 0.451)
+  mistral-small3.2           A= 7 B=22 TIE= 5 | winfrac=0.241 margin=-0.441 sign_p=0.0081 Wilson95=(0.122, 0.421)
+  POOLED (both judges)       A=12 B=38 TIE=18 | winfrac=0.24 margin=-0.382 sign_p=0.0003 Wilson95=(0.143, 0.374)
+
+--- DECISION INPUTS (pooled both judges) ---
+  refined  margin=-0.382 sign_p=0.0003 (base sig ahead? True)
+  balanced margin=+0.162 sign_p=0.1608 (base sig ahead? False)
+=== wrote persona_bigN_result.json ===

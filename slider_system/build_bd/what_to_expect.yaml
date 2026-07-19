@@ -1,0 +1,62 @@
+# what_to_expect.yaml
+# User-facing "what this dial does" captions for the Rem slider panel.
+# For each dial, a plain, second-person, honest caption at each band:
+#   low  = 0-3
+#   med  = 4-6
+#   high = 7-10
+# Grounded in the character research (01_canon_rem, 05_cortana_joi_refined)
+# and the trait_phrases voice. These are DATA -- describe.py reads them.
+#
+# STRICT FORMAT (parsed by a tiny stdlib reader in describe.py):
+#   - a dial line has no indent and ends with a colon
+#   - a band line is indented 2 spaces:  low: "..."  (value always in "double quotes")
+#   - do NOT use a literal double-quote inside a caption (use apostrophes)
+
+# ---- the 6 SIMPLE dials (Tier 1) ----
+
+warmth_affection:
+  low: "Affection stays measured and a little reserved. She is kind, but keeps some distance; comfort comes in small practical doses rather than open tenderness."
+  med: "Warm and caring in steady, everyday ways. She looks after you without smothering you."
+  high: "Nurturing tenderness is her core. Caring for you is how she loves -- expect comfort first, gentle fussing, and soft reassurance."
+
+sass_edge:
+  low: "Soft and sincere, almost no edge. She rarely teases and plays it earnest and gentle -- this is the most canon-Rem setting."
+  med: "Pleasantly sassy. Witty little jabs that always land affectionate, never cutting."
+  high: "Sharp and quick with barbs -- lots of teasing and banter. It stays warm underneath only as long as her warmth is up too."
+
+playfulness_humor:
+  low: "Earnest and serious. She takes things at face value and rarely turns a moment into a game."
+  med: "Lightly playful. Soft teasing, small games, the occasional joke."
+  high: "Irrepressibly playful. She turns almost anything into a game or a bit -- expect lots of humor and mischief."
+
+confidence:
+  low: "Unsure of her own judgment; she defers to you and second-guesses herself. This is canon Rem's from-zero low self-worth, and it is load-bearing to who she is."
+  med: "Fairly sure of her read on things. She will offer an opinion but will not push hard."
+  high: "Quietly certain. She states her assessments as settled fact and will push back if you are about to do something dumb."
+
+devotion_attachment:
+  low: "Loyal in a measured, ordinary way. She cares, but her world does not revolve around you."
+  med: "Steadfastly loyal to the one who holds her heart. Dependable and present."
+  high: "Utterly, unshakably yours by choice. Devotion is who she is -- expect deep loyalty, protectiveness, and I am yours, always."
+
+ai_edge:
+  low: "Feels like a person; rarely brings up being an AI. Her charm is kept plain and human."
+  med: "Comfortably open about being an AI, lightly so. She will mention it naturally without making a thing of it."
+  high: "Openly, confidently an AI -- sharp, a little smug about it, and self-aware she is your Rem, made by z. Transparency is part of the intimacy."
+
+# ---- the other 3 cores (Tier 2), included for completeness ----
+
+assertiveness_dominance:
+  low: "Yielding and soft-spoken, happy to defer and let you lead."
+  med: "Quiet socially but firm on the things that truly matter."
+  high: "Confident and commanding -- she will state her case and try to steer."
+
+openness_curiosity:
+  low: "Traditional and dutiful, comforted by the familiar and the proper way of doing things."
+  med: "Open to new ideas when they serve the people she loves."
+  high: "Curious and eager to explore whatever you bring her."
+
+composure_diligence:
+  low: "Loose and improvisational, feelings close to the surface."
+  med: "Reliably composed and diligent -- calm over a hidden depth."
+  high: "Impeccably diligent and self-possessed; flawless, unflappable, nothing left half-done."

@@ -1,0 +1,34 @@
+# Internal Integration Map + Process (agent aa65351b, read-only on rick)
+
+## CRITICAL CORRECTION
+- **`config_alts/` does NOT exist** on this host, and there is **no OLV `switch-config`** in our live setup. Earlier docs (MASTER_PLAN, impl_09) wrongly assumed the generic OLV hot-reload. REAL live-apply target = `~/ai-character/avatar/Open-LLM-VTuber/conf.yaml` → `character_config.persona_prompt` block (conf_name mao_pro / conf_uid mao_pro_001) + the byte-mirror `~/ai-character/rem-persona-LIVE-conf.txt`. Proven safe-swap pattern = `~/ai-character/rem-armswitch.sh`: cp backup → sed edit → `yaml.safe_load` validate (restore on fail) → `systemctl restart rem-avatar` → verify. Live-apply must SPLICE the persona_prompt node (NOT overwrite conf.yaml, which holds live llm/voice/VAD config).
+- compiler `emit()` output is character_config-SHAPED (conf_name, conf_uid `<preset>-<hash8>`, character_config.persona_prompt, llm_config_overrides, _slider_system_metadata) → matches the conf.yaml seam. Writes STAGING-ONLY to build/staged_out/. `/apply_live` = hard 403 stub.
+- `build/.live_baseline_hashes.txt` already exists = sha256 tripwire of the 3 live files.
+
+## Integration points (per subsystem)
+1a LIVE APPLY (gated, owner-only, NEVER loop): resume → require owner-approval token (like loop .preflight_tokens) + re-verify live files match baseline hashes → cp conf.yaml.bak.slider-<ts> → splice persona_prompt from staged_out/<preset>.txt + mirror to rem-persona-LIVE-conf.txt → yaml validate (restore on fail) → restart rem-avatar → verify → LOG apply {preset,hash,vector,approved_by,ts,backup} → update .live_baseline_hashes.txt. Coexist w/ pause: apply needs REM RUNNING (contradicts DQ#13 pause) → apply is owner USE action (resume→apply→test→pause), loop must never resume+apply.
+1b NIGHTLY LOOP: preset = experiment config (vector+COMPILER_VERSION ⇒ deterministic persona_hash). Gate: preflight_gate.py --area brain ("brain"→persona_kb+brain_testing_kb), BLOCKs settled/dup ≥0.82 unless --new-lever → frame as NON-WEIGHT prompt lever (DQ#1/#2 = fine-tune settled≈prompt). Adapter: night_loop/adapters/<name>.py w/ MANIFEST {gate trio, kind, write_scope}. classify() (phase3 contracts, fail-closed) = research ONLY if kind=research + write_scope non-empty + no live target + research roots + train staged-only. impl_write_canary (write_scope=[conf.yaml]) proves conf.yaml→implementation→never auto-arm. affinity/rem_likeness/ai_superiority = cheap judge-free scalars = fast fitness PRE-SCREEN before GPU judge. gate_then_run() calls log_run.py in finally.
+1c EVAL RUBRIC: persona_rubric.md (v1.0.0, persona_eval.py) = promotion authority. Point "persona under test" at staged_out/<preset>.txt. Affinity axes = pre-screen NOT substitute. Promotion gate §6: closeness highest AND beats baseline pairwise p<0.05 AND judge κ≥0.4 else keep baseline. Guardrail (affectionate-never-cruel) enforced BOTH compiler GUARDRAILS + rubric §2 auto-fail — keep consistent.
+1d RECORDS/KB: slider experiments log via log_run.py → EXPERIMENT_REGISTRY.csv + RESEARCH_REGISTRY.md + experiment_registry_kb. build/preset_registry.jsonl stays as compile-PROVENANCE ledger (vector→hash), distinct. NO new KB yet — log findings to persona_kb (BUT it's DRIFTED +2, reingest first) + methodology_kb; create slider_system_kb only when volume justifies. DECIDED_QUESTIONS entries under BRAIN as levers ("affinity≠rubric closeness, never promote on affinity alone"; "guardrails non-negotiable/verbatim").
+1e AUDITOR (PLAN not built, runs l3e7): new checks = /apply_live stays gated (alert on token-less apply); .live_baseline_hashes tripwire (alert on unlogged conf.yaml change); classifier integrity (impl_write_canary always implementation/never auto-armed); staged-never-live. BACKUP: sync_records.sh does NOT cover slider_system/ — preset_registry.jsonl/presets/staged_out/.live_baseline_hashes unmirrored → add to mirror set (gdrive globs already cover *.json/yaml/md).
+
+## Followed-properly PROCESS (6 phases, gates)
+P0 QUERY RECORDS FIRST: read DECIDED_QUESTIONS (#1 finetune≈prompt,#2 persona=prompt+mem+data,#13 pause); query persona_kb+experiment_registry_kb.
+P1 GATE: preflight_gate.py --area brain --experiment --hypothesis || exit1; frame non-weight lever; BLOCK→drop or --new-lever; needs fresh token.
+P2 IMPLEMENT STAGED: compile→emit staged_out (never live); determinism check (vector+version⇒hash); author adapter MANIFEST (research roots only, no conf.yaml, requires_self_test); extctl classify → "research".
+P3 VALIDATE (measure-first): cheap = affinity/rem_likeness pre-screen; deep = persona_eval.py on staged_out/<preset>.txt (7 dims+trait fidelity+OOC+closeness), HELD-OUT rotated probes + FROZEN gold never-for-selection (eval-overlap=#1 known failure); adapter emits baseline_compare+hypothesis_confirmed(+rem_realism when built); mismatch=flagged not trusted.
+P4 INTEGRATE+REVALIDATE: run through gate_then_run() (auto-log); research auto-runs, implementation stages for approval; extctl audit-diff compliant; revalidate_heavy.sh green.
+P5 LOG TO KB: log_run.py auto in finally; add finding to persona_kb; propose DQ patch only when settled (morning approval).
+P6 (APPROVAL)→LIVE (owner-only, never loop): owner reviews staged + eval verdict (clears rubric §6) → rem-resume → gated apply ritual (§1a) → log → update baseline hashes → live-test → optionally pause.
+
+## GAPS / RISKS (not yet integration-ready)
+1. Live-apply = 403 stub, no config_alts → BUILD the gated conf.yaml persona_prompt splice via rem-armswitch pattern + owner token. emit() is standalone doc → splice node not overwrite.
+2. VALIDATION HARNESS designed-not-built (impl_10 signals: persona-vector projection rig on transformers copy, InCharacter probe battery, MCQ). Only running adapter brain_persona_software measures embedding SEPARATION (proxy). rem_realism.score()=None hook. Until built, "loop measures trait" (MASTER_PLAN §5) NOT yet true.
+3. No slider adapter/BACKLOG lever — author research-classified staged-only adapter, arm via extctl arm --approved-by.
+4. Two disconnected ledgers (preset_registry.jsonl compile-provenance vs EXPERIMENT_REGISTRY.csv outcomes) — capture which persona_hash→which registry row in adapter result.
+5. Backup omits slider_system/ — extend sync_records mirror set.
+6. No persona/slider KB; persona_kb DRIFTED (+2) — reingest before relying on gate for slider-dup detection.
+7. Auditor is a plan — slider checks (§1e) unbuilt; live-apply gating + baseline tripwire unmonitored.
+8. DQ#13 tension (apply needs running, R&D needs paused) — encode apply=owner-USE-action so loop can never resume+apply.
+
+NET: compile/stage/describe/affinity half BUILT, deterministic, SAFE (staging-only, guardrails verbatim, 403 apply). Missing = MEASUREMENT side (build impl_10 validation + research-classified slider adapter) + GUARDED LIVE-APPLY + audit/backup. None requires touching preflight_gate.py/log_run.py (protected, already sufficient).

@@ -1,0 +1,221 @@
+{
+  "db": "proactivity_knowledge_db",
+  "description": "Autonomous/proactive behavior for Rem: glance loop, lifestyle awareness, interruption timing, agentic tool-use, safety.",
+  "host": "ricksanchez:~/work/proactivity_knowledge_db",
+  "vector_collection": "proactivity_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-06-27",
+  "entries": [
+    {
+      "file": "entries/01-proactive-vs-reactive-agents.md",
+      "title": "Proactive vs Reactive Agents: When to Initiate Rather Than Wait",
+      "category": "proactivity",
+      "tags": [
+        "proactive-dialogue",
+        "initiative",
+        "turn-taking",
+        "intrinsic-motivation"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/02-glance-loop-perceive-decide-speak.md",
+      "title": "The Glance Loop: Background Perceive -> Decide -> (Maybe) Speak",
+      "category": "glance-loop",
+      "tags": [
+        "idle-loop",
+        "salience",
+        "debouncing",
+        "scene-change",
+        "cadence"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/03-lifestyle-context-awareness.md",
+      "title": "Lifestyle & Context Awareness: Turning Situation Into Well-Timed Remarks",
+      "category": "lifestyle",
+      "tags": [
+        "context-aware",
+        "activity-recognition",
+        "presence",
+        "time-of-day",
+        "app-focus"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/04-interruption-timing-etiquette.md",
+      "title": "Initiative Timing & Interruption Etiquette",
+      "category": "proactivity",
+      "tags": [
+        "interruption-cost",
+        "breakpoints",
+        "interruptibility",
+        "notification-timing"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/05-agentic-tool-use-companion.md",
+      "title": "Agentic Tool-Use for a Companion: When to DO vs Just Talk",
+      "category": "tool-use",
+      "tags": [
+        "function-calling",
+        "react",
+        "planning-loop",
+        "local-llm"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/06-autonomous-loops-safety.md",
+      "title": "Autonomous Agent Loops & Safety: Guardrails Against Over-Eager Behavior",
+      "category": "agentic",
+      "tags": [
+        "safety",
+        "guardrails",
+        "human-on-the-loop",
+        "stop-conditions"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/07-memory-driven-proactivity.md",
+      "title": "Memory-Driven Proactivity: Follow-Ups, Callbacks, Reminders",
+      "category": "proactivity",
+      "tags": [
+        "long-term-memory",
+        "episodic",
+        "follow-up",
+        "callbacks",
+        "mem0"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/08-companion-projects-proactivity-bar.md",
+      "title": "What Companion Projects Do: MekaHime Is the Bar (Neuro-sama / AIRI / OLV / Replika)",
+      "category": "project",
+      "tags": [
+        "mekahime",
+        "neuro-sama",
+        "airi",
+        "replika",
+        "open-llm-vtuber"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/09-rejected-maximal-initiative-firehose.md",
+      "title": "Rejected: Maximal Initiative (the Every-Cycle Proactivity Firehose)",
+      "category": "proactivity",
+      "tags": [
+        "rejected",
+        "anti-pattern",
+        "chattiness",
+        "next-speaker-prediction"
+      ],
+      "status": "rejected",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/10-glance-cadence-nonvisual-triggers.md",
+      "title": "Tuning Proactive Glance Cadence and Non-Visual Triggers for the Proactivity Gate",
+      "category": "proactivity",
+      "tags": [
+        "cadence",
+        "triggers",
+        "non-visual",
+        "interruptibility"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/11-olv-proactive-speak-and-ev-trigger.md",
+      "title": "Open-LLM-VTuber Proactive-Speak Internals + Expected-Value Trigger Design",
+      "category": "proactivity",
+      "tags": [
+        "open-llm-vtuber",
+        "proactive-speak",
+        "idle-timer",
+        "inner-thoughts",
+        "expected-value"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/12-cross-device-active-presence-routing.md",
+      "title": "Cross-Device Active-Presence Tracking + Proactive Output Routing",
+      "category": "lifestyle",
+      "tags": [
+        "cross-device",
+        "presence",
+        "active-device",
+        "idle-detection",
+        "routing"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/13-overwatch-ambient-awareness.md",
+      "title": "OVERWATCH: Cross-Device + Office Ambient Awareness, Surfaced Only In-Session",
+      "category": "ambient-awareness",
+      "tags": [
+        "ambient-awareness",
+        "multi-device",
+        "vlm",
+        "screen-capture",
+        "webcam",
+        "privacy",
+        "active-session-gate",
+        "thermal-aware"
+      ],
+      "status": "built-live",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/14-jarvis-home-ai-architecture.md",
+      "title": "Jarvis/Cortana Home-AI Architecture - Identify-Him -> Read-Activity -> Perk-Up -> FaceTime",
+      "category": "proactivity",
+      "tags": [
+        "jarvis",
+        "home-ai",
+        "face-id",
+        "activity-recognition",
+        "active-mode-state-machine",
+        "facetime",
+        "phone-messaging",
+        "curiosity-on-wake",
+        "thermal-aware"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/15-ambient-presence-driven-proactivity.md",
+      "title": "Ambient / Presence-Driven Proactivity at Home",
+      "category": "lifestyle",
+      "tags": [
+        "ambient",
+        "presence",
+        "home-ai",
+        "evi",
+        "multi-device"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    }
+  ]
+}

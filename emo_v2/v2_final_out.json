@@ -1,0 +1,50 @@
+{
+ "prompts": {
+  "happy": "Of course I am. I won after all. Won? Yeah.",
+  "soft": "I'm sorry to keep you waiting, old man. My target was more persistent than I thought. Took a while to shake him. Hey, did you water down this milk or what, old man Rom? Because there's definitely something wrong with it.",
+  "roast": "A passing grade, then. Needless to say, you fail, Barusu. You may not cross this mansion's threshold. What was the point of even coming back in the first place, then?!",
+  "neutral": "Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!"
+ },
+ "out": {
+  "happy": {
+   "dur": 5.34,
+   "f0_med": 260,
+   "f0_min": 187,
+   "f0_max": 443,
+   "f0_range_st": 14.9,
+   "f0_cv": 0.27,
+   "int_dyn_db": 375.2,
+   "voiced": 0.51
+  },
+  "soft": {
+   "dur": 5.18,
+   "f0_med": 260,
+   "f0_min": 175,
+   "f0_max": 447,
+   "f0_range_st": 16.3,
+   "f0_cv": 0.28,
+   "int_dyn_db": 366.8,
+   "voiced": 0.46
+  },
+  "roast": {
+   "dur": 4.92,
+   "f0_med": 205,
+   "f0_min": 156,
+   "f0_max": 398,
+   "f0_range_st": 16.2,
+   "f0_cv": 0.33,
+   "int_dyn_db": 374.8,
+   "voiced": 0.52
+  },
+  "neutral": {
+   "dur": 4.32,
+   "f0_med": 277,
+   "f0_min": 193,
+   "f0_max": 397,
+   "f0_range_st": 12.5,
+   "f0_cv": 0.22,
+   "int_dyn_db": 368.5,
+   "voiced": 0.58
+  }
+ }
+}

@@ -1,0 +1,11 @@
+rendered 8 test sentences
+baseline: 5/11 names correct
+  miss[roswaal]: ' tell me about rosewall and the mansion.'
+  miss[mabeast]: ' you fought many maybeasts?'
+  miss[petelgeuse]: ' tell me about petaljuice and the witchcult.'
+  miss[witch cult]: ' tell me about petaljuice and the witchcult.'
+  miss[emilia]: ' do you miss ram and amelia?'
+  miss[crusch]: ' can you tell me about crush and wilhelm?'
+with-lexicon: 10/11 names correct
+  miss[ram]: ' do you miss rem and emilia?'
+ASR_VOCAB_AB done

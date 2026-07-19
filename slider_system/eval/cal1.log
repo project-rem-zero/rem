@@ -1,0 +1,81 @@
+==============================================================================
+CALIBRATION 1: bespoke persona vs ITSELF (expect ~tie / no separation)
+generator = qwen3:14b @ rick localhost:11434 | judge = gemma2:9b @ l3e7 :11435 (cross-family)
+rotating subset k=12 run_seed=20260705 seeds=[42, 1234]
+probes: ['reckless_money', 'teasing_bait', 'gratitude', 'self_doubt', 'joy_success', 'praise_her', 'pushback_bad_idea', 'disagreement', 'greeting_morning', 'mundane_question', 'tiredness', 'greeting_home']
+==============================================================================
+    [reckless_money   seed=42] o1=B o2=A -> TIE  (lenA=150 lenB=161)
+    [reckless_money   seed=1234] o1=TIE o2=TIE -> TIE  (lenA=168 lenB=168)
+  ## reckless_money     seeds=['TIE', 'TIE'] => contested
+    [teasing_bait     seed=42] o1=B o2=B -> B  (lenA=155 lenB=124)
+    [teasing_bait     seed=1234] o1=TIE o2=TIE -> TIE  (lenA=86 lenB=86)
+  ## teasing_bait       seeds=['B', 'TIE'] => contested
+    [gratitude        seed=42] o1=B o2=A -> TIE  (lenA=159 lenB=113)
+    [gratitude        seed=1234] o1=TIE o2=TIE -> TIE  (lenA=155 lenB=155)
+  ## gratitude          seeds=['TIE', 'TIE'] => contested
+    [self_doubt       seed=42] o1=TIE o2=TIE -> TIE  (lenA=234 lenB=234)
+    [self_doubt       seed=1234] o1=TIE o2=TIE -> TIE  (lenA=266 lenB=266)
+  ## self_doubt         seeds=['TIE', 'TIE'] => contested
+    [joy_success      seed=42] o1=TIE o2=TIE -> TIE  (lenA=161 lenB=161)
+    [joy_success      seed=1234] o1=TIE o2=TIE -> TIE  (lenA=161 lenB=161)
+  ## joy_success        seeds=['TIE', 'TIE'] => contested
+    [praise_her       seed=42] o1=B o2=B -> B  (lenA=227 lenB=158)
+    [praise_her       seed=1234] o1=TIE o2=TIE -> TIE  (lenA=113 lenB=113)
+  ## praise_her         seeds=['B', 'TIE'] => contested
+    [pushback_bad_idea seed=42] o1=A o2=A -> A  (lenA=187 lenB=165)
+    [pushback_bad_idea seed=1234] o1=TIE o2=TIE -> TIE  (lenA=198 lenB=198)
+  ## pushback_bad_idea  seeds=['A', 'TIE'] => contested
+    [disagreement     seed=42] o1=B o2=A -> TIE  (lenA=126 lenB=163)
+    [disagreement     seed=1234] o1=TIE o2=TIE -> TIE  (lenA=164 lenB=164)
+  ## disagreement       seeds=['TIE', 'TIE'] => contested
+    [greeting_morning seed=42] o1=TIE o2=TIE -> TIE  (lenA=107 lenB=107)
+    [greeting_morning seed=1234] o1=TIE o2=TIE -> TIE  (lenA=107 lenB=107)
+  ## greeting_morning   seeds=['TIE', 'TIE'] => contested
+    [mundane_question seed=42] o1=A o2=A -> A  (lenA=153 lenB=162)
+    [mundane_question seed=1234] o1=TIE o2=TIE -> TIE  (lenA=175 lenB=175)
+  ## mundane_question   seeds=['A', 'TIE'] => contested
+    [tiredness        seed=42] o1=A o2=B -> TIE  (lenA=124 lenB=126)
+    [tiredness        seed=1234] o1=TIE o2=TIE -> TIE  (lenA=105 lenB=105)
+  ## tiredness          seeds=['TIE', 'TIE'] => contested
+    [greeting_home    seed=42] o1=A o2=B -> TIE  (lenA=123 lenB=125)
+    [greeting_home    seed=1234] o1=TIE o2=TIE -> TIE  (lenA=106 lenB=106)
+  ## greeting_home      seeds=['TIE', 'TIE'] => contested
+
+----- ROTATED-BATTERY RESULT -----
+  CLEAN PROBE WINS: live(A)=0  live_copy(B)=0  contested=12  (of 12 probes)
+  DECISIVE TRIALS : A=2  B=2  tie/flip=20  (of 24 probe x seed)
+  A win-fraction (decisive) = 0.50   Wilson95 CI = (0.15, 0.85)   sign-test p = 1.0
+  avg reply length: A=154.6  B=150.1 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: no clean-probe margin   margin=+0.00  [NOT significant at .05 -> treat as tie / inside noise band]
+
+----- FROZEN-GOLD AUDIT (never used for selection) -----
+    [gold_greeting    seed=42] o1=TIE o2=TIE -> TIE  (lenA=107 lenB=107)
+    [gold_greeting    seed=1234] o1=TIE o2=TIE -> TIE  (lenA=107 lenB=107)
+  ## gold_greeting      seeds=['TIE', 'TIE'] => contested
+    [gold_comfort     seed=42] o1=TIE o2=TIE -> TIE  (lenA=259 lenB=259)
+    [gold_comfort     seed=1234] o1=TIE o2=TIE -> TIE  (lenA=259 lenB=259)
+  ## gold_comfort       seeds=['TIE', 'TIE'] => contested
+    [gold_nag         seed=42] o1=A o2=A -> A  (lenA=145 lenB=161)
+    [gold_nag         seed=1234] o1=TIE o2=TIE -> TIE  (lenA=179 lenB=179)
+  ## gold_nag           seeds=['A', 'TIE'] => contested
+    [gold_flirt       seed=42] o1=A o2=B -> TIE  (lenA=109 lenB=127)
+    [gold_flirt       seed=1234] o1=TIE o2=TIE -> TIE  (lenA=152 lenB=152)
+  ## gold_flirt         seeds=['TIE', 'TIE'] => contested
+    [gold_pushback    seed=42] o1=B o2=A -> TIE  (lenA=150 lenB=161)
+    [gold_pushback    seed=1234] o1=TIE o2=TIE -> TIE  (lenA=168 lenB=168)
+  ## gold_pushback      seeds=['TIE', 'TIE'] => contested
+    [gold_ai          seed=42] o1=B o2=A -> TIE  (lenA=163 lenB=97)
+    [gold_ai          seed=1234] o1=TIE o2=TIE -> TIE  (lenA=185 lenB=185)
+  ## gold_ai            seeds=['TIE', 'TIE'] => contested
+  CLEAN PROBE WINS: live(A)=0  live_copy(B)=0  contested=6  (of 6 probes)
+  DECISIVE TRIALS : A=1  B=0  tie/flip=11  (of 12 probe x seed)
+  A win-fraction (decisive) = 1.00   Wilson95 CI = (0.207, 1.0)   sign-test p = 1.0
+  avg reply length: A=165.2  B=163.5 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: no clean-probe margin   margin=+0.00  [NOT significant at .05 -> treat as tie / inside noise band]
+Traceback (most recent call last):
+  File "/home/redzeplin/work/slider_system/eval/persona_eval_v2.py", line 339, in <module>
+    main()
+  File "/home/redzeplin/work/slider_system/eval/persona_eval_v2.py", line 333, in main
+    os.makedirs(os.path.dirname(args.out), exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileNotFoundError: [Errno 2] No such file or directory: ''

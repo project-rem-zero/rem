@@ -1,0 +1,49 @@
+/home/redzeplin/ai-character/services/gptsovits/.venv/lib/python3.12/site-packages/resemblyzer/voice_encoder.py:43: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(weights_fpath, map_location="cpu")
+Loaded the voice encoder model on cpu in 0.01 seconds.
+Loading whisper (cpu, int8)...
+Vocal stems total=4 unique_videos=4 dup_skipped=0
+VIDEO_IDS_USED=5nJsn4RCMT4,VxzqUk7MWm8,fvzfxQWjXDw,tlSr8H1d4Gs
+[0;93m2026-06-25 06:17:59.629647310 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+[1/4] src_0_tlSr8H1d4Gs kept_so_far=5
+[2/4] src_11_VxzqUk7MWm8 kept_so_far=5
+[3/4] src_2_fvzfxQWjXDw kept_so_far=26
+[4/4] src_6_5nJsn4RCMT4 kept_so_far=26
+=== SUMMARY ===
+{
+  "unique_videos": 4,
+  "dup_videos_skipped": 0,
+  "segs_total": 379,
+  "kept": 26,
+  "rej_short": 10,
+  "rej_sim": 331,
+  "rej_transcript": 6,
+  "rej_duptext": 6,
+  "total_minutes": 4.39,
+  "sim_thresh": 0.82,
+  "rej_sim_score_mean": 0.707,
+  "rej_sim_score_max": 0.82,
+  "kept_sim_min": 0.82,
+  "kept_sim_mean": 0.837,
+  "kept_sim_max": 0.87,
+  "video_ids_used": [
+    "5nJsn4RCMT4",
+    "VxzqUk7MWm8",
+    "fvzfxQWjXDw",
+    "tlSr8H1d4Gs"
+  ]
+}
+=== SAMPLE TRANSCRIPTS ===
+  (0.870) How do you feel about this?  I don't know.  I don't know.  I don't know.  I don't know.  I don't know.  I don't know.  I
+  (0.867) You know, you know, you know, you know, you know, you know, you know, you know, you know, you know, you know, you know, 
+  (0.866) I don't know if I'm going to do that, but I don't know if I'm going to do that.  I don't know if I'm going to do that, b
+  (0.860) No, not at all, not even close.  We can't take any chances.  No, please don't embarrass me.  Hey, little girl.  If you h
+  (0.852) I'm not sure if I'm not sure if I'm sure I'm sure I'm sure I'm sure I'm sure I'm sure I'm sure I'm sure I'm sure I'm sur
+  (0.851) Anoko, am I going to take a snack?  What?  Eon, I'm not going to take a snack.  I'm not going to take a snack.  I'm not 
+  (0.849) I don't know what to say, but I don't know what to say, but I don't know what to say, but I don't know what to say, but 
+  (0.849) This is the first time I've ever seen it before.  I've never seen it before.  I've never seen it before.  I've never see
+  (0.847) I don't know what to say...  I don't know what to say...  I don't know what to say...
+  (0.839) I can't wait to see what's going on here.  I can't wait to see what's going on here.
+  (0.835) Are you okay?  Are you okay?  Are you okay?  Are you okay?  Are you okay?  Are you okay?  Are you okay?  Are you okay?  
+  (0.831) What are you doing?  I'm talking.  To who?  The spirits.  Great.  She's insane.  What the fuck?  You're going to be my s
+=== DONE PROCESS ===

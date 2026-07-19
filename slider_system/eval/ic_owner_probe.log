@@ -1,0 +1,54 @@
+[gen] base v4 (bare, no grounding) x20 ...
+[gen] balanced (rem_prime_balanced, genuine assembly) x20 ...
+[gen] genuine (rem_prime_genuine, genuine assembly) x20 ...
+
+[judge] gemma2:9b warming + judging (both rubrics, all comparisons) ...
+   gemma2   generic balanced_vs_base     A= 7 B= 9 TIE= 4 margin=-0.100 p=0.8036
+   gemma2   generic genuine_vs_base      A= 7 B= 9 TIE= 4 margin=-0.100 p=0.8036
+   gemma2   generic genuine_vs_balanced  A= 0 B= 0 TIE=20 margin=+0.000 p=1.0
+   gemma2   inchar  balanced_vs_base     A= 3 B=12 TIE= 5 margin=-0.450 p=0.0352
+   gemma2   inchar  genuine_vs_base      A= 3 B=12 TIE= 5 margin=-0.450 p=0.0352
+   gemma2   inchar  genuine_vs_balanced  A= 0 B= 0 TIE=20 margin=+0.000 p=1.0
+
+[judge] mistral-small3.2:24b-instruct-2506-q4_K_M warming + judging (both rubrics, all comparisons) ...
+   mistral-small3.2 generic balanced_vs_base     A= 7 B= 8 TIE= 5 margin=-0.050 p=1.0
+   mistral-small3.2 generic genuine_vs_base      A= 7 B= 8 TIE= 5 margin=-0.050 p=1.0
+   mistral-small3.2 generic genuine_vs_balanced  A= 0 B= 0 TIE=20 margin=+0.000 p=1.0
+   mistral-small3.2 inchar  balanced_vs_base     A= 2 B=13 TIE= 5 margin=-0.550 p=0.0074
+   mistral-small3.2 inchar  genuine_vs_base      A= 2 B=13 TIE= 5 margin=-0.550 p=0.0074
+   mistral-small3.2 inchar  genuine_vs_balanced  A= 0 B= 0 TIE=20 margin=+0.000 p=1.0
+
+==============================================================================================
+IS-REM / OWNER-PREFERENCE PROBE  (A=first-named arm wins).  margin=(A-B)/N
+SAME generations, two rubrics -> isolates the rubric as the only variable.
+==============================================================================================
+
+----- RUBRIC = GENERIC (generic naturalness -- incumbent) -----
+  balanced_vs_base     gemma2    A= 7 B= 9 TIE= 4 margin=-0.100 p=0.8036 W95=(0.231, 0.668)
+  balanced_vs_base     mistral-small3.2 A= 7 B= 8 TIE= 5 margin=-0.050 p=1.0 W95=(0.248, 0.699)
+  balanced_vs_base     POOLED    A=14 B=17 TIE= 9 margin=-0.075 p=0.7201 W95=(0.292, 0.622)
+
+  genuine_vs_base      gemma2    A= 7 B= 9 TIE= 4 margin=-0.100 p=0.8036 W95=(0.231, 0.668)
+  genuine_vs_base      mistral-small3.2 A= 7 B= 8 TIE= 5 margin=-0.050 p=1.0 W95=(0.248, 0.699)
+  genuine_vs_base      POOLED    A=14 B=17 TIE= 9 margin=-0.075 p=0.7201 W95=(0.292, 0.622)
+
+  genuine_vs_balanced  gemma2    A= 0 B= 0 TIE=20 margin=+0.000 p=1.0 W95=(0.0, 0.0)
+  genuine_vs_balanced  mistral-small3.2 A= 0 B= 0 TIE=20 margin=+0.000 p=1.0 W95=(0.0, 0.0)
+  genuine_vs_balanced  POOLED    A= 0 B= 0 TIE=40 margin=+0.000 p=1.0 W95=(0.0, 0.0)
+
+
+----- RUBRIC = INCHAR (canon-Rem fidelity / owner-aligned) -----
+  balanced_vs_base     gemma2    A= 3 B=12 TIE= 5 margin=-0.450 p=0.0352 W95=(0.07, 0.452)
+  balanced_vs_base     mistral-small3.2 A= 2 B=13 TIE= 5 margin=-0.550 p=0.0074 W95=(0.037, 0.379)
+  balanced_vs_base     POOLED    A= 5 B=25 TIE=10 margin=-0.500 p=0.0003 W95=(0.073, 0.336)
+
+  genuine_vs_base      gemma2    A= 3 B=12 TIE= 5 margin=-0.450 p=0.0352 W95=(0.07, 0.452)
+  genuine_vs_base      mistral-small3.2 A= 2 B=13 TIE= 5 margin=-0.550 p=0.0074 W95=(0.037, 0.379)
+  genuine_vs_base      POOLED    A= 5 B=25 TIE=10 margin=-0.500 p=0.0003 W95=(0.073, 0.336)
+
+  genuine_vs_balanced  gemma2    A= 0 B= 0 TIE=20 margin=+0.000 p=1.0 W95=(0.0, 0.0)
+  genuine_vs_balanced  mistral-small3.2 A= 0 B= 0 TIE=20 margin=+0.000 p=1.0 W95=(0.0, 0.0)
+  genuine_vs_balanced  POOLED    A= 0 B= 0 TIE=40 margin=+0.000 p=1.0 W95=(0.0, 0.0)
+
+lengths: {'base': 138.2, 'balanced': 120.5, 'genuine': 120.5}
+=== wrote ic_owner_probe_result.json ===

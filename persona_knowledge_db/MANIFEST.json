@@ -1,0 +1,1092 @@
+{
+  "db": "persona_knowledge_db",
+  "description": "Character/persona design + consistency for Rem: system-prompt vs LoRA, roleplay prompting, tsundere craft, persona evals.",
+  "host": "ricksanchez:~/work/persona_knowledge_db",
+  "vector_collection": "persona_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-06-28",
+  "entries": [
+    {
+      "file": "entries/01-system-prompt-vs-lora-for-persona.md",
+      "title": "System-Prompt Persona vs LoRA Fine-Tuning for Character",
+      "category": "prompting",
+      "tags": [
+        "persona",
+        "lora",
+        "fine-tuning",
+        "rag",
+        "style-vs-facts",
+        "hybrid"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/02-persona-consistency-drift.md",
+      "title": "Persona Consistency & Drift Over Long Conversations",
+      "category": "consistency",
+      "tags": [
+        "persona-drift",
+        "identity-drift",
+        "mask-slip",
+        "re-injection",
+        "persona-vectors"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/03-roleplay-prompting-character-cards.md",
+      "title": "Roleplay Prompting Craft: Character Cards, Few-Shot, Narration & OOC",
+      "category": "roleplay",
+      "tags": [
+        "character-card",
+        "plist",
+        "alichat",
+        "w++",
+        "few-shot",
+        "ooc",
+        "narration"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/04-tsundere-devoted-but-savage-craft.md",
+      "title": "Tsundere / Devoted-but-Savage Craft: Making the Whiplash Land",
+      "category": "persona-design",
+      "tags": [
+        "tsundere",
+        "whiplash",
+        "dere-reveal",
+        "failure-modes",
+        "mekahime",
+        "registers"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/05-character-benchmarks-and-evals.md",
+      "title": "Benchmarks & Evals for Character Fidelity",
+      "category": "roleplay",
+      "tags": [
+        "charactereval",
+        "personagym",
+        "incharacter",
+        "rolebench",
+        "characterbench",
+        "eval-axes"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/06-rp-models-datasets-safety.md",
+      "title": "RP-Tuned Models, Datasets & In-Character Safety",
+      "category": "lora",
+      "tags": [
+        "pygmalion",
+        "pippa",
+        "character-ai",
+        "rp-finetune",
+        "refusal",
+        "in-character-safety"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/07-identity-grounding-lore-bible.md",
+      "title": "Voice/Identity Grounding: Lore Bible, Canon & Contradiction Avoidance",
+      "category": "consistency",
+      "tags": [
+        "lore-bible",
+        "canon",
+        "backstory-anchor",
+        "contradiction",
+        "identity-anchoring"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/08-multichannel-persona-coherence.md",
+      "title": "Multi-Channel Persona Coherence: Text, Voice & Avatar",
+      "category": "persona-design",
+      "tags": [
+        "multimodal",
+        "tts-prosody",
+        "avatar",
+        "emotion-tags",
+        "coherence"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/09-rem-persona-lora-result.md",
+      "title": "Rem's Own Persona-LoRA Result (Staged, Not Deployed)",
+      "category": "internal",
+      "tags": [
+        "persona-lora",
+        "qlora",
+        "ab-test",
+        "lore-leak",
+        "prompt-wins"
+      ],
+      "status": "rejected",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/10-persona-vector-drift-monitoring.md",
+      "title": "Persona Vectors for Live Persona-Drift Monitoring on Local Models",
+      "category": "consistency",
+      "tags": [
+        "persona-vectors",
+        "activation-steering",
+        "drift-monitoring",
+        "feasibility"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/11-sillytavern-lorebook-world-info.md",
+      "title": "SillyTavern Lorebook / World Info \u2014 Keyed Retrieval Pattern",
+      "category": "roleplay",
+      "tags": [
+        "lorebook",
+        "world-info",
+        "keyed-retrieval",
+        "sillytavern",
+        "lore-injection"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/12-persona-baking-rnd-fair-retest.md",
+      "title": "Baking Persona Into Weights: Fair Re-Test + the Path That Beats Prompt-Only",
+      "category": "internal",
+      "tags": [
+        "persona-lora",
+        "self-distillation",
+        "dpo",
+        "orpo",
+        "neftune",
+        "data-validation",
+        "fair-retest",
+        "gated"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/13-sota-persona-baking-2026.md",
+      "title": "SOTA Persona-Baking 2025-2026: Methods, Data Recipes & the Anti-Lore-Leak Stack",
+      "category": "lora",
+      "tags": [
+        "self-distillation",
+        "simpo",
+        "dora",
+        "orpo",
+        "dpo",
+        "neftune",
+        "data-curation",
+        "dedup",
+        "persona-vectors",
+        "inoculation",
+        "anti-lore-leak",
+        "ablation",
+        "gated"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/14-persona-eval-framework.md",
+      "title": "Persona-Eval Framework (closeness-to-ideal-Rem)",
+      "category": "internal",
+      "tags": [
+        "persona-eval",
+        "harness",
+        "incharacter",
+        "ooc",
+        "closeness-score",
+        "brain-candidates",
+        "ranking"
+      ],
+      "status": "adopted",
+      "date": "2026-06-28"
+    },
+    {
+      "category": "internal",
+      "date": "2026-06-28",
+      "file": "entries/15-self-distill-v2-v3-judged-eval.md",
+      "status": "rejected",
+      "tags": [
+        "self-distill",
+        "qlora",
+        "judged-eval",
+        "scale-lever",
+        "prompt-wins",
+        "latency-win",
+        "staged"
+      ],
+      "title": "Self-Distill Persona Baking v2/v3 \u2014 Judged Head-to-Head (Prompt-Brain Still Wins)"
+    },
+    {
+      "file": "entries/auto-2e28bcd226.md",
+      "title": "You Impress Me: Dialogue Generation via Mutual Persona Perception",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-5fa9163fe2.md",
+      "title": "Enhancing Jailbreak Attacks on LLMs via Persona Prompts",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-1927590e73.md",
+      "title": "Efficient Tool-Calling Multi-Expert NPC Agent for Commonsense Persona-Grounded Dialogue",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-b5e0898e56.md",
+      "title": "Dependency Dialogue Acts -- Annotation Scheme and Case Study",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-80f4f132a1.md",
+      "title": "Spotting Out-of-Character Behavior: Atomic-Level Evaluation of Persona Fidelity in Open-Ended Generation",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-27704bc4a5.md",
+      "title": "MoCoRP: Modeling Consistent Relations between Persona and Response for Persona-based Dialogue",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-fc73d8c4f1.md",
+      "title": "Generating Persona Consistent Dialogues by Exploiting Natural Language Inference",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-897b4557b2.md",
+      "title": "MM-tau-p$^2$: Persona-Adaptive Prompting for Robust Multi-Modal Agent Evaluation in Dual-Control Settings",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-d4ccd4b6d8.md",
+      "title": "SillyTavern/SillyTavern 1.18.0 1.18.0",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-8735c5696e.md",
+      "title": "SillyTavern/SillyTavern 1.17.0 1.17.0",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-59d0cc1ead.md",
+      "title": "semperai/amica app-v0.2.1 Amica v0.2.1",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-637424e3eb.md",
+      "title": "semperai/amica app-v0.2.0 Amica v0.2.0",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-8d93e39f96.md",
+      "title": "SynCity 3000: Bootstrapping Scene-Scale 3D Diffusion",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-8d87577c13.md",
+      "title": "LLM-as-a-Verifier: A General-Purpose Verification Framework",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-6f833e9960.md",
+      "title": "Logical Spectroscopy: Lifted-Product Codes with Addressable Bases",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-f81764d68e.md",
+      "title": "Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-98083d160f.md",
+      "title": "Embodied Human-Robot Interaction via Acoustics: A MARL Approach with AcoustoBots for Spatial Data Physicalization",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-a2596f6953.md",
+      "title": "Vision as Unified Multimodal Generation",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-53408afd1d.md",
+      "title": "Wat3R: Underwater 3D Geometry Learning without Annotations",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-8d5f65e197.md",
+      "title": "LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-dd967578a2.md",
+      "title": "Enhancing In-context Panoramic Generation via Geometric-aware Pretraining",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-73012b82e5.md",
+      "title": "Measuring Consumption with Credit Card Data: Benchmarking and Beyond",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-9f96de5d90.md",
+      "title": "ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-d73ab05f04.md",
+      "title": "The Illusion of Equivalency: Statistical Characterization of Quantization Effects in LLMs",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-5539da0a36.md",
+      "title": "Automatically Selecting Useful Phrases for Dialogue Act Tagging",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-6c493b31f2.md",
+      "title": "Acknowledgment of Emotional States: Generating Validating Responses for Empathetic Dialogue",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-3e16c36295.md",
+      "title": "Controllable Mixed-Initiative Dialogue Generation through Prompting",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-f2657c14b9.md",
+      "title": "Building a Dialogue Corpus Annotated with Expressed and Experienced Emotions",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-d401de99b0.md",
+      "title": "I Understand How You Feel: Enhancing Deeper Emotional Support Through Multilingual Emotional Validation in Dialogue Syst",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-95955bf8ed.md",
+      "title": "Emo-LiPO: Listwise Preference Optimization for Fine-Grained Emotion Intensity Control in LLM-based Text-to-Speech",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-e4d62563f8.md",
+      "title": "Computational Register Analysis and Synthesis",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-f30827b3d3.md",
+      "title": "YouZhi: Towards High-Concurrency Financial LLMs via Adaptive GQA-to-MLA Transition",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-cb23fc9c37.md",
+      "title": "Do LLMs \"Feel\"? Emotion Circuits Discovery and Control",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8680d74702.md",
+      "title": "Enhancing Consistency in Multimodal Dialogue System Using LLM with Dialogue Scenario",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-500db9cd36.md",
+      "title": "StagePilot: Stage-Level Planning for Long-Horizon Dialogue Simulation in Cybergrooming",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7b988f298c.md",
+      "title": "Dialogue system with humanoid robot",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-37fe8f0297.md",
+      "title": "Personality-adapted multimodal dialogue system",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-34833066f8.md",
+      "title": "Simulated Annealing for Emotional Dialogue Systems",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-b875c29e40.md",
+      "title": "Phase-switchable nonreciprocal entanglement via magnon squeezing in ring-cavity optomagnomechanics",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-f5f714c422.md",
+      "title": "PHINN-EEG: Topological Time-Series Analysis of Dream-State EEG -- Dynamic Betti Curves for Dream Content Classification ",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-c671e9cdda.md",
+      "title": "PanoWorld: Real-World Panoramic Generation",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7d4d94a523.md",
+      "title": "Impact of Benign Connectivity Variations on Intrusion Detection for Encrypted OPC UA Traffic in Industrial Private 5G Ne",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8fbd81565c.md",
+      "title": "OpenLongTail: Generative Scaling of Long-Tail Driving Data",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-319f7b6bbb.md",
+      "title": "VEXAIoT: Autonomous IoT Vulnerability EXploitation using AI Agents",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-aaabb60297.md",
+      "title": "Revisiting Euler-Angle Regression with Kolmogorov-Arnold Networks",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-2dc509adcb.md",
+      "title": "ConceptSMILE: Auditing the Trustworthiness of Concept-Based Explainable AI",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-284b855f2b.md",
+      "title": "Latent-Y: A Lab-Validated Autonomous Agent for De Novo Drug Design",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-51f9f1fefa.md",
+      "title": "Latent-X: An Atom-level Frontier Model for De Novo Protein Binder Design",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-f6ef85efb4.md",
+      "title": "GEM: Graph-Enhanced Mixture-of-Experts with ReAct Agents for Dialogue State Tracking",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7de357f152.md",
+      "title": "Drug-like antibodies with low immunogenicity in human panels designed with Latent-X2",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-9ddd53551e.md",
+      "title": "Act-Aware Slot-Value Predicting in Multi-Domain Dialogue State Tracking",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-fdbfe64070.md",
+      "title": "Scalable Multi-Domain Dialogue State Tracking",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-08b819b5fe.md",
+      "title": "Nonlinear particle detectors across the Rindler firewall",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-10a5828e18.md",
+      "title": "Identifying and characterizing extragalactic circum-CBC exoplanets with future gravitational-wave detectors",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-07a0092aa4.md",
+      "title": "Scalable Visual Pretraining for Language Intelligence",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-ab1ce9ed97.md",
+      "title": "HD 148797: A bright F-type star with two moderate-period low-density sub-Jovian planets. Compact multi-planet architectu",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-6d40b99f9d.md",
+      "title": "SimpleDS: A Simple Deep Reinforcement Learning Dialogue System",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-a048e9d226.md",
+      "title": "Evaluate On-the-job Learning Dialogue Systems and a Case Study for Natural Language Understanding",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-d6b880a36d.md",
+      "title": "A Methodology for Identifying Evaluation Items for Practical Dialogue Systems Based on Business-Dialogue System Alignmen",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-5d63b677da.md",
+      "title": "EMO-Reasoning: Benchmarking Emotional Reasoning Capabilities in Spoken Dialogue Systems",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-772618dbe7.md",
+      "title": "Human in the Loop: Interactive Passive Automata Learning via Evidence-Driven State-Merging Algorithms",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-9fd1bb371c.md",
+      "title": "Knowing What You Know: Calibrating Dialogue Belief State Distributions via Ensembles",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-d5854b1a58.md",
+      "title": "Evolution of Accuracy and Visual-Cognitive Errors in a Decade of Vision-Language AI Models",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-0ece50cf15.md",
+      "title": "Local Determinacy of Quantum Master Equations and a Mechanical Interpretation of the Multi-Mode Jaynes-Cummings and Cent",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-97b03c7f70.md",
+      "title": "Deep Gaussian Processes on Directed Acyclic Graphs",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-e637bf1890.md",
+      "title": "Optimality of the free quantum evolution: the general case with nodes",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-67f2682b71.md",
+      "title": "Semantic Pareto-DQN: A Multi-Objective Reinforcement Learning Framework for Financial Anomaly Detection",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-f6d3d20a16.md",
+      "title": "A Quantum Path to Partial Differential Equations",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-48c85a7411.md",
+      "title": "Sentiment Analysis: Automatically Detecting Valence, Emotions, and Other Affectual States from Text",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-c4aadf993a.md",
+      "title": "Uncertainty Measures in Neural Belief Tracking and the Effects on Dialogue Policy Performance",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-b067c134c2.md",
+      "title": "EDA: Enriching Emotional Dialogue Acts using an Ensemble of Neural Annotators",
+      "category": "research-harvest",
+      "tags": [
+        "brain",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    }
+  ]
+}

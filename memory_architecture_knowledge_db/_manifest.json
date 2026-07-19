@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {"file": "entries/01-rag-vs-evolving-memory.md", "title": "RAG vs Evolving/Agentic Memory — the conceptual split", "category": "evolving-memory", "tags": ["rag", "agentic-memory", "architecture", "concepts"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/02-mem0-deep-dive.md", "title": "mem0 — deep dive (Rem's live evolving-memory layer)", "category": "evolving-memory", "tags": ["mem0", "qdrant", "extraction", "consolidation", "locomo"], "status": "adopted", "date": "2026-06-27"},
+    {"file": "entries/03-evolving-memory-frameworks.md", "title": "Evolving-memory frameworks — Letta, Zep/Graphiti, Cognee, MemoryOS vs mem0", "category": "evolving-memory", "tags": ["letta", "zep", "graphiti", "cognee", "knowledge-graph"], "status": "evaluate", "date": "2026-06-27"},
+    {"file": "entries/04-vector-dbs-local-companion.md", "title": "Vector DBs for a local companion — Qdrant, Chroma, Milvus, LanceDB, pgvector, FAISS", "category": "vector-db", "tags": ["qdrant", "chroma", "lancedb", "pgvector", "hnsw"], "status": "adopted", "date": "2026-06-27"},
+    {"file": "entries/05-embedding-models-memory-retrieval.md", "title": "Embedding models for memory retrieval — nomic-embed-text vs bge-m3, Qwen3-Embedding, gte/e5, mxbai", "category": "retrieval", "tags": ["embeddings", "nomic-embed", "bge-m3", "qwen3-embedding", "mteb"], "status": "adopted", "date": "2026-06-27"},
+    {"file": "entries/06-retrieval-design-hybrid-rerank.md", "title": "Retrieval design — chunking, hybrid search, reranking, recency/importance, lost-in-the-middle", "category": "retrieval", "tags": ["hybrid-search", "reranking", "bm25", "lost-in-the-middle", "recency"], "status": "evaluate", "date": "2026-06-27"},
+    {"file": "entries/07-finetune-vs-retrieval-for-knowledge.md", "title": "Fine-tune vs retrieval for knowledge/persona — why facts stay in memory", "category": "finetune", "tags": ["rag-vs-finetune", "lora", "persona", "catastrophic-forgetting", "hallucination"], "status": "rejected", "date": "2026-06-27"},
+    {"file": "entries/08-consolidation-forgetting-reflection.md", "title": "Memory consolidation, forgetting & reflection — episodic→semantic, sleep-time compute", "category": "evolving-memory", "tags": ["consolidation", "reflection", "sleep-time-compute", "episodic-semantic", "forgetting"], "status": "evaluate", "date": "2026-06-27"},
+    {"file": "entries/09-companion-memory-failure-modes.md", "title": "Long-term companion memory — what Replika/Character.AI do, and the failure modes", "category": "evolving-memory", "tags": ["companions", "replika", "character-ai", "failure-modes", "continuity"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/10-rem-live-memory-architecture.md", "title": "Rem's live memory architecture — the as-built map (internal)", "category": "internal", "tags": ["rem-stack", "mem0", "qdrant", "taxonomy", "as-built"], "status": "adopted", "date": "2026-06-27"}
+  ],
+  "index_lines": [
+    "- [RAG vs Evolving/Agentic Memory](entries/01-rag-vs-evolving-memory.md) — the retrieve-static vs self-updating split; Rem does both (lore=RAG, life=evolving)  [rag, agentic-memory, concepts]",
+    "- [mem0 deep dive](entries/02-mem0-deep-dive.md) — Rem's live evolving-memory: extract→update over Qdrant, LOCOMO claims, local Ollama recipe  [mem0, qdrant, locomo]",
+    "- [Evolving-memory frameworks](entries/03-evolving-memory-frameworks.md) — Letta tiers vs Zep/Graphiti/Cognee temporal graphs vs mem0 flat vectors  [letta, zep, cognee, knowledge-graph]",
+    "- [Vector DBs for a local companion](entries/04-vector-dbs-local-companion.md) — why Qdrant (in-search filtering) + ChromaDB fit Rem; Milvus/LanceDB/pgvector/FAISS tradeoffs  [qdrant, lancedb, hnsw]",
+    "- [Embedding models for memory](entries/05-embedding-models-memory-retrieval.md) — nomic-embed (768/8192) vs bge-m3, Qwen3-Embedding, mxbai; re-index is the gating cost  [embeddings, nomic, mteb]",
+    "- [Retrieval design](entries/06-retrieval-design-hybrid-rerank.md) — hybrid+rerank (Recall@5 0.816), lost-in-the-middle, recency weighting as the top cheap add  [hybrid-search, reranking, recency]",
+    "- [Fine-tune vs retrieval](entries/07-finetune-vs-retrieval-for-knowledge.md) — REJECTED baking facts into weights; weights=style, retrieval=facts; persona-LoRA carve-out  [rag-vs-finetune, lora, hallucination]",
+    "- [Consolidation, forgetting & reflection](entries/08-consolidation-forgetting-reflection.md) — episodic→semantic, reflection, sleep-time job for Rem's growing NOW_AI  [consolidation, reflection, sleep-time]",
+    "- [Companion memory failure modes](entries/09-companion-memory-failure-modes.md) — Replika/Character.AI fake continuity; contradiction/stale facts; Rem structurally ahead  [companions, failure-modes, continuity]",
+    "- [Rem's live memory architecture](entries/10-rem-live-memory-architecture.md) — as-built map: two-store split, 6-cat taxonomy, models/wiring, note contradictions  [rem-stack, mem0, as-built]"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "entries": [
+    {
+      "file": "entries/01-proactive-vs-reactive-agents.md",
+      "title": "Proactive vs Reactive Agents: When to Initiate Rather Than Wait",
+      "category": "proactivity",
+      "tags": ["proactive-dialogue", "initiative", "turn-taking", "intrinsic-motivation"],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/02-glance-loop-perceive-decide-speak.md",
+      "title": "The Glance Loop: Background Perceive -> Decide -> (Maybe) Speak",
+      "category": "glance-loop",
+      "tags": ["idle-loop", "salience", "debouncing", "scene-change", "cadence"],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/03-lifestyle-context-awareness.md",
+      "title": "Lifestyle & Context Awareness: Turning Situation Into Well-Timed Remarks",
+      "category": "lifestyle",
+      "tags": ["context-aware", "activity-recognition", "presence", "time-of-day", "app-focus"],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/04-interruption-timing-etiquette.md",
+      "title": "Initiative Timing & Interruption Etiquette",
+      "category": "proactivity",
+      "tags": ["interruption-cost", "breakpoints", "interruptibility", "notification-timing"],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/05-agentic-tool-use-companion.md",
+      "title": "Agentic Tool-Use for a Companion: When to DO vs Just Talk",
+      "category": "tool-use",
+      "tags": ["function-calling", "react", "planning-loop", "local-llm"],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/06-autonomous-loops-safety.md",
+      "title": "Autonomous Agent Loops & Safety: Guardrails Against Over-Eager Behavior",
+      "category": "agentic",
+      "tags": ["safety", "guardrails", "human-on-the-loop", "stop-conditions"],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/07-memory-driven-proactivity.md",
+      "title": "Memory-Driven Proactivity: Follow-Ups, Callbacks, Reminders",
+      "category": "proactivity",
+      "tags": ["long-term-memory", "episodic", "follow-up", "callbacks", "mem0"],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/08-companion-projects-proactivity-bar.md",
+      "title": "What Companion Projects Do: MekaHime Is the Bar (Neuro-sama / AIRI / OLV / Replika)",
+      "category": "project",
+      "tags": ["mekahime", "neuro-sama", "airi", "replika", "open-llm-vtuber"],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/09-rejected-maximal-initiative-firehose.md",
+      "title": "Rejected: Maximal Initiative (the Every-Cycle Proactivity Firehose)",
+      "category": "proactivity",
+      "tags": ["rejected", "anti-pattern", "chattiness", "next-speaker-prediction"],
+      "status": "rejected",
+      "date": "2026-06-27"
+    }
+  ],
+  "index_lines": [
+    "01 [proactivity/verified] Proactive vs Reactive Agents — motivation-gated speaking beats turn-prediction (Inner Thoughts, 82% pref); proactivity helps as validation, hurts when pre-emptive.",
+    "02 [glance-loop/adopted] The Glance Loop — periodic perceive->decide->maybe-speak; rate-limit + scene-change + cooldown + fail-safe-to-silent. LIVE on Rem (REM_GLANCE_ENABLED=1).",
+    "03 [lifestyle/evaluate] Lifestyle & Context Awareness — time/calendar/app-focus/presence as proactivity fuel; Rem's lifestyle logger staged.",
+    "04 [proactivity/verified] Interruption Timing & Etiquette — interruptions cost ~25min recovery; defer to breakpoints; expected-value alerting (Horvitz).",
+    "05 [tool-use/evaluate] Agentic Tool-Use — ReAct Thought-Action-Observation loop; DO-vs-TALK routing; safe tools first (reminders/search/memory).",
+    "06 [agentic/verified] Autonomous Loops & Safety — bounded loops, permission scope, human-on-the-loop; Rem's gate already has the brakes.",
+    "07 [proactivity/evaluate] Memory-Driven Proactivity — episodic memory enables follow-ups/callbacks; mem0 store live, trigger not built.",
+    "08 [project/verified] Companion Projects — MekaHime is the bar (autonomous glance); AIRI/Neuro-sama/Replika/OLV survey.",
+    "09 [proactivity/rejected] Rejected: Maximal Initiative Firehose — every-cycle proactivity destroys trust; selectivity is the feature."
+  ]
+}

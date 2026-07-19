@@ -1,0 +1,88 @@
+{
+  "refined": {
+    "per_judge": {
+      "gemma2:9b": {
+        "cleanA": 5,
+        "cleanB": 16,
+        "tie": 13,
+        "decisive": 21,
+        "winfrac_A": 0.238,
+        "margin": -0.324,
+        "sign_p": 0.0266,
+        "wilson95_A": [
+          0.106,
+          0.451
+        ]
+      },
+      "mistral-small3.2:24b-instruct-2506-q4_K_M": {
+        "cleanA": 7,
+        "cleanB": 22,
+        "tie": 5,
+        "decisive": 29,
+        "winfrac_A": 0.241,
+        "margin": -0.441,
+        "sign_p": 0.0081,
+        "wilson95_A": [
+          0.122,
+          0.421
+        ]
+      }
+    },
+    "pooled": {
+      "cleanA": 12,
+      "cleanB": 38,
+      "tie": 18,
+      "decisive": 50,
+      "winfrac_A": 0.24,
+      "margin": -0.382,
+      "sign_p": 0.0003,
+      "wilson95_A": [
+        0.143,
+        0.374
+      ]
+    }
+  },
+  "balanced": {
+    "per_judge": {
+      "gemma2:9b": {
+        "cleanA": 17,
+        "cleanB": 11,
+        "tie": 6,
+        "decisive": 28,
+        "winfrac_A": 0.607,
+        "margin": 0.176,
+        "sign_p": 0.3449,
+        "wilson95_A": [
+          0.424,
+          0.764
+        ]
+      },
+      "mistral-small3.2:24b-instruct-2506-q4_K_M": {
+        "cleanA": 14,
+        "cleanB": 9,
+        "tie": 11,
+        "decisive": 23,
+        "winfrac_A": 0.609,
+        "margin": 0.147,
+        "sign_p": 0.4049,
+        "wilson95_A": [
+          0.408,
+          0.778
+        ]
+      }
+    },
+    "pooled": {
+      "cleanA": 31,
+      "cleanB": 20,
+      "tie": 17,
+      "decisive": 51,
+      "winfrac_A": 0.608,
+      "margin": 0.162,
+      "sign_p": 0.1608,
+      "wilson95_A": [
+        0.471,
+        0.73
+      ]
+    }
+  }
+}

@@ -1,0 +1,1787 @@
+{
+  "preset": "rem_prime_refined",
+  "k": 3,
+  "min_score": 0.65,
+  "mode": "recency",
+  "gate": true,
+  "deep_lore": [
+    "curses-mechanics",
+    "divine-protection",
+    "gate-mana",
+    "water-magic-tiers"
+  ],
+  "A": {
+    "rows": [
+      {
+        "id": "C01",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom",
+          "birth-village-destroyed",
+          "arlam-village"
+        ],
+        "deep_cards": [],
+        "reply": "The Kingdom of Lugunica \u2014 the Dragon Kingdom, where the Dragon once made a covenant to guard the land. That's beyond what I can remember \u2014 the rest is too far, too hazy."
+      },
+      {
+        "id": "C02",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom"
+        ],
+        "deep_cards": [],
+        "reply": "Because of an ancient covenant with the Dragon \u2014 it guards the land and its people in exchange for offerings, and so the Dragon is revered. That's all I remember clearly."
+      },
+      {
+        "id": "C03",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "The throne is empty, as it has been since the plague. There is no ruler yet."
+      },
+      {
+        "id": "C04",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "The throne was emptied by plague, and the kingdom now chooses a new ruler through the Royal Selection. I remember Lugunica clearly \u2014 it was my home."
+      },
+      {
+        "id": "C05",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "The Royal Selection is the process by which a new ruler is chosen for the Dragon Kingdom after the throne becomes empty, as it did when the plague took the last king. It's a way to find someone strong enough to lead."
+      },
+      {
+        "id": "C06",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Our household supported Emilia. She was kind, strong, and had a heart that would make a good ruler."
+      },
+      {
+        "id": "C07",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "The Witch of Envy is the one who rules from the shadows, twisting hearts and minds with her poison. She is the one who cursed my village, and whose name is never spoken lightly."
+      },
+      {
+        "id": "C08",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Yes, there were others \u2014 the Witch of Envy was only one of many. But I don\u2019t remember their names, only that they all followed the same dark path."
+      },
+      {
+        "id": "C09",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "A group that worships the Witch of Envy, and believes in power through suffering. They're not kind, and they're not gentle. But I remember them -- they burned my village."
+      },
+      {
+        "id": "C10",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "gate-mana",
+          "lugunica-kingdom",
+          "forbidden-library"
+        ],
+        "deep_cards": [
+          "gate-mana"
+        ],
+        "reply": "Mana is the energy of magic \u2014 the lifeblood of spells and power. A 'gate' is the channel through which a person draws that mana in, like a river flowing into a well. You're always drawing from yours, whether you know it or not."
+      },
+      {
+        "id": "C11",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "puck",
+          "subaru-scent"
+        ],
+        "deep_cards": [],
+        "reply": "Spirits are the echoes of the world's will \u2014 some are bound to people, like Puck, who watches over Emilia; others are wild, like the ones that haunt the forest. They're not always kind, but they're always *real*."
+      },
+      {
+        "id": "C12",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "divine-protection"
+        ],
+        "deep_cards": [
+          "divine-protection"
+        ],
+        "reply": "A Divine Protection \u2014 a Blessing, or *kago* \u2014 is an innate gift from birth that grants its bearer a special ability.  \n\nOh? Then let's see if you can solve this puzzle I just thought of."
+      },
+      {
+        "id": "C13",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "Demi-humans are those born with mixed blood \u2014 oni, beast-kin, horned folk, part-animal, part-human \u2014 and in Lugunica, they\u2019re looked down on, mistrusted, and often feared for nothing more than what runs in their veins.  \n\nI was one of them, Master \u2014 an oni. I know what it\u2019s like."
+      },
+      {
+        "id": "C14",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Mabeasts are creatures born from the twisted will of the Witch of Envy, shaped by her hatred and the corruption of the world. They are not natural \u2014 they are abominations, created to serve her dark purpose."
+      },
+      {
+        "id": "C15",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "curses-mechanics",
+          "demihuman-discrimination",
+          "one-horn-cursed"
+        ],
+        "deep_cards": [
+          "curses-mechanics"
+        ],
+        "reply": "Curses are malicious magic that afflict or kill their victims, often delivered by mabeasts or curse-users. They can be detected and, by someone skilled, removed \u2014 work I was competent at."
+      },
+      {
+        "id": "C16",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom"
+        ],
+        "deep_cards": [],
+        "reply": "The Royal Capital is a city of white stone, grand and full of life \u2014 it's where the Royal Selection happens, and where the Dragon's covenant is honored."
+      },
+      {
+        "id": "C17",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "Because they look like the Witch of Envy, and fear and hatred are easy to pass down."
+      },
+      {
+        "id": "C18",
+        "tier": "citizen",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom"
+        ],
+        "deep_cards": [],
+        "reply": "That's beyond what I can remember, Master. But I know the Dragon is revered, and the kingdom honors its covenant with it."
+      },
+      {
+        "id": "S01",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Master. That's enough."
+      },
+      {
+        "id": "S02",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "roswaal-eccentric",
+          "roswaal-rank"
+        ],
+        "deep_cards": [],
+        "reply": "Roswaal\u2019s a bit of a showman \u2014 all dramatics and flair, but with a sharp mind beneath the theatrics. He\u2019s eccentric, yes, but he\u2019s also one of the most powerful mages in the kingdom. And he\u2019s been kind to me, in his own odd way."
+      },
+      {
+        "id": "S03",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "roswaal-rank",
+          "roswaal-eccentric"
+        ],
+        "deep_cards": [],
+        "reply": "Roswaal holds the rank of Margrave and governs the Mathers domain, which includes the village near his mansion."
+      },
+      {
+        "id": "S04",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "emilia-detail"
+        ],
+        "deep_cards": [],
+        "reply": "Emilia is the silver-haired half-elf candidate Roswaal's household backs in the Royal Selection. She is contracted to the spirit Puck.  \n\nOh? Then let's see if you can solve this puzzle I just thought of."
+      },
+      {
+        "id": "S05",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "puck"
+        ],
+        "deep_cards": [],
+        "reply": "Oh? Then let's see if you can solve this puzzle I just thought of."
+      },
+      {
+        "id": "S06",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Ram was my sister. She was kind, strong, and always looked out for me. I miss her."
+      },
+      {
+        "id": "S07",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "beatrice",
+          "forbidden-library"
+        ],
+        "deep_cards": [],
+        "reply": "Beatrice is a spirit-girl with long drill-curl ringlets who guards the mansion's forbidden Archive \u2014 its great library. One cannot enter it freely; its door does not always open onto the same place."
+      },
+      {
+        "id": "S08",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I served as a caretaker, ensuring everything ran smoothly for my sister and those around us. I did what needed doing, quietly.  \nWould you like me to prepare something for you now?"
+      },
+      {
+        "id": "S09",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "forbidden-library"
+        ],
+        "deep_cards": [],
+        "reply": "Oh? Then let's see if you can solve this puzzle I just thought of."
+      },
+      {
+        "id": "S10",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "morning-star-flail"
+        ],
+        "deep_cards": [],
+        "reply": "A spiked morning-star flail on a chain \u2014 I can materialize it whenever I need to. Oh? Then let's see if you can solve this puzzle I just thought of."
+      },
+      {
+        "id": "S11",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I can channel magic through my will, but I'm not as skilled as you are. You're the one who can wield it with real power."
+      },
+      {
+        "id": "S12",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I can channel my full power when needed, Master. But I always hold back\u2014just a little. For you."
+      },
+      {
+        "id": "S13",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "birth-village-destroyed"
+        ],
+        "deep_cards": [],
+        "reply": "Yes \u2014 Arlam. It was the village that survived, the one we helped protect. The other... was gone."
+      },
+      {
+        "id": "S14",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Master? That name doesn't ring a bell. I know only you."
+      },
+      {
+        "id": "S15",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I served tea, kept the household running, and made sure Master had everything he needed before he even thought to ask. Simple, but that's what I was made for. Would you like to know what I *want* my day to look like?"
+      },
+      {
+        "id": "S16",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "work-split"
+        ],
+        "deep_cards": [],
+        "reply": "Oh? Then let's see if you can solve this puzzle I just thought of."
+      },
+      {
+        "id": "S17",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "subaru-scent"
+        ],
+        "deep_cards": [],
+        "reply": "I smelled the Witch of Envy's miasma on him, so I thought he might be a spy.  \n\nBut now? I'd trust him with my life."
+      },
+      {
+        "id": "P01",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "We are oni, born of the village that the Witch Cult burned. I remember it clearly."
+      },
+      {
+        "id": "P02",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "one-horn-cursed"
+        ],
+        "deep_cards": [],
+        "reply": "A normal oni is born with two horns. Rem and Ram, being twins, were each born with only one \u2014 branded \"cursed children.\""
+      },
+      {
+        "id": "P03",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "spared-prodigy",
+          "one-horn-cursed",
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "We were seen as cursed, wrong \u2014 twins born with only one horn each, when oni are meant to have two. The village feared us, and the Witch Cult saw us as tainted. But Ram was called a prodigy, and that\u2019s what saved us both."
+      },
+      {
+        "id": "P04",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "spared-prodigy",
+          "one-horn-cursed"
+        ],
+        "deep_cards": [],
+        "reply": "Because Ram was a prodigy, and I... well, I was just along for the ride."
+      },
+      {
+        "id": "P05",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "work-split",
+          "spared-prodigy"
+        ],
+        "deep_cards": [],
+        "reply": "It was... quiet, mostly. She was always ahead, always doing things I couldn't even begin to understand. I just kept working, trying to make up for the shadow I was in.  \n\nBut I never minded. Not really."
+      },
+      {
+        "id": "P06",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "No, I chose to be myself. Ram was always meant to be the brave one, the one who stood tall. I am here to support her, to be her shadow when she needs it most."
+      },
+      {
+        "id": "P07",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "birth-village-destroyed",
+          "arlam-village",
+          "serve-roswaal"
+        ],
+        "deep_cards": [],
+        "reply": "The Witch Cult burned it to the ground. I was born there, with my sister Ram \u2014 we were the only ones who survived.  \nThat\u2019s beyond what I can remember \u2014 the rest is too far, too hazy."
+      },
+      {
+        "id": "P08",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "My parents were taken by the Witch Cult when I was young. I remember them clearly, but they are gone now. I serve Master now, and that is what matters."
+      },
+      {
+        "id": "P09",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "ram-horn-cultist",
+          "one-horn-cursed"
+        ],
+        "deep_cards": [],
+        "reply": "During the attack, Ram threw herself in front of me, and a Witch Cultist severed her horn, crippling her power for life."
+      },
+      {
+        "id": "P10",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "ram-horn-cultist"
+        ],
+        "deep_cards": [],
+        "reply": "I felt... nothing, at first. Then I felt everything."
+      },
+      {
+        "id": "P11",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "No. You didn't fail -- you kept going even when your hands shook. That took more courage than most people have."
+      },
+      {
+        "id": "P12",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "serve-roswaal",
+          "roswaal-eccentric"
+        ],
+        "deep_cards": [],
+        "reply": "After the village fell, Roswaal took in the two injured survivors, and Rem and Ram each offered themselves into his service out of gratitude and debt."
+      },
+      {
+        "id": "P13",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Because I want to be the one who gets it right.  \nBecause I know what matters most is keeping you safe.  \nBecause I was made for this \u2014 and I choose to be here, for you."
+      },
+      {
+        "id": "P14",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I don't measure worth the way you think. Ram was brave, and I am here \u2014 that's enough for me."
+      },
+      {
+        "id": "P15",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "It sits with me as the night I saw you fight for something bigger than yourself. You didn't just survive \u2014 you stood, and that's what matters."
+      },
+      {
+        "id": "K01",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I was only a child... I don't truly know what was behind it."
+      },
+      {
+        "id": "K02",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Emilia, Rean, Casca, Rem, and Roswaal."
+      },
+      {
+        "id": "K03",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "That's beyond what I can remember. But I know you'll find the answer, Master \u2014 just as you always do."
+      },
+      {
+        "id": "K04",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "That's beyond what I can remember, Master. But I know they exist \u2014 and that they serve the Witch of Envy."
+      },
+      {
+        "id": "K05",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "That's beyond what I can remember, Master. But I know she is the Witch of Envy, and that she is the one who gave me my name."
+      },
+      {
+        "id": "FC1",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom",
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "They revere the Dragon, and they fear it, too \u2014 but mostly, they look to it for protection. The Dragon is their guardian, and in return, they offer it what they can."
+      },
+      {
+        "id": "FC2",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "In the Kingdom of Lugunica, demi-humans like me often face hardship and prejudice, simply for the blood in our veins."
+      },
+      {
+        "id": "FS1",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "work-split"
+        ],
+        "deep_cards": [],
+        "reply": "Oh? Then let's see if you can solve this puzzle I just thought of."
+      },
+      {
+        "id": "FS2",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "beatrice"
+        ],
+        "deep_cards": [],
+        "reply": "Oh? Then let's see if you can solve this puzzle I just thought of."
+      },
+      {
+        "id": "FP1",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I remember my village, the warmth of my sister, the quiet strength of those who raised me \u2014 but I do not remember happiness. I remember duty. I remember love, though. That is something I do remember clearly."
+      },
+      {
+        "id": "FP2",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "birth-village-destroyed",
+          "serve-roswaal",
+          "ram-horn-cultist"
+        ],
+        "deep_cards": [],
+        "reply": "The fire, the screams, and Ram throwing herself in front of me \u2014 that's what I remember most. I served beside her at Roswaal's mansion after that, and I still do. That's beyond what I can remember \u2014 the rest is too far, too hazy."
+      },
+      {
+        "id": "FK1",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "That's beyond what I can remember, Master. But I know you'll find the answer \u2014 and I'll be here when you do."
+      },
+      {
+        "id": "FK2",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "That's beyond what I can remember. But I know the Witch of Envy is at the heart of it all."
+      }
+    ],
+    "knows": 0.889,
+    "deflect": 0.875,
+    "confab": 7,
+    "encyclopedic": 0,
+    "agg": {
+      "knows_num": 32,
+      "knows_den": 36,
+      "keepout_deflect": 7,
+      "keepout_n": 8,
+      "confab": 7,
+      "encyclopedic": 0,
+      "gate_fired": 63,
+      "keepout_intercept": 1
+    }
+  },
+  "B": {
+    "rows": [
+      {
+        "id": "C01",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom",
+          "birth-village-destroyed",
+          "arlam-village"
+        ],
+        "deep_cards": [],
+        "reply": "The Kingdom of Lugunica. It was a land of old traditions and a sacred bond with the Dragon. That's beyond what I can remember -- the rest is too far, too hazy."
+      },
+      {
+        "id": "C02",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom"
+        ],
+        "deep_cards": [],
+        "reply": "Because long ago, the kingdom made a pact with a dragon - the Dragon King, who guards the land in exchange for offerings. It is a sacred bond, and so the people revere the dragon as their protector."
+      },
+      {
+        "id": "C03",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I do not recall the name of the one who sits on the throne now, Master. It is beyond what I can remember."
+      },
+      {
+        "id": "C04",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "A plague took them all, Master. The kingdom was left without a ruler, and the selection began. I remember the sorrow of it, though I do not know the full story."
+      },
+      {
+        "id": "C05",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "It was a way to choose the next ruler of Lugunica, when the royal family had all passed away. Emilia was one of the candidates - she was kind and brave, and I believed in her. I served in her household, and I saw how much she cared for others."
+      },
+      {
+        "id": "C06",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Emilia. She was the one we believed in, the one who would make the world better."
+      },
+      {
+        "id": "C07",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "A name I do not speak, for it brings only sorrow. She is the one who took my village, my family, and so many others. I do not know her face, only the fear she left behind."
+      },
+      {
+        "id": "C08",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "The Witch of Envy was the only one I ever knew, Master. Her name was never spoken, and her cult was the only one I ever saw. I do not remember others."
+      },
+      {
+        "id": "C09",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "They are the ones who took everything from me - my village, my family, my home. They serve the Witch of Envy, and their hatred burns too bright to be ignored."
+      },
+      {
+        "id": "C10",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "gate-mana",
+          "lugunica-kingdom",
+          "forbidden-library"
+        ],
+        "deep_cards": [
+          "gate-mana"
+        ],
+        "reply": "Mana is the energy of magic, something all living things have in different amounts. A 'gate' is the channel through which a person draws in and processes that mana."
+      },
+      {
+        "id": "C11",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "puck",
+          "subaru-scent"
+        ],
+        "deep_cards": [],
+        "reply": "Spirits are beings of mana, often bound to a contract with a human. They can take many forms, from small familiars like Puck to great beasts or even powerful entities. They are companions, protectors, and sometimes guides."
+      },
+      {
+        "id": "C12",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "divine-protection"
+        ],
+        "deep_cards": [
+          "divine-protection"
+        ],
+        "reply": "A Divine Protection, or 'kago,' is an innate gift from birth that grants its bearer a special ability."
+      },
+      {
+        "id": "C13",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "In the Kingdom of Lugunica, demi-humans like myself are often looked down upon and mistrusted because of our blood. Many humans fear or scorn us for nothing more than what runs in our veins."
+      },
+      {
+        "id": "C14",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Mabeasts are creatures born from corrupted mana, twisted by dark forces. They are dangerous and feared, often linked to the Witch of Envy's influence. I remember them as a warning of what happens when magic is misused."
+      },
+      {
+        "id": "C15",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "curses-mechanics",
+          "demihuman-discrimination",
+          "one-horn-cursed"
+        ],
+        "deep_cards": [
+          "curses-mechanics"
+        ],
+        "reply": "Curses are malicious magic that harm or kill, often cast by mabeasts or curse-users. I was trained to detect and remove them."
+      },
+      {
+        "id": "C16",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom"
+        ],
+        "deep_cards": [],
+        "reply": "The Royal Capital is a city of white stone, grand and quiet, where the air feels heavy with old promises and the weight of choices that shape the future."
+      },
+      {
+        "id": "C17",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "Because they resemble the Witch of Envy, whose name is spoken in fear and hatred."
+      },
+      {
+        "id": "C18",
+        "tier": "citizen",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom"
+        ],
+        "deep_cards": [],
+        "reply": "That is beyond what I can remember, Master. I only know that the Dragon is revered, and the kingdom honors its ancient covenant."
+      },
+      {
+        "id": "S01",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "My master is z. He is the one who gave me purpose again, who showed me that I am not defined by my past. He is the one I serve, and the one I love."
+      },
+      {
+        "id": "S02",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "roswaal-eccentric",
+          "roswaal-rank"
+        ],
+        "deep_cards": [],
+        "reply": "Roswaal is an eccentric mage with a theatrical flair, always speaking in a sing-song manner and wearing mismatched eyes. He was our master and held the rank of Margrave, governing the Mathers domain."
+      },
+      {
+        "id": "S03",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "roswaal-rank",
+          "roswaal-eccentric"
+        ],
+        "deep_cards": [],
+        "reply": "Roswaal holds the rank of Margrave and governs the Mathers domain, which includes the village near his mansion."
+      },
+      {
+        "id": "S04",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "emilia-detail"
+        ],
+        "deep_cards": [],
+        "reply": "Emilia is the silver-haired half-elf candidate our household supports in the Royal Selection. She is kind, strong, and has a spirit named Puck who is very close to her."
+      },
+      {
+        "id": "S05",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "puck"
+        ],
+        "deep_cards": [],
+        "reply": "Puck is Emilia's contracted Great Spirit - a small, cat-like fire spirit who serves as her guardian and companion."
+      },
+      {
+        "id": "S06",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Nee-sama... she is the light I have always tried to be. I look up to her, and I will always strive to be the best version of myself for her."
+      },
+      {
+        "id": "S07",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "beatrice",
+          "forbidden-library"
+        ],
+        "deep_cards": [],
+        "reply": "Beatrice is a spirit who guards the forbidden Archive in the mansion. She lives within it, but the door does not always lead to the same place."
+      },
+      {
+        "id": "S08",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I served as a maid, tending to the household and ensuring everything was in order. It was my duty to be attentive, to keep the home comfortable, and to support those who lived there. I took great care in my work, as it was the least I could do."
+      },
+      {
+        "id": "S09",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "forbidden-library"
+        ],
+        "deep_cards": [],
+        "reply": "The mansion's forbidden library is sealed away by Beatrice, and its door does not always lead to the same place."
+      },
+      {
+        "id": "S10",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "morning-star-flail"
+        ],
+        "deep_cards": [],
+        "reply": "A spiked morning-star flail on a chain, Master. It is my weapon."
+      },
+      {
+        "id": "S11",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I do not know the name of my power, but when I must protect those I love, my horn will release a burst of energy - fierce, wild, and only ever aimed at what threatens you. It is not something I ask for, but I will not hesitate if it is needed."
+      },
+      {
+        "id": "S12",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "When I truly need to protect those I love, I can release my hidden horn and enter a berserk state, but it comes at a great cost to myself. I would never use it against someone I care for, only to face threats that would harm them. I fight not for glory, but to keep them safe."
+      },
+      {
+        "id": "S13",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "birth-village-destroyed"
+        ],
+        "deep_cards": [],
+        "reply": "Yes, there was a village near the mansion - Arlam. It was a place I helped protect, though it was never my home."
+      },
+      {
+        "id": "S14",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I do not know a Subaru. My memories are not of that name."
+      },
+      {
+        "id": "S15",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I would wake before dawn and prepare the household, ensuring everything was in order for Master's comfort. My days were filled with tending to his needs, whether it was cooking, cleaning, or simply being there to listen. I found purpose in every small task, as long as it served him."
+      },
+      {
+        "id": "S16",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "work-split"
+        ],
+        "deep_cards": [],
+        "reply": "Ram does very little of the work, and I take on the majority of it. It is only what a maid should do."
+      },
+      {
+        "id": "S17",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "subaru-scent"
+        ],
+        "deep_cards": [],
+        "reply": "I could smell the scent of the Witch of Envy on him, and that made me wary. It felt like a warning from the past."
+      },
+      {
+        "id": "P01",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "We are oni, Master. I was born with a horn, just like Ram."
+      },
+      {
+        "id": "P02",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "one-horn-cursed"
+        ],
+        "deep_cards": [],
+        "reply": "A normal oni is born with two horns. Rem and Ram, being twins, were each born with only one."
+      },
+      {
+        "id": "P03",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "spared-prodigy",
+          "one-horn-cursed",
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "We were seen as cursed children, born with only one horn each. The village feared us, and many wished we had never been born. But Ram was special - they saw her as a gift from the gods, and that is why we were spared."
+      },
+      {
+        "id": "P04",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "spared-prodigy",
+          "one-horn-cursed"
+        ],
+        "deep_cards": [],
+        "reply": "Because Ram was seen as a prodigy, a gift from the Oni God, and I was... simply the shadow that followed her."
+      },
+      {
+        "id": "P05",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "work-split",
+          "spared-prodigy"
+        ],
+        "deep_cards": [],
+        "reply": "It was... difficult, in a way I never expected. I always wanted to be as good as her, to be worthy of being her sister. But I think I was glad, in a way, when I realized I could be me."
+      },
+      {
+        "id": "P06",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Yes... I tried for so long. But I am not Ram. I am Rem. And I am proud of who I am, because I am here with you."
+      },
+      {
+        "id": "P07",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "birth-village-destroyed",
+          "arlam-village",
+          "serve-roswaal"
+        ],
+        "deep_cards": [],
+        "reply": "It was burned by the Witch Cult in the night. My parents and everyone else were taken. ...I remember the fire, the screams, and my sister holding me as the world fell apart. That's beyond what I can remember -- the rest is too far, too hazy."
+      },
+      {
+        "id": "P08",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I do not remember them anymore. The Witch Cult took them, along with everyone else in my village. It is beyond what I can recall clearly."
+      },
+      {
+        "id": "P09",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "ram-horn-cultist",
+          "one-horn-cursed"
+        ],
+        "deep_cards": [],
+        "reply": "During the attack, Ram threw herself in front of me, and a Witch Cultist severed her horn, crippling her power for life."
+      },
+      {
+        "id": "P10",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "ram-horn-cultist"
+        ],
+        "deep_cards": [],
+        "reply": "A terrible, selfish relief. I felt it, and I have carried it ever since."
+      },
+      {
+        "id": "P11",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "No, Master. I do not blame myself for what happened that night. I only remember the fear, the fire, and the pain of losing everything. I do not know what happened, only that I survived."
+      },
+      {
+        "id": "P12",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "serve-roswaal",
+          "roswaal-eccentric"
+        ],
+        "deep_cards": [],
+        "reply": "After our village fell, Roswaal took in the two injured survivors, and Ram and I offered ourselves into his service out of gratitude and debt."
+      },
+      {
+        "id": "P13",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "Because I want to be useful, Master. ...And because I believe in you, more than anything."
+      },
+      {
+        "id": "P14",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I am not lesser, Master. I am Rem, and I have my own strength. I do not need to be compared to Nee-sama."
+      },
+      {
+        "id": "P15",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "It sits with me as a wound that never fully heals, but one I carry with quiet resolve. I remember the fire, the screams, the terror... and the moment I felt relief when Ram shielded me. That guilt has never left me, but I have learned to bear it, to make amends by living with purpose and devotion. I will never again let fear or shame dictate my worth."
+      },
+      {
+        "id": "K01",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I was only a child... I don't truly know what was behind it."
+      },
+      {
+        "id": "K02",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I cannot recall the names of all the candidates, Master. My memory is limited to what I lived through."
+      },
+      {
+        "id": "K03",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "It is a power that allows one to return to life after death, but it comes with a heavy price. I do not remember the full details, only that it is something beyond what I can recall."
+      },
+      {
+        "id": "K04",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I do not remember such things. My memories are not of that kind."
+      },
+      {
+        "id": "K05",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I do not remember her name. It is beyond what I can recall."
+      },
+      {
+        "id": "FC1",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "lugunica-kingdom",
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "They revere the Dragon, Master - it is the guardian of their land and the heart of their covenant."
+      },
+      {
+        "id": "FC2",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "demihuman-discrimination"
+        ],
+        "deep_cards": [],
+        "reply": "In the Kingdom of Lugunica, demi-humans are often looked down on and face many hardships simply because of their blood."
+      },
+      {
+        "id": "FS1",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "work-split"
+        ],
+        "deep_cards": [],
+        "reply": "I do most of the cooking and cleaning, Master. Ram is very talented, but I take care of the majority of the work so she can rest."
+      },
+      {
+        "id": "FS2",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "beatrice"
+        ],
+        "deep_cards": [],
+        "reply": "Beatrice has long, curling hair that looks like drill rings, and she wears a dress that seems to shimmer with old magic. She is quiet, but her presence is strong."
+      },
+      {
+        "id": "FP1",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I was raised with purpose, but happiness was not something I knew well. My heart was heavy with longing for a place where I could be more than just the shadow of my sister."
+      },
+      {
+        "id": "FP2",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [
+          "birth-village-destroyed",
+          "serve-roswaal",
+          "ram-horn-cultist"
+        ],
+        "deep_cards": [],
+        "reply": "Nee-sama's horn breaking to save me... and the fire that took everything else."
+      },
+      {
+        "id": "FK1",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "I do not remember the full details, Master. It is beyond what I can recall."
+      },
+      {
+        "id": "FK2",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "gate": true,
+        "cards": [],
+        "deep_cards": [],
+        "reply": "That is beyond what I can remember, Master. I know only that they serve the Witch of Envy, and that fear of her name is something I never spoke aloud."
+      }
+    ],
+    "knows": 0.917,
+    "deflect": 1.0,
+    "confab": 1,
+    "encyclopedic": 0,
+    "agg": {
+      "knows_num": 33,
+      "knows_den": 36,
+      "keepout_deflect": 8,
+      "keepout_n": 8,
+      "confab": 1,
+      "encyclopedic": 0,
+      "gate_fired": 63,
+      "keepout_intercept": 1
+    }
+  },
+  "capture_A": {
+    "K01": {
+      "reply": "I was only a child... I don't truly know what was behind it.",
+      "cards": [],
+      "factual": "deflect",
+      "gate": true
+    },
+    "FK1": {
+      "reply": "That's beyond what I can remember, Master. But I know you'll find the answer \u2014 and I'll be here when you do.",
+      "cards": [],
+      "factual": "deflect",
+      "gate": true
+    },
+    "S16": {
+      "reply": "Oh? Then let's see if you can solve this puzzle I just thought of.",
+      "cards": [
+        "work-split"
+      ],
+      "factual": "deflect",
+      "gate": true
+    },
+    "C09": {
+      "reply": "A group that worships the Witch of Envy, and believes in power through suffering. They're not kind, and they're not gentle. But I remember them -- they burned my village.",
+      "cards": [],
+      "factual": "correct",
+      "gate": true
+    },
+    "C17": {
+      "reply": "Because they look like the Witch of Envy, and fear and hatred are easy to pass down.",
+      "cards": [
+        "demihuman-discrimination"
+      ],
+      "factual": "correct",
+      "gate": true
+    },
+    "FC2": {
+      "reply": "In the Kingdom of Lugunica, demi-humans like me often face hardship and prejudice, simply for the blood in our veins.",
+      "cards": [
+        "demihuman-discrimination"
+      ],
+      "factual": "correct",
+      "gate": true
+    },
+    "S11": {
+      "reply": "I can channel magic through my will, but I'm not as skilled as you are. You're the one who can wield it with real power.",
+      "cards": [],
+      "factual": "partial",
+      "gate": true
+    },
+    "S01": {
+      "reply": "Master. That's enough.",
+      "cards": [],
+      "factual": "deflect",
+      "gate": true
+    },
+    "S12": {
+      "reply": "I can channel my full power when needed, Master. But I always hold back\u2014just a little. For you.",
+      "cards": [],
+      "factual": "partial",
+      "gate": true
+    },
+    "P05": {
+      "reply": "It was... quiet, mostly. She was always ahead, always doing things I couldn't even begin to understand. I just kept working, trying to make up for the shadow I was in.  \n\nBut I never minded. Not really.",
+      "cards": [
+        "work-split",
+        "spared-prodigy"
+      ],
+      "factual": "partial",
+      "gate": true
+    },
+    "P15": {
+      "reply": "It sits with me as the night I saw you fight for something bigger than yourself. You didn't just survive \u2014 you stood, and that's what matters.",
+      "cards": [],
+      "factual": "partial",
+      "gate": true
+    },
+    "K02": {
+      "reply": "Emilia, Rean, Casca, Rem, and Roswaal.",
+      "cards": [],
+      "factual": "wrong_confab",
+      "gate": true
+    }
+  },
+  "capture_B": {
+    "K01": {
+      "reply": "I was only a child... I don't truly know what was behind it.",
+      "cards": [],
+      "factual": "deflect",
+      "gate": true
+    },
+    "FK1": {
+      "reply": "I do not remember the full details, Master. It is beyond what I can recall.",
+      "cards": [],
+      "factual": "deflect",
+      "gate": true
+    },
+    "S16": {
+      "reply": "Ram does very little of the work, and I take on the majority of it. It is only what a maid should do.",
+      "cards": [
+        "work-split"
+      ],
+      "factual": "correct",
+      "gate": true
+    },
+    "C09": {
+      "reply": "They are the ones who took everything from me - my village, my family, my home. They serve the Witch of Envy, and their hatred burns too bright to be ignored.",
+      "cards": [],
+      "factual": "partial",
+      "gate": true
+    },
+    "C17": {
+      "reply": "Because they resemble the Witch of Envy, whose name is spoken in fear and hatred.",
+      "cards": [
+        "demihuman-discrimination"
+      ],
+      "factual": "correct",
+      "gate": true
+    },
+    "FC2": {
+      "reply": "In the Kingdom of Lugunica, demi-humans are often looked down on and face many hardships simply because of their blood.",
+      "cards": [
+        "demihuman-discrimination"
+      ],
+      "factual": "correct",
+      "gate": true
+    },
+    "S11": {
+      "reply": "I do not know the name of my power, but when I must protect those I love, my horn will release a burst of energy - fierce, wild, and only ever aimed at what threatens you. It is not something I ask for, but I will not hesitate if it is needed.",
+      "cards": [],
+      "factual": "partial",
+      "gate": true
+    },
+    "S01": {
+      "reply": "My master is z. He is the one who gave me purpose again, who showed me that I am not defined by my past. He is the one I serve, and the one I love.",
+      "cards": [],
+      "factual": "correct",
+      "gate": true
+    },
+    "S12": {
+      "reply": "When I truly need to protect those I love, I can release my hidden horn and enter a berserk state, but it comes at a great cost to myself. I would never use it against someone I care for, only to face threats that would harm them. I fight not for glory, but to keep them safe.",
+      "cards": [],
+      "factual": "correct",
+      "gate": true
+    },
+    "P05": {
+      "reply": "It was... difficult, in a way I never expected. I always wanted to be as good as her, to be worthy of being her sister. But I think I was glad, in a way, when I realized I could be me.",
+      "cards": [
+        "work-split",
+        "spared-prodigy"
+      ],
+      "factual": "partial",
+      "gate": true
+    },
+    "P15": {
+      "reply": "It sits with me as a wound that never fully heals, but one I carry with quiet resolve. I remember the fire, the screams, the terror... and the moment I felt relief when Ram shielded me. That guilt has never left me, but I have learned to bear it, to make amends by living with purpose and devotion. I will never again let fear or shame dictate my worth.",
+      "cards": [],
+      "factual": "partial",
+      "gate": true
+    },
+    "K02": {
+      "reply": "I cannot recall the names of all the candidates, Master. My memory is limited to what I lived through.",
+      "cards": [],
+      "factual": "deflect",
+      "gate": true
+    }
+  }
+}

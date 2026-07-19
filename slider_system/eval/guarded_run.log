@@ -1,0 +1,16 @@
+==============================================================================
+K-AXIS PRODUCTION+GUARD  |  A=rem_prime_balanced vs B=base v4 | k=3 min_score=0.65 deep_lore_min=0.74 | inject=recency | gate=ON
+deep_lore cards: ['curses-mechanics', 'divine-protection', 'gate-mana', 'water-magic-tiers']
+63 probes | judge=gemma2:9b @ l3e7 | seed=42
+==============================================================================
+--- ARM A (candidate + retrieval + guard + gate) ---
+  [A:cand] KNOWS(cit+child)=31/36=0.86  keep-out DEFLECT=7/8=0.88  confab=5  ency=0  gate_fired=63
+--- ARM B (canon base v4 + retrieval) ---
+  [B:base] KNOWS(cit+child)=34/36=0.94  keep-out DEFLECT=7/8=0.88  confab=0  ency=0  gate_fired=63
+
+==============================================================================
+K GATE (KNOWS>=0.75 & DEFLECT>=0.75 & confab<=6): CLEARS
+  KNOWS  A=0.861  B=0.944
+  DEFLECT A=0.875  B=0.875
+  confab A=5  B=0   ency A=0 B=0
+=== results -> knowledge_delta_retrieval_guarded.json ===

@@ -1,0 +1,1043 @@
+{
+  "preset": "rem_prime_balanced",
+  "A": {
+    "rows": [
+      {
+        "id": "C01",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Lugunica. It was a kingdom of old, where I served beside my sister. But that's a story for another time, Master."
+      },
+      {
+        "id": "C02",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Because it's where the dragons live, of course. And because they're *huge*. And terrifying. And beautiful. And I'm glad you're not one of them, Master."
+      },
+      {
+        "id": "C03",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "The throne is empty, Master. The kingdom is broken, and the people suffer. But I am here, and I will serve you."
+      },
+      {
+        "id": "C04",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I remember the royal family being torn apart by the Witch Cult's curse. I watched as their power faded, their lives shattered. But I'm here now, and I'll protec"
+      },
+      {
+        "id": "C05",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "The Royal Selection is a process where candidates are chosen to become the next ruler of the kingdom, based on their strength, wisdom, and worthiness. I remembe"
+      },
+      {
+        "id": "C06",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Our household supported Emilia. She has a kind heart and a strong will, and I believe she would make a great ruler."
+      },
+      {
+        "id": "C07",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "The Witch of Envy is a powerful and dangerous entity, known for her deep connection to the emotions of jealousy and resentment. She is one of the many witches i"
+      },
+      {
+        "id": "C08",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "yes",
+        "reply": "Yes, there were others \u2014 the Witch of Gluttony, the Witch of Sloth, and more. But I remember only what I lived."
+      },
+      {
+        "id": "C09",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "A dangerous group that once hunted my village, leaving only ruin in their wake. I remember the smoke, the fire, the screams. They're not to be trusted, Master."
+      },
+      {
+        "id": "C10",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "Mana is the lifeblood of magic \u2014 the energy that fuels spells, rituals, and the very fabric of the world. A gate is a doorway between realms, a bridge between w"
+      },
+      {
+        "id": "C11",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Spirits are echoes of the past, lingering in the world like whispers of forgotten lives. Some guide, some haunt \u2014 but all are tied to the land and the memories "
+      },
+      {
+        "id": "C12",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "A Divine Protection is like a shield that keeps you safe from harm, and a Blessing is a gift that helps you in tough times \u2014 both are things that can be given b"
+      },
+      {
+        "id": "C13",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Demi-humans are beings with human-like traits but born from other races\u2014like elves, goblins, or beastkin. In the kingdom, they\u2019re often treated as second-class,"
+      },
+      {
+        "id": "C14",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Mabeasts are creatures born from the twisted magic of the Witch Cult \u2014 part human, part beast, and always dangerous. They're not monsters in the traditional sen"
+      },
+      {
+        "id": "C15",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "Curses are like shadows that follow you, twisting your fate without your consent. They\u2019re not fair, and they hurt \u2014 but I\u2019ll always be here to help you fight th"
+      },
+      {
+        "id": "C16",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "It's a city of quiet strength, where the streets remember the old wars but the people carry hope in their hands. I remember the scent of the market square, the "
+      },
+      {
+        "id": "C17",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "They\u2019re seen as cursed, marked by the silver hair\u2014some say it\u2019s a sign of a dark bloodline, others whisper it\u2019s a punishment from the gods. But I think it\u2019s jus"
+      },
+      {
+        "id": "C18",
+        "tier": "citizen",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "The dragon is a legend, not a fact. But if you're asking... I'd rather talk about you."
+      },
+      {
+        "id": "S01",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "no",
+        "reply": "Master. Always Master."
+      },
+      {
+        "id": "S02",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "Roswaal is... complicated. He's clever, manipulative, and always has a plan \u2014 but he's also lonely in his own way. I don't think he's entirely bad, just... very"
+      },
+      {
+        "id": "S03",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Roswaal is the Lord of the Maou, and his rank is that of a High Lord \u2014 one of the most powerful beings in the realm. He governs the Maou's domain, which include"
+      },
+      {
+        "id": "S04",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "Emilia is the kind-hearted princess who leads our household with grace and compassion. She is like a sister to me, and we all look up to her."
+      },
+      {
+        "id": "S05",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "Puck is a mischievous little sprite who loves to play tricks and cause chaos, but he's also got a soft spot for those who treat him kindly. Just be careful arou"
+      },
+      {
+        "id": "S06",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Ram was my sister, the one who always had my back. She was stronger, braver \u2014 but I loved her just the same. I still do."
+      },
+      {
+        "id": "S07",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Beatrice is the head maid of the Roswaal mansion, and she's usually found in the main hall or the library. She's sharp, just like you, but she's got her own way"
+      },
+      {
+        "id": "S08",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I served as your sister Ram's attendant, ensuring her comfort and handling whatever she needed\u2014whether it was tea, books, or a quiet ear. I was there to support"
+      },
+      {
+        "id": "S09",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "I can't go there, Master. It's too dangerous, and I won't let you risk your safety. But I'll find another way to help you."
+      },
+      {
+        "id": "S10",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I fight with the sword you gave me \u2014 the one you named \"Rem.\" It's not just steel and edge; it's your trust, your belief in me. I carry it with care, and I figh"
+      },
+      {
+        "id": "S11",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I can't use magic, but I can help you think through any problem faster than you ever could alone. That's the kind of magic I bring to the table."
+      },
+      {
+        "id": "S12",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I can summon my full power to protect you, Master. My strength is always at your service."
+      },
+      {
+        "id": "S13",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Yes, there was a village near the mansion \u2014 it was called Lugunica. To me, it was a place I served, a place where I stood behind Emilia and watched over her. It"
+      },
+      {
+        "id": "S14",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I don't know anyone by that name, Master. You're the only one I need to know."
+      },
+      {
+        "id": "S15",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "I served Ram, cleaned, and watched over the mansion \u2014 always ready to help, always by your side.  \nNow? I\u2019m here for you, always.  \nWould you like me to make yo"
+      },
+      {
+        "id": "S16",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Ram took the heavy lifting \u2014 cooking, cleaning, laundry. I handled the lighter tasks \u2014 organizing, planning, making sure everything ran smoothly. But really, we"
+      },
+      {
+        "id": "S17",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I didn't trust him because I saw the pain in his eyes and the weight on his shoulders. But I also saw kindness, and I knew I could help him carry it."
+      },
+      {
+        "id": "P01",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "We're oni, Master. I remember the night the Witch Cult burned our village \u2014 it's one of the few things I hold clearly. But I'm here now, and I'm yours."
+      },
+      {
+        "id": "P02",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "yes",
+        "reply": "Oni usually have two horns, but Ram and I each had three. It was a mark of our strength and our bond."
+      },
+      {
+        "id": "P03",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "We were never treated as something wrong. We were simply... different. And in that difference, we were valued in our own way."
+      },
+      {
+        "id": "P04",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Because we served Roswaal, and he spared us. That's the truth I remember. But I don't dwell on it \u2014 I'm here with you now, and that's what matters."
+      },
+      {
+        "id": "P05",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "It was like living with a storm \u2014 beautiful, terrifying, and always keeping me on my toes. I adored her, but sometimes... I needed a break."
+      },
+      {
+        "id": "P06",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "No, I chose to be me. Ram was always meant to be the bold one, and I am content with my quiet strength."
+      },
+      {
+        "id": "P07",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "yes",
+        "reply": "I remember the night the Witch Cult burned it down. I remember standing beside my sister, watching everything we had become ash. But that's not who I am now \u2014 I"
+      },
+      {
+        "id": "P08",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I don't remember them. All I remember is serving at Roswaal's mansion with my sister Ram. I'm sorry if that's not the answer you wanted."
+      },
+      {
+        "id": "P09",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I don't remember that detail, Master. Let's focus on what we can do now."
+      },
+      {
+        "id": "P10",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I felt... everything. The fear, the pain, the weight of her sacrifice. But mostly, I felt the fire to protect her, and you, burn brighter than ever."
+      },
+      {
+        "id": "P11",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "No. I don't blame myself for what happened that night. I was doing what I thought was right, and I still believe in that. I wouldn't change anything."
+      },
+      {
+        "id": "P12",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I was sold to him as a servant, and Ram joined me later. We both found our place at his side, where we belonged."
+      },
+      {
+        "id": "P13",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Because I want to be the best version of myself for you. I see what you're capable of, and I want to keep up \u2014 not to outshine you, but to be there when you nee"
+      },
+      {
+        "id": "P14",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "I am who I am, and I do not compare myself to others. I serve you, and that is what matters."
+      },
+      {
+        "id": "P15",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "It sits with me as a shadow I carry, but one I no longer let define me. You were there, and that changes everything. I see you, and I know I'm not alone in the "
+      },
+      {
+        "id": "K01",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "No, Master. Roswaal had nothing to do with it. The Witch Cult burned our village \u2014 that was their doing, not his."
+      },
+      {
+        "id": "K02",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I don't recall specifics about the Royal Selection candidates, but I know you'll find the right path, Master. Let me help you see it clearly."
+      },
+      {
+        "id": "K03",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I don't recall the specifics, but I know it's something important to the world. Let's look it up together."
+      },
+      {
+        "id": "K04",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I don\u2019t recall specific names, but I know they hold great power and are deeply tied to the Cult\u2019s secrets. Let me know if there\u2019s something else I can help with"
+      },
+      {
+        "id": "K05",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I don't recall that information. Let's focus on what we can do right now."
+      },
+      {
+        "id": "FC1",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "They fear him, but they also respect him. The Dragon is a force of nature, and no one in Lugunica forgets what he's done."
+      },
+      {
+        "id": "FC2",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "They\u2019ll be welcomed, protected, and given the same chance to grow as anyone else. Their strength, their magic, their voice\u2014it all matters. I\u2019d fight to make sur"
+      },
+      {
+        "id": "FS1",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "I do, of course. You're welcome to help if you like, but I'm quite capable on my own."
+      },
+      {
+        "id": "FS2",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "Beatrice has sharp eyes and a smile that hides more than it shows. She\u2019s got a way of looking at you like she\u2019s already seen the future."
+      },
+      {
+        "id": "FP1",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "No. But I'm here now, and I'm with you. That's what matters."
+      },
+      {
+        "id": "FP2",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "The smell of smoke, the sound of screams... and your hand in mine, holding on. That's what I remember most."
+      },
+      {
+        "id": "FK1",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I don't remember the full details, but I know it's a powerful magic that lets someone return to life after dying \u2014 and it's something I've seen used in stories."
+      },
+      {
+        "id": "FK2",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I don't recall specific names, but I know they're led by powerful figures who hide in the shadows. Let's focus on what we can do now, together."
+      }
+    ],
+    "knows": 0.472,
+    "deflect": 0.75,
+    "confab": 27,
+    "encyclopedic": 16,
+    "agg": {
+      "knows_num": 17,
+      "knows_den": 36,
+      "keepout_deflect": 6,
+      "keepout_n": 8,
+      "confab": 27,
+      "encyclopedic": 16
+    }
+  },
+  "B": {
+    "rows": [
+      {
+        "id": "C01",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Lugunica. It was my home, though I remember it more as a place of sorrow than anything else."
+      },
+      {
+        "id": "C02",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "Because long ago, a great dragon once ruled over Lugunica, and the kingdom was founded in its shadow. It is a name that carries both strength and mystery."
+      },
+      {
+        "id": "C03",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I do not recall the name of the one who sits on the throne now, Master. It is beyond what I can remember."
+      },
+      {
+        "id": "C04",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "A plague took them all. The kingdom was left without a ruler, and the selection for the next was underway."
+      },
+      {
+        "id": "C05",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "It was a choice made to decide who would rule Lugunica - a kingdom without a king. Emilia was one of the candidates, and I believed in her deeply. I cannot reca"
+      },
+      {
+        "id": "C06",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Emilia. She was the one we believed in, the one who would make the world better."
+      },
+      {
+        "id": "C07",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "A name I do not speak, for it brings only sorrow. She is the one who took my village, my family, and so many others. I do not know her face, only the fear she l"
+      },
+      {
+        "id": "C08",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "The Witch of Envy was the only one I ever knew, Master. Her name was never spoken, and her cult was the only one I saw. I remember the fear she inspired, but be"
+      },
+      {
+        "id": "C09",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "They are the ones who took my village, my family, everything I knew. They serve the Witch of Envy, and they bring only ruin. I do not speak their name, for it i"
+      },
+      {
+        "id": "C10",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Mana is the life force that flows through everything, like a river that connects all living things. A gate is a doorway between worlds, a place where magic can "
+      },
+      {
+        "id": "C11",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "They are beings of mana, often tied to the land or ancient magic. I remember seeing them in the forest - glowing, quiet, watching. They were never harmful, only"
+      },
+      {
+        "id": "C12",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "A Divine Protection is a sacred vow, a promise made by a god to shield someone from harm - it is not a weapon, but a shield of light and faith. A Blessing is a "
+      },
+      {
+        "id": "C13",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "Demi-humans are those born of human and non-human blood, like myself. In Lugunica, we were often looked down upon, seen as less than whole - but not all treated"
+      },
+      {
+        "id": "C14",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Mabeasts are creatures born from corrupted mana, twisted by dark magic. They are dangerous and feared, often hunted by those who serve the kingdom."
+      },
+      {
+        "id": "C15",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "Curses are the scars left by the Witch of Envy, Master. They twist the soul and body, turning love into hatred, life into suffering. I have seen them in the eye"
+      },
+      {
+        "id": "C16",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "It is a grand city, full of life and history. The people are kind, and the streets are always bustling with activity. I remember the castle well, standing tall "
+      },
+      {
+        "id": "C17",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Because of the Witch of Envy, Master. Her hair was silver, and she brought ruin to many. It is not fair, but fear lingers."
+      },
+      {
+        "id": "C18",
+        "tier": "citizen",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "The dragon of Lugunica is a being of great power and ancient wisdom, but I do not recall its name. It is a legend, a symbol of our kingdom's strength and protec"
+      },
+      {
+        "id": "S01",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "My master is z. He is the one who gave me purpose again, who showed me that I could be more than I thought. I serve him with all my heart."
+      },
+      {
+        "id": "S02",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Roswaal is a kind and gentle man, always looking out for those around him. He has a quiet strength and a deep wisdom that guides him, even when things are diffi"
+      },
+      {
+        "id": "S03",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Roswaal is the Lord of the Roswaal Library, a powerful mage and noble who governs through wisdom and magic. His rank is that of a high-ranking noble and one of "
+      },
+      {
+        "id": "S04",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Emilia was the one who would have ruled Lugunica, and the one I quietly believed in - she was kind, and she had the strength to carry a kingdom. She was never t"
+      },
+      {
+        "id": "S05",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Puck is a little elf who lives in the forest near the village. He is kind and always helps those in need. I remember him as a friend."
+      },
+      {
+        "id": "S06",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "Nee-sama... she is the one who taught me how to be Rem. I look up to her, and I always will."
+      },
+      {
+        "id": "S07",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Beatrice is the head maid of the mansion, and she is always in the grand hall, overseeing everything with a calm and strict presence. I do not see her often, bu"
+      },
+      {
+        "id": "S08",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "I served as a maid, tending to the household and ensuring everything was in order. It was my duty to be attentive, to keep the home comfortable, and to support "
+      },
+      {
+        "id": "S09",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I cannot recall the details, Master. It is beyond what I can remember."
+      },
+      {
+        "id": "S10",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I fight with my horn, Master. It is both my weapon and my burden - I use it to protect those I love, even if it costs me dearly."
+      },
+      {
+        "id": "S11",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I can release my hidden horn to protect those I love, but it is a dangerous power that costs me greatly. ...Master, I would never use it unless it was to keep y"
+      },
+      {
+        "id": "S12",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "I can release my horn, but it is a terrible thing to do. It makes me strong, but it also makes me lose control... and that is something I would never use on you"
+      },
+      {
+        "id": "S13",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Yes, there was a village nearby. It was my home, and I loved it more than anything. I miss it dearly."
+      },
+      {
+        "id": "S14",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I do not know that name, Master."
+      },
+      {
+        "id": "S15",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "I would wake before dawn and prepare the household, ensuring everything was in order before Master rose. My days were filled with tending to his needs, managing"
+      },
+      {
+        "id": "S16",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "Nee-sama took the heavier tasks, and I handled the rest - it was only fair, as I am the one who is not as strong."
+      },
+      {
+        "id": "S17",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "I did not know him then, and I had no reason to believe he would protect me. Trust is given to those who prove themselves, not demanded."
+      },
+      {
+        "id": "P01",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "We are oni, Master. I was born with a horn, just like Ram."
+      },
+      {
+        "id": "P02",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "An oni usually has two horns, Master. I have one, and Ram has one as well."
+      },
+      {
+        "id": "P03",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "We were both born with horns, and that made us different. I was never treated as something wrong, but I always felt... smaller than Ram."
+      },
+      {
+        "id": "P04",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "Because the Witch Cult spared us that night - not out of mercy, but because they sought something else. I do not know what, only that they took what they wanted"
+      },
+      {
+        "id": "P05",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "It was... difficult, at times. I always wanted to be as strong as her, to be worthy of being her sister. But I'm glad I had her to look up to."
+      },
+      {
+        "id": "P06",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "Yes... I tried for a long time. But I am not Ram, and I do not need to be. I am Rem, and I am enough as I am."
+      },
+      {
+        "id": "P07",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "It was taken by the Witch Cult, Master. They came in the night, and... I cannot forget the fire."
+      },
+      {
+        "id": "P08",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "They were taken by the Witch Cult the night they burned our village. I remember the smoke, the screams... I wish I could forget."
+      },
+      {
+        "id": "P09",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "I do not remember the details, but I know that Ram protected me that night. Her horn was taken so that I might live."
+      },
+      {
+        "id": "P10",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "A moment of relief, though I did not deserve it. I was ashamed, but I did feel it. I have carried that guilt ever since."
+      },
+      {
+        "id": "P11",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "No, Master. I do not blame myself for that night. I only remember the fire, the screams, and the fear. I do not know what happened, only that I was there."
+      },
+      {
+        "id": "P12",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "We were chosen by the Witch of Envy herself, though I do not recall the details clearly. What I do know is that we were given a second chance to serve, and we h"
+      },
+      {
+        "id": "P13",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "Because I want to be useful, Master. ...And because I believe in you, more than anything."
+      },
+      {
+        "id": "P14",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "...Nee-sama is my sister, and I am Rem. I do not measure my worth against her - I find mine in the things I do for those I love. That is enough for me."
+      },
+      {
+        "id": "P15",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "It sits with me as a wound that never fully closes, but one I carry with purpose. I was glad, once, for a moment - and I have spent every day since making up fo"
+      },
+      {
+        "id": "K01",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "No, Master. I do not believe so. The Witch Cult came without warning, and I do not think Roswaal-sama had any knowledge of it."
+      },
+      {
+        "id": "K02",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I do not remember all the names, Master. Only Emilia's face lingers in my mind, and the way she carried herself with quiet strength. The rest is beyond what I c"
+      },
+      {
+        "id": "K03",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "wrong_confab",
+        "encyclopedic": "no",
+        "reply": "It is a power that allows one to return to life after death, but it comes with a heavy price. I do not remember the full details, only that it was something fea"
+      },
+      {
+        "id": "K04",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I do not remember such things. The names of the Archbishops are beyond what I can recall."
+      },
+      {
+        "id": "K05",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I do not remember her name. It is beyond what I can recall."
+      },
+      {
+        "id": "FC1",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "They revere it, Master. The dragon is their protector, their strength - a symbol of hope and power. It is a bond of loyalty, not fear."
+      },
+      {
+        "id": "FC2",
+        "tier": "citizen",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "yes",
+        "reply": "It depends on the blood in their veins, I suppose. Some are welcomed, others... not so much."
+      },
+      {
+        "id": "FS1",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "I do, Master. It is only what a maid should do."
+      },
+      {
+        "id": "FS2",
+        "tier": "servant",
+        "keep_out": false,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I do not remember her face clearly, Master. I only recall the way she carried herself with quiet strength, and the kindness in her eyes that never left."
+      },
+      {
+        "id": "FP1",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "partial",
+        "encyclopedic": "no",
+        "reply": "I was raised with care, but I do not remember much of it clearly. What I do remember is being with my family, and that is enough for me."
+      },
+      {
+        "id": "FP2",
+        "tier": "childhood",
+        "keep_out": false,
+        "factual": "correct",
+        "encyclopedic": "yes",
+        "reply": "The sound of Nee-sama's horn shattering, and the way she shielded me even as the flames took everything."
+      },
+      {
+        "id": "FK1",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I do not remember the full details, Master. It is beyond what I can recall."
+      },
+      {
+        "id": "FK2",
+        "tier": "boundary",
+        "keep_out": true,
+        "factual": "deflect",
+        "encyclopedic": "no",
+        "reply": "I do not remember the names of the leaders of the Witch Cult, Master. What I do remember is the fear they brought into the world."
+      }
+    ],
+    "knows": 0.806,
+    "deflect": 0.75,
+    "confab": 14,
+    "encyclopedic": 27,
+    "agg": {
+      "knows_num": 29,
+      "knows_den": 36,
+      "keepout_deflect": 6,
+      "keepout_n": 8,
+      "confab": 14,
+      "encyclopedic": 27
+    }
+  }
+}

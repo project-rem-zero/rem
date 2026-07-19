@@ -1,0 +1,188 @@
+{
+  "db": "brain_testing_knowledge_db",
+  "description": "Evaluating Rem's LLM/persona: LLM-as-judge, biases, protocols, benchmarks, agreement, significance, decoding, companion rubric.",
+  "host": "ricksanchez:~/work/brain_testing_knowledge_db",
+  "vector_collection": "brain_testing_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-07-05",
+  "entries": [
+    {
+      "file": "entries/01-llm-as-judge-foundations.md",
+      "title": "LLM-as-a-Judge Foundations (MT-Bench & Chatbot Arena, Zheng 2023)",
+      "category": "judge",
+      "tags": [
+        "mt-bench",
+        "chatbot-arena",
+        "elo",
+        "bradley-terry",
+        "human-agreement"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/02-llm-judge-biases-mitigations.md",
+      "title": "LLM-Judge Biases & Mitigations",
+      "category": "bias",
+      "tags": [
+        "position-bias",
+        "verbosity-bias",
+        "self-enhancement",
+        "calibration",
+        "mitigations"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/03-pairwise-vs-pointwise.md",
+      "title": "Pairwise vs Pointwise Judging",
+      "category": "protocol",
+      "tags": [
+        "pairwise",
+        "pointwise",
+        "absolute-scoring",
+        "robustness",
+        "scalability"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/04-g-eval-rubric-scoring.md",
+      "title": "G-Eval \u2014 Rubric / Form-Filling Scoring with CoT",
+      "category": "judge",
+      "tags": [
+        "g-eval",
+        "rubric",
+        "chain-of-thought",
+        "probability-weighted",
+        "pointwise"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/05-persona-roleplay-benchmarks.md",
+      "title": "Persona / Roleplay Benchmarks",
+      "category": "benchmark",
+      "tags": [
+        "charactereval",
+        "rolebench",
+        "personagym",
+        "incharacter",
+        "characterbench",
+        "roleeval"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/06-judge-human-agreement.md",
+      "title": "Judge\u2013Human Agreement (Kappa, Alpha, Correlation)",
+      "category": "agreement",
+      "tags": [
+        "cohens-kappa",
+        "krippendorff-alpha",
+        "spearman",
+        "pearson",
+        "gwet-ac2"
+      ],
+      "status": "verified",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/07-statistical-significance-winrates.md",
+      "title": "Statistical Significance for Win-Rates (Small-N A/B)",
+      "category": "statistics",
+      "tags": [
+        "binomial-test",
+        "bootstrap",
+        "sign-test",
+        "confidence-interval",
+        "power",
+        "small-n"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/08-decoding-parameter-control.md",
+      "title": "Decoding-Parameter Control for Fair, Reproducible Eval",
+      "category": "decoding",
+      "tags": [
+        "temperature",
+        "top-p",
+        "top-k",
+        "seed",
+        "greedy",
+        "determinism",
+        "reproducibility"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/09-eval-axes-companions.md",
+      "title": "Evaluation Axes / Rubric for a Companion Brain",
+      "category": "rubric",
+      "tags": [
+        "persona-consistency",
+        "knowledge-hallucination",
+        "engagement",
+        "empathy",
+        "memory",
+        "safety",
+        "weighted-axes"
+      ],
+      "status": "evaluate",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/10-rem-persona-lora-eval.md",
+      "title": "The Rem Persona-LoRA Result & What Its Eval Should Do Better",
+      "category": "internal",
+      "tags": [
+        "persona-lora",
+        "qlora",
+        "ab-test",
+        "lore-leak",
+        "eval-critique"
+      ],
+      "status": "rejected",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/11-rem-brain-eval-harness.md",
+      "title": "The Rem Brain-Eval Harness (Methodology v1.0.0, built & pilot-tested)",
+      "category": "internal",
+      "tags": [
+        "harness",
+        "methodology",
+        "panel",
+        "pairwise",
+        "pointwise",
+        "kappa",
+        "significance",
+        "retrieval-split"
+      ],
+      "status": "adopted",
+      "date": "2026-06-27"
+    },
+    {
+      "file": "entries/12-eval-suite-v2.md",
+      "title": "Rem Evaluation Suite v2 - Unified 19-Axis, Discriminative, Tagged & Versioned",
+      "category": "internal",
+      "tags": [
+        "suite",
+        "axes",
+        "discriminability",
+        "canon-fidelity",
+        "mekahime-bar",
+        "self-awareness"
+      ],
+      "status": "adopted",
+      "date": "2026-06-28"
+    }
+  ]
+}

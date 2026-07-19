@@ -1,0 +1,48 @@
+{
+ "S": [
+  {
+   "turn": 0,
+   "q": "Can you tell me about Felix Argyle?",
+   "ttft_s": 7.58,
+   "prompt_eval": 4226,
+   "recall": false
+  },
+  {
+   "turn": 1,
+   "q": "Tell me about Wilhelm.",
+   "ttft_s": 7.45,
+   "prompt_eval": 4245,
+   "recall": false
+  },
+  {
+   "turn": 2,
+   "q": "Can you tell me more about Lugunica?",
+   "ttft_s": 7.51,
+   "prompt_eval": 4276,
+   "recall": false
+  }
+ ],
+ "U": [
+  {
+   "turn": 0,
+   "q": "Can you tell me about Felix Argyle?",
+   "ttft_s": 7.5,
+   "prompt_eval": 4230,
+   "recall": false
+  },
+  {
+   "turn": 1,
+   "q": "Tell me about Wilhelm.",
+   "ttft_s": 7.6,
+   "prompt_eval": 4249,
+   "recall": false
+  },
+  {
+   "turn": 2,
+   "q": "Can you tell me more about Lugunica?",
+   "ttft_s": 7.52,
+   "prompt_eval": 4280,
+   "recall": false
+  }
+ ]
+}

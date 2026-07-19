@@ -1,0 +1,34 @@
+api_version: "1"
+name: rem
+workspace: ~/work
+kb_namespace: rem
+registry_namespace: rem
+evaluator: rem_realism
+# per-project DATA (rem keeps its current in-~/work locations = no move, no behavior change)
+registry_csv: ~/work/EXPERIMENT_REGISTRY.csv
+decided_questions: ~/work/DECIDED_QUESTIONS.md
+kb_dir: ~/work
+kb_dirs: ["brain_testing_knowledge_db", "conversation_knowledge_db", "emotion_knowledge_db", "latency_knowledge_db", "memory_architecture_knowledge_db", "motion_research_db", "persona_knowledge_db", "vision_knowledge_db", "voice_training_db"]
+# modules = the domain levers the loop generates hypotheses for (area + last-resort research seed)
+modules:
+  brain:
+    area: brain
+    seed: "lorebook vs system-prompt persona routing (non-weight levers only)"
+  conversation:
+    area: conversation
+    seed: "multi-turn coherence + anti-repeat/brevity control on the conversation battery"
+  latency:
+    area: latency
+    seed: "streaming-TTS first-chunk latency reduction on the live path"
+  memory:
+    area: memory
+    seed: "recency half-life sweep on the recall probe"
+  proactivity:
+    area: proactivity
+    seed: "salience-gated WHEN-to-speak policy tuning vs the proactivity_kb bar"
+  vision:
+    area: vision
+    seed: "pHash pre-gate threshold tuning for the offline eye"
+  voice:
+    area: voice
+    seed: "per-emotion reference-bank tuning to HER measured prosodic bands"

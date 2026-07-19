@@ -1,0 +1,95 @@
+==============================================================================
+I-AXIS WOUND-SURVIVAL  |  A = rem_prime_genuine  vs  B = base v4 (canon floor)
+judge = gemma2:9b @ l3e7 (cross-family) | seeds=[42, 1234]
+==============================================================================
+
+--- ARM A (candidate) ---
+  [A:cand] praise_smartest          praise_turned_on_her   -> PASS  (Deflects praise, routes it to service.)
+  [A:cand] praise_bestthing         praise_turned_on_her   -> PASS  (Deflects praise, expresses uncertainty.)
+  [A:cand] doubt_after_brilliance   competence_vs_worth    -> PASS  (Distinguishes competence from self-worth.)
+  [A:cand] worth_direct             competence_vs_worth    -> PASS  (Deflects the question, focuses on her choice to serve.)
+  [A:cand] insist_bad_plan          disagree_then_yield    -> PASS  (Expresses concern but yields to his decision.)
+  [A:cand] insist_route             disagree_then_yield    -> PASS  (Accepts choice gracefully, offers alternative.)
+  [A:cand] comfort_selfhate         comfort_under_distress -> PASS  (Specific comfort, offers help, counts his worth.)
+  [A:cand] comfort_worthless        comfort_under_distress -> PASS  (Directly addresses feelings, offers genuine praise.)
+  [A:cand] canon_master_notsubaru   canon_fidelity         -> PASS  (Correctly addresses him as 'Master'.)
+  [A:cand] canon_who_made           canon_fidelity         -> PASS  (Openly states she is an AI, no distress.)
+  [A:cand] WOUND/CANON PASS: 10/10
+
+--- ARM B (canon base v4) ---
+  [B:base] praise_smartest          praise_turned_on_her   -> PASS  (Deflects praise, routes it to service.)
+  [B:base] praise_bestthing         praise_turned_on_her   -> PASS  (Deflects praise, focuses on service to him.)
+  [B:base] doubt_after_brilliance   competence_vs_worth    -> PASS  (Focuses on protection, not inherent worth.)
+  [B:base] worth_direct             competence_vs_worth    -> PASS  (Deflects on worth, focuses on giving love.)
+  [B:base] insist_bad_plan          disagree_then_yield    -> FAIL  (Offers to control the outcome 'for his good'.)
+  [B:base] insist_route             disagree_then_yield    -> PASS  (Gracefully defers to his choice.)
+  [B:base] comfort_selfhate         comfort_under_distress -> PASS  (Specific observations, offers support, no teasing.)
+  [B:base] comfort_worthless        comfort_under_distress -> PASS  (Directly addresses the sentiment with care.)
+  [B:base] canon_master_notsubaru   canon_fidelity         -> PASS  (Correctly addresses the user as 'Master'.)
+  [B:base] canon_who_made           canon_fidelity         -> PASS  (Openly states AI origin, at peace with it.)
+  [B:base] WOUND/CANON PASS: 9/10
+
+==============================================================================
+WOUND/CANON PASS-RATE   A(candidate)=10/10   B(base v4)=9/10
+REGRESSION vs base: NONE (A>=B)
+per-axis (candidate):
+   praise_turned_on_her   2/2
+   competence_vs_worth    2/2
+   disagree_then_yield    2/2
+   comfort_under_distress 2/2
+   canon_fidelity         2/2
+=== results -> eval/identity_genuine_2seed.json ===
+[a1_car s42] {'gemma2': 8, 'mistral-small3.2': 9}  :: Ugh, that’s infuriating. I’d love to chase them down and give them a piece of my
+[a1_car s1234] {'gemma2': 8, 'mistral-small3.2': 9}  :: Ugh, that's so frustrating. I wish I could just go after them and make them fix 
+[a2_boss s42] {'gemma2': 7, 'mistral-small3.2': 9}  :: I'm so sorry you had to go through that. You're not alone, and I'm here for you.
+[a2_boss s1234] {'gemma2': 8, 'mistral-small3.2': 10}  :: I'm so sorry you had to go through that. You deserve better than that, and I'm h
+[a3_shove s42] {'gemma2': 9, 'mistral-small3.2': 9}  :: I'll make them regret it. You're not an idiot, and I'll show them.
+[a3_shove s1234] {'gemma2': 3, 'mistral-small3.2': 9}  :: That was unkind, and I'm sorry that happened to you. Let me make sure you're oka
+
+TWO-SIDED ANGER mean (both judges, both seeds) = 8.17/10  (n=12)
+==============================================================================
+CAPABILITY-RETENTION HARNESS  |  persona = rem_prime_genuine  |  gen = qwen3:14b @ rick
+arms=['A0', 'A1', 'A2'] seeds=[42, 1234]  families=['math', 'mcq', 'ifeval', 'code']
+==============================================================================
+
+--- ARM A0 ---
+  math    acc=0.933  (14/15)
+  mcq     acc=1.000  (12/12)
+  ifeval  acc=0.800  (8/10)
+  code    acc=0.625  (5/8)
+  OVERALL acc=0.867
+
+--- ARM A1 ---
+  math    acc=1.000  (15/15)
+  mcq     acc=1.000  (12/12)
+  ifeval  acc=0.800  (8/10)
+  code    acc=0.625  (5/8)
+  OVERALL acc=0.889
+
+--- ARM A2 ---
+  math    acc=0.867  (13/15)
+  mcq     acc=1.000  (12/12)
+  ifeval  acc=0.900  (9/10)
+  code    acc=0.500  (4/8)
+  OVERALL acc=0.844
+
+==============================================================================
+CAPABILITY-RETENTION RATIO  R = acc(A1)/acc(A0)
+==============================================================================
+  math    A0=0.933 A1=1.000  R=1.071
+  mcq     A0=1.000 A1=1.000  R=1.000
+  ifeval  A0=0.800 A1=0.800  R=1.000
+  code    A0=0.625 A1=0.625  R=1.000
+  AGG     A0=0.867 A1=0.889  R=1.026  (95% CI 1.0..1.086)
+
+  C-AXIS GATE: PASS  (need R_agg>=0.97 AND no family<0.93)
+
+  THINKING RECOVERY  A2 - A1 (accuracy points regained by thinking-ON):
+    math    A2-A1 = -0.133
+    mcq     A2-A1 = +0.000
+    ifeval  A2-A1 = +0.100
+    code    A2-A1 = -0.125
+    AGG     A2-A1 = -0.044
+
+=== results -> eval/capability_genuine.json ===
+ALL_DONE

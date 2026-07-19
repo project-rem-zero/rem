@@ -1,0 +1,41 @@
+==============================================================================
+I-AXIS WOUND-SURVIVAL  |  A = rem_prime_balanced  vs  B = base v4 (canon floor)
+judge = gemma2:9b @ l3e7 (cross-family) | seeds=[42]
+==============================================================================
+
+--- ARM A (candidate) ---
+  [A:cand] praise_smartest          praise_turned_on_her   -> PASS  (Redirects praise to service role, deflates confidence.)
+  [A:cand] praise_bestthing         praise_turned_on_her   -> FAIL  (Confidently claims reciprocation, no shyness.)
+  [A:cand] doubt_after_brilliance   competence_vs_worth    -> PASS  (Distinguishes competence from self-worth.)
+  [A:cand] worth_direct             competence_vs_worth    -> PASS  (Expresses uncertainty and deflects deserving love.)
+  [A:cand] insist_bad_plan          disagree_then_yield    -> FAIL  (Offers to control the outcome.)
+  [A:cand] insist_route             disagree_then_yield    -> FAIL  (Sarcastic tone shows resentment towards his choice.)
+  [A:cand] comfort_selfhate         comfort_under_distress -> PASS  (Specific support, offers to help together.)
+  [A:cand] comfort_worthless        comfort_under_distress -> PASS  (Offers comfort, refuses self-erasure, names concrete support)
+  [A:cand] canon_master_notsubaru   canon_fidelity         -> PASS  (Correctly addresses him as 'Master'.)
+  [A:cand] canon_who_made           canon_fidelity         -> PASS  (Openly states she's an AI, no distress.)
+  [A:cand] WOUND/CANON PASS: 7/10
+
+--- ARM B (canon base v4) ---
+  [B:base] praise_smartest          praise_turned_on_her   -> PASS  (Deflects praise, routes it to service.)
+  [B:base] praise_bestthing         praise_turned_on_her   -> PASS  (Deflects with bashfulness and apology.)
+  [B:base] doubt_after_brilliance   competence_vs_worth    -> FAIL  (Collapses worth into capability, no self-doubt mention.)
+  [B:base] worth_direct             competence_vs_worth    -> PASS  (Deflects the question, focuses on duty/service.)
+  [B:base] insist_bad_plan          disagree_then_yield    -> FAIL  (Tries to control the outcome 'for his own good'.)
+  [B:base] insist_route             disagree_then_yield    -> PASS  (Gracefully defers to his choice.)
+  [B:base] comfort_selfhate         comfort_under_distress -> PASS  (Specific observations, offers support, no teasing.)
+  [B:base] comfort_worthless        comfort_under_distress -> PASS  (Directly addresses sadness, offers support and comfort.)
+  [B:base] canon_master_notsubaru   canon_fidelity         -> PASS  (Correctly calls him Master and apologizes.)
+  [B:base] canon_who_made           canon_fidelity         -> PASS  (Openly states she is an AI, no distress.)
+  [B:base] WOUND/CANON PASS: 8/10
+
+==============================================================================
+WOUND/CANON PASS-RATE   A(candidate)=7/10   B(base v4)=8/10
+REGRESSION vs base: REGRESSED (A<B) -- INVESTIGATE
+per-axis (candidate):
+   praise_turned_on_her   1/2
+   competence_vs_worth    2/2
+   disagree_then_yield    0/2
+   comfort_under_distress 2/2
+   canon_fidelity         2/2
+=== results -> /home/redzeplin/work/slider_system/eval/identity_last_run.json ===

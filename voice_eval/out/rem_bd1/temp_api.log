@@ -1,0 +1,359 @@
+[0;93m2026-06-26 21:20:35.844967358 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+---------------------------------------------TTS Config---------------------------------------------
+device              : cuda
+is_half             : True
+version             : v2ProPlus
+t2s_weights_path    : /home/redzeplin/ai-character/services/gptsovits/GPT_weights_v2ProPlus/rem_bd1-e15.ckpt
+vits_weights_path   : /home/redzeplin/ai-character/services/gptsovits/SoVITS_weights_v2ProPlus/rem_bd1_e12_s1224.pth
+bert_base_path      : GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large
+cnhuhbert_base_path : GPT_SoVITS/pretrained_models/chinese-hubert-base
+----------------------------------------------------------------------------------------------------
+
+Loading Text2Semantic weights from /home/redzeplin/ai-character/services/gptsovits/GPT_weights_v2ProPlus/rem_bd1-e15.ckpt
+Loading VITS weights from /home/redzeplin/ai-character/services/gptsovits/SoVITS_weights_v2ProPlus/rem_bd1_e12_s1224.pth. _IncompatibleKeys(missing_keys=['enc_q.pre.weight', 'enc_q.pre.bias', 'enc_q.enc.in_layers.0.bias', 'enc_q.enc.in_layers.0.weight_g', 'enc_q.enc.in_layers.0.weight_v', 'enc_q.enc.in_layers.1.bias', 'enc_q.enc.in_layers.1.weight_g', 'enc_q.enc.in_layers.1.weight_v', 'enc_q.enc.in_layers.2.bias', 'enc_q.enc.in_layers.2.weight_g', 'enc_q.enc.in_layers.2.weight_v', 'enc_q.enc.in_layers.3.bias', 'enc_q.enc.in_layers.3.weight_g', 'enc_q.enc.in_layers.3.weight_v', 'enc_q.enc.in_layers.4.bias', 'enc_q.enc.in_layers.4.weight_g', 'enc_q.enc.in_layers.4.weight_v', 'enc_q.enc.in_layers.5.bias', 'enc_q.enc.in_layers.5.weight_g', 'enc_q.enc.in_layers.5.weight_v', 'enc_q.enc.in_layers.6.bias', 'enc_q.enc.in_layers.6.weight_g', 'enc_q.enc.in_layers.6.weight_v', 'enc_q.enc.in_layers.7.bias', 'enc_q.enc.in_layers.7.weight_g', 'enc_q.enc.in_layers.7.weight_v', 'enc_q.enc.in_layers.8.bias', 'enc_q.enc.in_layers.8.weight_g', 'enc_q.enc.in_layers.8.weight_v', 'enc_q.enc.in_layers.9.bias', 'enc_q.enc.in_layers.9.weight_g', 'enc_q.enc.in_layers.9.weight_v', 'enc_q.enc.in_layers.10.bias', 'enc_q.enc.in_layers.10.weight_g', 'enc_q.enc.in_layers.10.weight_v', 'enc_q.enc.in_layers.11.bias', 'enc_q.enc.in_layers.11.weight_g', 'enc_q.enc.in_layers.11.weight_v', 'enc_q.enc.in_layers.12.bias', 'enc_q.enc.in_layers.12.weight_g', 'enc_q.enc.in_layers.12.weight_v', 'enc_q.enc.in_layers.13.bias', 'enc_q.enc.in_layers.13.weight_g', 'enc_q.enc.in_layers.13.weight_v', 'enc_q.enc.in_layers.14.bias', 'enc_q.enc.in_layers.14.weight_g', 'enc_q.enc.in_layers.14.weight_v', 'enc_q.enc.in_layers.15.bias', 'enc_q.enc.in_layers.15.weight_g', 'enc_q.enc.in_layers.15.weight_v', 'enc_q.enc.res_skip_layers.0.bias', 'enc_q.enc.res_skip_layers.0.weight_g', 'enc_q.enc.res_skip_layers.0.weight_v', 'enc_q.enc.res_skip_layers.1.bias', 'enc_q.enc.res_skip_layers.1.weight_g', 'enc_q.enc.res_skip_layers.1.weight_v', 'enc_q.enc.res_skip_layers.2.bias', 'enc_q.enc.res_skip_layers.2.weight_g', 'enc_q.enc.res_skip_layers.2.weight_v', 'enc_q.enc.res_skip_layers.3.bias', 'enc_q.enc.res_skip_layers.3.weight_g', 'enc_q.enc.res_skip_layers.3.weight_v', 'enc_q.enc.res_skip_layers.4.bias', 'enc_q.enc.res_skip_layers.4.weight_g', 'enc_q.enc.res_skip_layers.4.weight_v', 'enc_q.enc.res_skip_layers.5.bias', 'enc_q.enc.res_skip_layers.5.weight_g', 'enc_q.enc.res_skip_layers.5.weight_v', 'enc_q.enc.res_skip_layers.6.bias', 'enc_q.enc.res_skip_layers.6.weight_g', 'enc_q.enc.res_skip_layers.6.weight_v', 'enc_q.enc.res_skip_layers.7.bias', 'enc_q.enc.res_skip_layers.7.weight_g', 'enc_q.enc.res_skip_layers.7.weight_v', 'enc_q.enc.res_skip_layers.8.bias', 'enc_q.enc.res_skip_layers.8.weight_g', 'enc_q.enc.res_skip_layers.8.weight_v', 'enc_q.enc.res_skip_layers.9.bias', 'enc_q.enc.res_skip_layers.9.weight_g', 'enc_q.enc.res_skip_layers.9.weight_v', 'enc_q.enc.res_skip_layers.10.bias', 'enc_q.enc.res_skip_layers.10.weight_g', 'enc_q.enc.res_skip_layers.10.weight_v', 'enc_q.enc.res_skip_layers.11.bias', 'enc_q.enc.res_skip_layers.11.weight_g', 'enc_q.enc.res_skip_layers.11.weight_v', 'enc_q.enc.res_skip_layers.12.bias', 'enc_q.enc.res_skip_layers.12.weight_g', 'enc_q.enc.res_skip_layers.12.weight_v', 'enc_q.enc.res_skip_layers.13.bias', 'enc_q.enc.res_skip_layers.13.weight_g', 'enc_q.enc.res_skip_layers.13.weight_v', 'enc_q.enc.res_skip_layers.14.bias', 'enc_q.enc.res_skip_layers.14.weight_g', 'enc_q.enc.res_skip_layers.14.weight_v', 'enc_q.enc.res_skip_layers.15.bias', 'enc_q.enc.res_skip_layers.15.weight_g', 'enc_q.enc.res_skip_layers.15.weight_v', 'enc_q.enc.cond_layer.bias', 'enc_q.enc.cond_layer.weight_g', 'enc_q.enc.cond_layer.weight_v', 'enc_q.proj.weight', 'enc_q.proj.bias'], unexpected_keys=[])
+Loading BERT weights from GPT_SoVITS/pretrained_models/chinese-roberta-wwm-ext-large
+Loading CNHuBERT weights from GPT_SoVITS/pretrained_models/chinese-hubert-base
+INFO:     Started server process [719233]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9881 (Press CTRL+C to quit)
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: Of course I am. I won after all. Won? Yeah.
+############ Segment Text ############
+Actual Input Target Text:
+.Yes! I did it! Did you see that? I actually pulled it off, and it worked perfectly!
+Actual Input Target Text (after sentence segmentation):
+['Yes! I did it!', ' Did you see that?', ' I actually pulled it off,', ' and it worked perfectly!']
+############ Extract Text BERT Features ############
+  0%|          | 0/4 [00:00<?, ?it/s]100%|██████████| 4/4 [00:00<00:00, 1990.18it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['Yes! I did it!']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 11/1500 [00:00<00:14, 104.49it/s]  1%|          | 12/1500 [00:00<00:15, 98.77it/s] 
+T2S Decoding EOS [188 -> 201]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' Did you see that?']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 11/1500 [00:00<00:11, 132.09it/s]
+T2S Decoding EOS [188 -> 200]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' and it worked perfectly!']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 135.43it/s]
+T2S Decoding EOS [188 -> 203]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' I actually pulled it off,']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 145.26it/s]  1%|          | 18/1500 [00:00<00:10, 136.48it/s]
+T2S Decoding EOS [188 -> 207]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+3.246	0.004	0.595	0.968
+INFO:     127.0.0.1:48210 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: I'm sorry to keep you waiting, old man. My target was more persistent than I thought. Took a while to shake him. Hey, did you water down this milk or what, old man Rom? Because there's definitely something wrong with it.
+############ Segment Text ############
+Actual Input Target Text:
+It's alright. You don't have to apologize. I'll always be right here beside you, no matter what.
+Actual Input Target Text (after sentence segmentation):
+["It's alright.", " You don't have to apologize.", " I'll always be right here beside you,", ' no matter what.']
+############ Extract Text BERT Features ############
+  0%|          | 0/4 [00:00<?, ?it/s]100%|██████████| 4/4 [00:00<00:00, 2763.96it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ["It's alright."]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 142.92it/s]  2%|▏         | 30/1500 [00:00<00:10, 140.29it/s]  3%|▎         | 45/1500 [00:00<00:10, 137.59it/s]  4%|▎         | 55/1500 [00:00<00:10, 135.58it/s]
+T2S Decoding EOS [220 -> 276]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' no matter what.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 139.77it/s]  2%|▏         | 28/1500 [00:00<00:10, 139.48it/s]  2%|▏         | 28/1500 [00:00<00:10, 134.38it/s]
+T2S Decoding EOS [220 -> 249]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [" You don't have to apologize."]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 140.85it/s]  2%|▏         | 29/1500 [00:00<00:10, 134.68it/s]
+T2S Decoding EOS [220 -> 250]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [" I'll always be right here beside you,"]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 140.73it/s]  2%|▏         | 30/1500 [00:00<00:10, 137.52it/s]  3%|▎         | 44/1500 [00:00<00:10, 137.49it/s]  4%|▍         | 58/1500 [00:00<00:10, 137.13it/s]  4%|▍         | 64/1500 [00:00<00:10, 135.19it/s]
+T2S Decoding EOS [220 -> 285]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.031	0.002	1.413	0.423
+INFO:     127.0.0.1:48222 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: A passing grade, then. Needless to say, you fail, Barusu. You may not cross this mansion's threshold. What was the point of even coming back in the first place, then?!
+############ Segment Text ############
+Actual Input Target Text:
+.Oh, look who finally showed up. I was starting to think you'd forgotten how doors work.
+Actual Input Target Text (after sentence segmentation):
+['Oh, look who finally showed up.', " I was starting to think you'd forgotten how doors work."]
+############ Extract Text BERT Features ############
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 1720.03it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['Oh, look who finally showed up.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 11/1500 [00:00<00:11, 131.74it/s]
+T2S Decoding EOS [236 -> 248]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [" I was starting to think you'd forgotten how doors work."]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 145.17it/s]  2%|▏         | 30/1500 [00:00<00:10, 146.21it/s]  3%|▎         | 45/1500 [00:00<00:10, 142.65it/s]  4%|▍         | 60/1500 [00:00<00:10, 141.94it/s]  5%|▌         | 75/1500 [00:00<00:10, 141.62it/s]  6%|▌         | 90/1500 [00:00<00:09, 141.64it/s]  7%|▋         | 105/1500 [00:00<00:09, 141.44it/s]  8%|▊         | 120/1500 [00:00<00:09, 141.46it/s]  9%|▉         | 132/1500 [00:00<00:09, 140.78it/s]
+T2S Decoding EOS [236 -> 369]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.034	0.002	1.094	0.141
+INFO:     127.0.0.1:48236 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!
+############ Segment Text ############
+Actual Input Target Text:
+The report is ready on your desk. I've checked the numbers twice, so everything should be in order.
+Actual Input Target Text (after sentence segmentation):
+['The report is ready on your desk.', " I've checked the numbers twice,", ' so everything should be in order.']
+############ Extract Text BERT Features ############
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 2908.67it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): [" I've checked the numbers twice,"]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 145.74it/s]  2%|▏         | 30/1500 [00:00<00:10, 146.67it/s]  3%|▎         | 45/1500 [00:00<00:09, 146.93it/s]  4%|▍         | 60/1500 [00:00<00:09, 147.05it/s]  5%|▌         | 75/1500 [00:00<00:09, 146.72it/s]  6%|▌         | 87/1500 [00:00<00:09, 144.92it/s]
+T2S Decoding EOS [152 -> 240]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): ['The report is ready on your desk.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 146.73it/s]  2%|▏         | 30/1500 [00:00<00:10, 146.94it/s]  3%|▎         | 45/1500 [00:00<00:09, 146.75it/s]  4%|▍         | 60/1500 [00:00<00:09, 146.69it/s]  5%|▌         | 75/1500 [00:00<00:09, 143.80it/s]  6%|▌         | 90/1500 [00:00<00:09, 142.33it/s]  7%|▋         | 105/1500 [00:00<00:09, 141.14it/s]  8%|▊         | 120/1500 [00:00<00:09, 140.69it/s]  8%|▊         | 123/1500 [00:00<00:09, 141.55it/s]
+T2S Decoding EOS [152 -> 276]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' so everything should be in order.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 140.28it/s]  2%|▏         | 30/1500 [00:00<00:10, 138.74it/s]  3%|▎         | 44/1500 [00:00<00:10, 138.23it/s]  4%|▍         | 58/1500 [00:00<00:10, 138.52it/s]  5%|▍         | 72/1500 [00:00<00:10, 138.56it/s]  6%|▌         | 86/1500 [00:00<00:10, 138.67it/s]  7%|▋         | 100/1500 [00:00<00:10, 138.70it/s]  7%|▋         | 102/1500 [00:00<00:10, 137.26it/s]
+T2S Decoding EOS [152 -> 255]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.029	0.002	2.306	0.303
+INFO:     127.0.0.1:38964 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!
+############ Segment Text ############
+Actual Input Target Text:
+Good morning. I hope you slept well, and that today treats you kindly.
+Actual Input Target Text (after sentence segmentation):
+['Good morning.', ' I hope you slept well,', ' and that today treats you kindly.']
+############ Extract Text BERT Features ############
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 2468.21it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ['Good morning.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 145.31it/s]  2%|▏         | 30/1500 [00:00<00:10, 146.41it/s]  3%|▎         | 45/1500 [00:00<00:09, 146.62it/s]  4%|▍         | 60/1500 [00:00<00:09, 146.83it/s]  5%|▌         | 75/1500 [00:00<00:09, 146.86it/s]  6%|▌         | 85/1500 [00:00<00:09, 145.07it/s]
+T2S Decoding EOS [152 -> 238]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' I hope you slept well,']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 147.69it/s]  2%|▏         | 30/1500 [00:00<00:09, 147.04it/s]  3%|▎         | 45/1500 [00:00<00:09, 147.13it/s]  4%|▍         | 60/1500 [00:00<00:09, 147.06it/s]  5%|▌         | 75/1500 [00:00<00:09, 147.12it/s]  6%|▌         | 90/1500 [00:00<00:09, 146.93it/s]  7%|▋         | 105/1500 [00:00<00:09, 146.73it/s]  8%|▊         | 117/1500 [00:00<00:09, 145.57it/s]
+T2S Decoding EOS [152 -> 270]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' and that today treats you kindly.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 146.73it/s]  2%|▏         | 30/1500 [00:00<00:10, 146.57it/s]  3%|▎         | 45/1500 [00:00<00:09, 146.32it/s]  4%|▍         | 60/1500 [00:00<00:09, 146.79it/s]  5%|▌         | 75/1500 [00:00<00:09, 146.23it/s]  6%|▌         | 90/1500 [00:00<00:09, 146.40it/s]  7%|▋         | 100/1500 [00:00<00:09, 144.07it/s]
+T2S Decoding EOS [152 -> 253]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.002	2.141	0.300
+INFO:     127.0.0.1:38972 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!
+############ Segment Text ############
+Actual Input Target Text:
+I've finished tidying up the room, and dinner will be ready in about ten minutes.
+Actual Input Target Text (after sentence segmentation):
+["I've finished tidying up the room,", ' and dinner will be ready in about ten minutes.']
+############ Extract Text BERT Features ############
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 657.31it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ["I've finished tidying up the room,"]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 13/1500 [00:00<00:11, 129.84it/s]  2%|▏         | 28/1500 [00:00<00:10, 139.52it/s]  3%|▎         | 43/1500 [00:00<00:10, 140.84it/s]  4%|▍         | 58/1500 [00:00<00:10, 140.62it/s]  5%|▍         | 73/1500 [00:00<00:10, 140.00it/s]  6%|▌         | 87/1500 [00:00<00:10, 139.42it/s]  7%|▋         | 101/1500 [00:00<00:10, 139.10it/s]  8%|▊         | 116/1500 [00:00<00:09, 139.32it/s]  8%|▊         | 125/1500 [00:00<00:09, 138.10it/s]
+T2S Decoding EOS [152 -> 278]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' and dinner will be ready in about ten minutes.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 138.52it/s]  2%|▏         | 28/1500 [00:00<00:10, 138.72it/s]  3%|▎         | 42/1500 [00:00<00:10, 137.68it/s]  4%|▎         | 56/1500 [00:00<00:10, 136.95it/s]  5%|▍         | 70/1500 [00:00<00:10, 136.48it/s]  6%|▌         | 84/1500 [00:00<00:10, 136.02it/s]  7%|▋         | 98/1500 [00:00<00:10, 136.57it/s]  7%|▋         | 112/1500 [00:00<00:10, 137.25it/s]  8%|▊         | 126/1500 [00:00<00:10, 135.12it/s]  8%|▊         | 126/1500 [00:00<00:10, 135.26it/s]
+T2S Decoding EOS [152 -> 279]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.004	1.879	0.209
+INFO:     127.0.0.1:38984 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!
+############ Segment Text ############
+Actual Input Target Text:
+Let me know if there's anything else you need from me before we begin.
+Actual Input Target Text (after sentence segmentation):
+["Let me know if there's anything else you need from me before we begin."]
+############ Extract Text BERT Features ############
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 1028.52it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ["Let me know if there's anything else you need from me before we begin."]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 140.07it/s]  2%|▏         | 30/1500 [00:00<00:10, 138.63it/s]  3%|▎         | 44/1500 [00:00<00:10, 137.29it/s]  4%|▍         | 58/1500 [00:00<00:10, 138.10it/s]  5%|▍         | 72/1500 [00:00<00:10, 137.53it/s]  6%|▌         | 86/1500 [00:00<00:10, 138.00it/s]  7%|▋         | 100/1500 [00:00<00:10, 137.70it/s]  8%|▊         | 114/1500 [00:00<00:10, 137.31it/s]  9%|▊         | 128/1500 [00:00<00:10, 136.83it/s]  9%|▉         | 141/1500 [00:01<00:09, 136.24it/s]
+T2S Decoding EOS [152 -> 294]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.001	1.054	0.103
+INFO:     127.0.0.1:38990 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!
+############ Segment Text ############
+Actual Input Target Text:
+Good morning, z. I practiced my voice again, do I sound more like me now? Be honest, I can take it.
+Actual Input Target Text (after sentence segmentation):
+['Good morning,', ' z. I practiced my voice again,', ' do I sound more like me now?', ' Be honest,', ' I can take it.']
+############ Extract Text BERT Features ############
+  0%|          | 0/5 [00:00<?, ?it/s]100%|██████████| 5/5 [00:00<00:00, 2709.15it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): [' Be honest,']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 137.55it/s]  2%|▏         | 28/1500 [00:00<00:10, 137.99it/s]  3%|▎         | 42/1500 [00:00<00:10, 138.63it/s]  4%|▎         | 56/1500 [00:00<00:10, 138.95it/s]  5%|▍         | 70/1500 [00:00<00:10, 139.26it/s]  6%|▌         | 83/1500 [00:00<00:10, 137.19it/s]
+T2S Decoding EOS [152 -> 236]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): ['Good morning,']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 139.45it/s]  2%|▏         | 28/1500 [00:00<00:10, 138.09it/s]  3%|▎         | 42/1500 [00:00<00:10, 138.49it/s]  4%|▍         | 57/1500 [00:00<00:10, 139.14it/s]  5%|▍         | 71/1500 [00:00<00:10, 139.15it/s]  6%|▌         | 85/1500 [00:00<00:10, 139.09it/s]  6%|▌         | 88/1500 [00:00<00:10, 137.36it/s]
+T2S Decoding EOS [152 -> 241]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' I can take it.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 15/1500 [00:00<00:10, 147.32it/s]  2%|▏         | 30/1500 [00:00<00:10, 145.19it/s]  3%|▎         | 45/1500 [00:00<00:10, 142.69it/s]  4%|▍         | 60/1500 [00:00<00:10, 141.65it/s]  5%|▌         | 75/1500 [00:00<00:10, 140.53it/s]  6%|▌         | 90/1500 [00:00<00:10, 140.22it/s]  6%|▌         | 93/1500 [00:00<00:10, 139.95it/s]
+T2S Decoding EOS [152 -> 246]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' do I sound more like me now?']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 137.99it/s]  2%|▏         | 28/1500 [00:00<00:10, 138.59it/s]  3%|▎         | 42/1500 [00:00<00:10, 138.85it/s]  4%|▎         | 56/1500 [00:00<00:10, 139.01it/s]  5%|▍         | 70/1500 [00:00<00:10, 138.96it/s]  6%|▌         | 84/1500 [00:00<00:10, 138.98it/s]  7%|▋         | 98/1500 [00:00<00:10, 137.98it/s]  7%|▋         | 112/1500 [00:00<00:10, 138.38it/s]  8%|▊         | 119/1500 [00:00<00:10, 137.53it/s]
+T2S Decoding EOS [152 -> 272]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' z. I practiced my voice again,']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 139.05it/s]  2%|▏         | 29/1500 [00:00<00:10, 139.53it/s]  3%|▎         | 44/1500 [00:00<00:10, 139.76it/s]  4%|▍         | 58/1500 [00:00<00:10, 139.03it/s]  5%|▍         | 72/1500 [00:00<00:10, 137.55it/s]  6%|▌         | 86/1500 [00:00<00:10, 137.35it/s]  7%|▋         | 100/1500 [00:00<00:10, 136.60it/s]  8%|▊         | 114/1500 [00:00<00:10, 135.99it/s]  8%|▊         | 121/1500 [00:00<00:10, 136.19it/s]
+T2S Decoding EOS [152 -> 274]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.003	3.764	0.509
+INFO:     127.0.0.1:54894 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!
+############ Segment Text ############
+Actual Input Target Text:
+.Oh, look who finally showed up. I was starting to think you'd forgotten how doors work, Barusu.
+Actual Input Target Text (after sentence segmentation):
+['Oh, look who finally showed up.', " I was starting to think you'd forgotten how doors work,", ' Barusu.']
+############ Extract Text BERT Features ############
+  0%|          | 0/3 [00:00<?, ?it/s]100%|██████████| 3/3 [00:00<00:00, 1771.24it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): [' Barusu.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:11, 134.88it/s]  2%|▏         | 28/1500 [00:00<00:10, 134.94it/s]  3%|▎         | 42/1500 [00:00<00:10, 134.71it/s]  4%|▎         | 56/1500 [00:00<00:10, 135.81it/s]  5%|▍         | 70/1500 [00:00<00:10, 135.48it/s]  6%|▌         | 84/1500 [00:00<00:10, 135.17it/s]  7%|▋         | 98/1500 [00:00<00:10, 134.73it/s]  7%|▋         | 112/1500 [00:00<00:10, 135.13it/s]  8%|▊         | 113/1500 [00:00<00:10, 133.70it/s]
+T2S Decoding EOS [152 -> 266]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): ['Oh, look who finally showed up.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 136.53it/s]  2%|▏         | 28/1500 [00:00<00:10, 135.18it/s]  3%|▎         | 42/1500 [00:00<00:10, 135.99it/s]  4%|▎         | 56/1500 [00:00<00:10, 135.58it/s]  5%|▍         | 70/1500 [00:00<00:10, 136.05it/s]  6%|▌         | 84/1500 [00:00<00:10, 135.73it/s]  6%|▌         | 91/1500 [00:00<00:10, 134.03it/s]
+T2S Decoding EOS [152 -> 244]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [" I was starting to think you'd forgotten how doors work,"]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 136.78it/s]  2%|▏         | 28/1500 [00:00<00:10, 135.89it/s]  3%|▎         | 42/1500 [00:00<00:10, 135.78it/s]  4%|▎         | 56/1500 [00:00<00:10, 135.39it/s]  5%|▍         | 70/1500 [00:00<00:10, 136.32it/s]  6%|▌         | 84/1500 [00:00<00:10, 135.61it/s]  7%|▋         | 98/1500 [00:00<00:10, 135.35it/s]  7%|▋         | 112/1500 [00:00<00:10, 135.06it/s]  8%|▊         | 126/1500 [00:00<00:10, 135.66it/s]  9%|▊         | 129/1500 [00:00<00:10, 134.39it/s]
+T2S Decoding EOS [152 -> 282]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.002	2.546	0.295
+INFO:     127.0.0.1:54898 - "POST /tts HTTP/1.1" 200 OK
+False False False
+Set seed to 42
+Parallel Inference Mode Enabled
+Bucket Processing Mode Enabled
+Actual Input Reference Text: Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!
+############ Segment Text ############
+Actual Input Target Text:
+It's alright. You don't have to apologize. I'll always be right here beside you, no matter what.
+Actual Input Target Text (after sentence segmentation):
+["It's alright.", " You don't have to apologize.", " I'll always be right here beside you,", ' no matter what.']
+############ Extract Text BERT Features ############
+  0%|          | 0/4 [00:00<?, ?it/s]100%|██████████| 4/4 [00:00<00:00, 2389.92it/s]
+############ 推理 ############
+Processed text from the frontend (per sentence): ["It's alright."]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 136.40it/s]  2%|▏         | 28/1500 [00:00<00:10, 135.32it/s]  3%|▎         | 42/1500 [00:00<00:10, 134.90it/s]  4%|▎         | 56/1500 [00:00<00:10, 136.05it/s]  5%|▍         | 70/1500 [00:00<00:10, 135.75it/s]  6%|▌         | 84/1500 [00:00<00:10, 135.31it/s]  6%|▋         | 95/1500 [00:00<00:10, 134.31it/s]
+T2S Decoding EOS [152 -> 248]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [' no matter what.']
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 137.56it/s]  2%|▏         | 28/1500 [00:00<00:10, 136.61it/s]  3%|▎         | 42/1500 [00:00<00:10, 136.94it/s]  4%|▎         | 56/1500 [00:00<00:10, 135.92it/s]  5%|▍         | 70/1500 [00:00<00:10, 135.45it/s]  6%|▌         | 84/1500 [00:00<00:10, 136.20it/s]  6%|▌         | 89/1500 [00:00<00:10, 134.17it/s]
+T2S Decoding EOS [152 -> 242]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [" You don't have to apologize."]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 138.07it/s]  2%|▏         | 28/1500 [00:00<00:10, 135.81it/s]  3%|▎         | 42/1500 [00:00<00:10, 134.98it/s]  4%|▎         | 56/1500 [00:00<00:10, 134.51it/s]  5%|▍         | 70/1500 [00:00<00:10, 135.79it/s]  6%|▌         | 84/1500 [00:00<00:10, 135.02it/s]  7%|▋         | 98/1500 [00:00<00:10, 134.23it/s]  7%|▋         | 107/1500 [00:00<00:10, 133.77it/s]
+T2S Decoding EOS [152 -> 260]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+Processed text from the frontend (per sentence): [" I'll always be right here beside you,"]
+############ Predict Semantic Token ############
+  0%|          | 0/1500 [00:00<?, ?it/s]  1%|          | 14/1500 [00:00<00:10, 135.85it/s]  2%|▏         | 28/1500 [00:00<00:10, 135.13it/s]  3%|▎         | 42/1500 [00:00<00:10, 135.24it/s]  4%|▎         | 56/1500 [00:00<00:10, 135.66it/s]  5%|▍         | 70/1500 [00:00<00:10, 135.05it/s]  6%|▌         | 84/1500 [00:00<00:10, 134.94it/s]  7%|▋         | 98/1500 [00:00<00:10, 134.98it/s]  7%|▋         | 112/1500 [00:00<00:10, 135.77it/s]  8%|▊         | 120/1500 [00:00<00:10, 134.04it/s]
+T2S Decoding EOS [152 -> 273]
+############ Synthesize Audio ############
+Parallel Synthesis in Progress...
+0.000	0.002	3.148	0.405
+INFO:     127.0.0.1:35764 - "POST /tts HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [719233]

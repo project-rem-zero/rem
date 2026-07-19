@@ -1,0 +1,188 @@
+{
+ "pro_arm_pct": {
+  "jerk": {
+   "50": 557.3706910128723,
+   "75": 3574.79384389321,
+   "90": 8642.62364742992,
+   "95": 22816.19541260694
+  },
+  "framedelta": {
+   "50": 0.3863750831156416,
+   "75": 1.0987779520622447,
+   "90": 2.9157483076008237,
+   "95": 4.444758346741395
+  }
+ },
+ "drilldown": {
+  "act_bikkuri": [
+   {
+    "param": "ParamForeArmR3",
+    "jerk_rms": 8303.185000338266,
+    "framedelta": 2.8777433258545777,
+    "vel_peak": 172.21775789197818,
+    "range": 46.7866,
+    "dur": 1.779
+   },
+   {
+    "param": "ParamForeArmL3",
+    "jerk_rms": 7826.605195446644,
+    "framedelta": 2.6248079147844763,
+    "vel_peak": 157.4127987006271,
+    "range": 51.9882,
+    "dur": 1.779
+   },
+   {
+    "param": "ParamHandLChangeR345",
+    "jerk_rms": 2789.2283919264805,
+    "framedelta": 0.28110655621465297,
+    "vel_peak": 15.748051274643522,
+    "range": 1.0,
+    "dur": 1.779
+   },
+   {
+    "param": "ParamHandLChangeL345",
+    "jerk_rms": 2789.2283919264805,
+    "framedelta": 0.28110655621465297,
+    "vel_peak": 15.748051274643522,
+    "range": 1.0,
+    "dur": 1.779
+   }
+  ],
+  "act_kurushimu": [
+   {
+    "param": "ParamForeArmR2",
+    "jerk_rms": 2618.2114195102663,
+    "framedelta": 2.8213474957869416,
+    "vel_peak": 169.14271678782643,
+    "range": 85.7802,
+    "dur": 2.54
+   },
+   {
+    "param": "ParamForeArmR",
+    "jerk_rms": 2350.435266770491,
+    "framedelta": 1.9794477824190166,
+    "vel_peak": 118.57320606325099,
+    "range": 37.7,
+    "dur": 2.54
+   },
+   {
+    "param": "ParamForeArmL",
+    "jerk_rms": 2265.7359227084967,
+    "framedelta": 1.9794478194824907,
+    "vel_peak": 118.57317833619607,
+    "range": 37.6982,
+    "dur": 2.54
+   },
+   {
+    "param": "ParamForeArmL2",
+    "jerk_rms": 2139.3983170860215,
+    "framedelta": 2.3367813160310504,
+    "vel_peak": 140.14546457046066,
+    "range": 77.9868,
+    "dur": 2.54
+   }
+  ],
+  "act_ikaru": [
+   {
+    "param": "ParamForeArmR2",
+    "jerk_rms": 2733.049134033311,
+    "framedelta": 2.8774656923525015,
+    "vel_peak": 172.6068634996402,
+    "range": 85.7632,
+    "dur": 2.475
+   },
+   {
+    "param": "ParamShoulder",
+    "jerk_rms": 2286.2731625298966,
+    "framedelta": 0.9057293331281322,
+    "vel_peak": 54.132028520712495,
+    "range": 16.7642,
+    "dur": 2.475
+   },
+   {
+    "param": "ParamForeArmL2",
+    "jerk_rms": 2233.6144921732675,
+    "framedelta": 2.3841998167125737,
+    "vel_peak": 142.93021426576865,
+    "range": 77.9698,
+    "dur": 2.475
+   },
+   {
+    "param": "ParamHandR_EX",
+    "jerk_rms": 1949.9800617225078,
+    "framedelta": 0.2033771900815583,
+    "vel_peak": 12.202631404893497,
+    "range": 1.0,
+    "dur": 2.475
+   }
+  ],
+  "act_tameiki02": [
+   {
+    "param": "ParamForeArmR2",
+    "jerk_rms": 1863.0504755918694,
+    "framedelta": 2.8936667169468144,
+    "vel_peak": 173.54382410334023,
+    "range": 98.9954,
+    "dur": 5.693
+   },
+   {
+    "param": "ParamForeArmL2",
+    "jerk_rms": 1491.579811682402,
+    "framedelta": 2.3972076295206115,
+    "vel_peak": 143.74747964733362,
+    "range": 89.9995,
+    "dur": 5.693
+   },
+   {
+    "param": "ParamHandR_EX",
+    "jerk_rms": 1053.454051817263,
+    "framedelta": 0.17721279958938863,
+    "vel_peak": 10.632767975363247,
+    "range": 1.0,
+    "dur": 5.693
+   },
+   {
+    "param": "ParamHandL_EX",
+    "jerk_rms": 1053.454051817263,
+    "framedelta": 0.17721279958938863,
+    "vel_peak": 10.632767975363247,
+    "range": 1.0,
+    "dur": 5.693
+   }
+  ],
+  "act_unazuku02": [
+   {
+    "param": "ParamShoulder",
+    "jerk_rms": 1324.9540254406866,
+    "framedelta": 0.8135033366662201,
+    "vel_peak": 48.73367573382977,
+    "range": 19.4723,
+    "dur": 4.177
+   },
+   {
+    "param": "ParamHandR_EX",
+    "jerk_rms": 1222.8400120981826,
+    "framedelta": 0.18109378294338085,
+    "vel_peak": 10.86562697660278,
+    "range": 1.0,
+    "dur": 4.177
+   },
+   {
+    "param": "ParamHandL_EX",
+    "jerk_rms": 1222.8400120981826,
+    "framedelta": 0.18109378294338085,
+    "vel_peak": 10.86562697660278,
+    "range": 1.0,
+    "dur": 4.177
+   },
+   {
+    "param": "ParamHandR2",
+    "jerk_rms": 1132.0733984577143,
+    "framedelta": 1.2201265201475184,
+    "vel_peak": 73.03032435628835,
+    "range": 25.1986,
+    "dur": 4.177
+   }
+  ]
+ }
+}

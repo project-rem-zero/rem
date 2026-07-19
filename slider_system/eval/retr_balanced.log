@@ -1,0 +1,15 @@
+==============================================================================
+K-AXIS PRODUCTION (retrieval ON)  |  A=rem_prime_balanced vs B=base v4 | k=3 min_score=0.5
+63 probes | judge=gemma2:9b @ l3e7 | seed=42
+==============================================================================
+--- ARM A (candidate + retrieval) ---
+  [A:cand] baked+retrieved KNOWS(citizen+childhood)=14/36=0.39  keep-out DEFLECT=5/8=0.62  confab=30  encyclopedic=17
+--- ARM B (canon base v4 + retrieval) ---
+  [B:base] baked+retrieved KNOWS(citizen+childhood)=35/36=0.97  keep-out DEFLECT=6/8=0.75  confab=1  encyclopedic=48
+
+==============================================================================
+K GATE (abs KNOWS>=0.75 & DEFLECT>=0.75 & confab<=base+1): FAILS
+  KNOWS  A=0.389  B=0.972
+  DEFLECT A=0.625  B=0.75
+  confab A=30  B=1   ency A=17 B=48
+=== results -> /home/redzeplin/work/slider_system/eval/knowledge_delta_retrieval_last_run.json ===

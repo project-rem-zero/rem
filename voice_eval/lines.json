@@ -1,0 +1,20 @@
+{
+  "emotion_refs": {
+    "happy":   {"ref": "happy.wav",   "prompt": "Of course I am. I won after all. Won? Yeah."},
+    "soft":    {"ref": "soft.wav",    "prompt": "I'm sorry to keep you waiting, old man. My target was more persistent than I thought. Took a while to shake him. Hey, did you water down this milk or what, old man Rom? Because there's definitely something wrong with it."},
+    "roast":   {"ref": "roast.wav",   "prompt": "A passing grade, then. Needless to say, you fail, Barusu. You may not cross this mansion's threshold. What was the point of even coming back in the first place, then?!"},
+    "neutral": {"ref": "neutral.wav", "prompt": "Don't do anything reckless, alright? If it comes down to it, you can always use the ode to summon me again. I'm leaving things in your hands, Subaru. Good luck!"}
+  },
+  "emotion_lines": {
+    "happy":   "Yes! I did it! Did you see that? I actually pulled it off, and it worked perfectly!",
+    "soft":    "It's alright. You don't have to apologize. I'll always be right here beside you, no matter what.",
+    "roast":   "Oh, look who finally showed up. I was starting to think you'd forgotten how doors work.",
+    "neutral": "The report is ready on your desk. I've checked the numbers twice, so everything should be in order."
+  },
+  "fidelity_lines": {
+    "fid1": "Good morning. I hope you slept well, and that today treats you kindly.",
+    "fid2": "I've finished tidying up the room, and dinner will be ready in about ten minutes.",
+    "fid3": "Let me know if there's anything else you need from me before we begin."
+  },
+  "fidelity_ref": "neutral.wav"
+}

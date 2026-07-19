@@ -1,0 +1,178 @@
+{
+  "pass_name": "rem_bd1v2",
+  "pass_label": "v2",
+  "cur_label": "rem_enp3 v2 (live)",
+  "assessment1_fidelity": {
+    "n_real_centroid": 50,
+    "same_speaker_baseline": {
+      "mean": 0.8687,
+      "min": 0.7417,
+      "max": 0.9482,
+      "n": 25
+    },
+    "diff_speaker_baseline_mekahime": {
+      "mean": 0.732,
+      "n": 15
+    },
+    "current": {
+      "per_fid_line": {
+        "fid1": 0.8908,
+        "fid2": 0.9033,
+        "fid3": 0.8727
+      },
+      "fid_mean": 0.8889,
+      "all_synth_mean": 0.8802
+    },
+    "pass": {
+      "per_fid_line": {
+        "fid1": 0.9146,
+        "fid2": 0.9003,
+        "fid3": 0.8699
+      },
+      "fid_mean": 0.8949,
+      "all_synth_mean": 0.8924
+    }
+  },
+  "assessment2_emotion": {
+    "current": {
+      "happy": {
+        "dur": 3.84,
+        "voiced_frac": 0.4,
+        "f0_med": 292.9,
+        "range_st": 3.0,
+        "cv": 0.053,
+        "int_dyn_db": 51.9,
+        "transcript": "Let's go. Let's go.  Let's go. Let's go.",
+        "wer": 1.0
+      },
+      "soft": {
+        "dur": 10.56,
+        "voiced_frac": 0.56,
+        "f0_med": 272.5,
+        "range_st": 4.4,
+        "cv": 0.1,
+        "int_dyn_db": 36.5,
+        "transcript": "Ah, there's something wrong with it, it's alright.  Because there's something wrong with it, you don't have to apologize.  I'll always be right here beside you, no matter what.",
+        "wer": 0.706
+      },
+      "roast": {
+        "dur": 5.88,
+        "voiced_frac": 0.48,
+        "f0_med": 280.8,
+        "range_st": 5.1,
+        "cv": 0.103,
+        "int_dyn_db": 48.5,
+        "transcript": "Ah, look who finally showed up. I was starting to think you've forgotten how doors work.",
+        "wer": 0.125
+      },
+      "neutral": {
+        "dur": 14.74,
+        "voiced_frac": 0.55,
+        "f0_med": 280.0,
+        "range_st": 4.8,
+        "cv": 0.127,
+        "int_dyn_db": 51.1,
+        "transcript": "I'm leading things in your hands, Subaru.  Have luck to report this video on your desk.  I'm making things in your hands, Subaru.  This luck, I checked the numbers twice.  I'm leading things in your hands, Subaru.  This luck, so everything should be in order.",
+        "wer": 1.722
+      }
+    },
+    "pass": {
+      "happy": {
+        "dur": 3.68,
+        "voiced_frac": 0.42,
+        "f0_med": 292.7,
+        "range_st": 4.4,
+        "cv": 0.143,
+        "int_dyn_db": 51.8,
+        "transcript": "Bye, fun, bye, fun.  I hate work after all.",
+        "wer": 0.941
+      },
+      "soft": {
+        "dur": 10.92,
+        "voiced_frac": 0.43,
+        "f0_med": 269.6,
+        "range_st": 4.3,
+        "cv": 0.079,
+        "int_dyn_db": 61.2,
+        "transcript": "It's alright. You don't have to apologize.  Because there's definitely something wrong with it.  I'll always be right here beside you.  No matter what.",
+        "wer": 0.412
+      },
+      "roast": {
+        "dur": 7.76,
+        "voiced_frac": 0.56,
+        "f0_med": 321.4,
+        "range_st": 8.1,
+        "cv": 0.141,
+        "int_dyn_db": 53.0,
+        "transcript": "It's the fun of these and coming back in the first place.  Even coming back in the first place then, I was starting to think you've forgotten how doors work.",
+        "wer": 1.312
+      },
+      "neutral": {
+        "dur": 13.98,
+        "voiced_frac": 0.54,
+        "f0_med": 281.1,
+        "range_st": 4.9,
+        "cv": 0.086,
+        "int_dyn_db": 52.6,
+        "transcript": "I'm leaving things in your hands, Subaru, that work. The report is ready on your desk.  I'm leaving things in your hands, Subaru, to fuck I've checked the numbers twice.  I'm leaving things in your hands, Subaru, that work so everything should be in order.",
+        "wer": 1.5
+      }
+    },
+    "pass_distinctness": {
+      "f0_med_spread_hz": 51.8,
+      "range_st_spread": 3.8
+    },
+    "current_distinctness": {
+      "f0_med_spread_hz": 20.4,
+      "range_st_spread": 2.1
+    },
+    "pass_sweetspot_flags": {
+      "happy": "flat(<10ST),garble(WER=0.941)",
+      "soft": "flat(<10ST),garble(WER=0.412)",
+      "roast": "squeaky(>300Hz),flat(<10ST),garble(WER=1.312)",
+      "neutral": "flat(<10ST),garble(WER=1.5)"
+    },
+    "current_sweetspot_flags": {
+      "happy": "flat(<10ST),garble(WER=1.0)",
+      "soft": "flat(<10ST),garble(WER=0.706)",
+      "roast": "flat(<10ST)",
+      "neutral": "flat(<10ST),garble(WER=1.722)"
+    }
+  },
+  "assessment3_mekahime": {
+    "mekahime_raw": {
+      "n": 48,
+      "f0_med_median": 248.0,
+      "range_st_median": 28.9,
+      "cv_median": 0.515,
+      "note": "raw json incl. male-interviewer contamination; README states Amika's clean expressive range ~15-18 ST, median ~251 Hz, cv ~0.5"
+    },
+    "clean_anchor": {
+      "range_st": 16.5,
+      "f0_med": 251.0,
+      "cv": 0.5
+    },
+    "pass_gap_per_emotion": {
+      "happy": {
+        "range_st_gap": -12.1,
+        "f0_med_gap_hz": 41.7,
+        "cv_gap": -0.357
+      },
+      "soft": {
+        "range_st_gap": -12.2,
+        "f0_med_gap_hz": 18.6,
+        "cv_gap": -0.421
+      },
+      "roast": {
+        "range_st_gap": -8.4,
+        "f0_med_gap_hz": 70.4,
+        "cv_gap": -0.359
+      },
+      "neutral": {
+        "range_st_gap": -11.6,
+        "f0_med_gap_hz": 30.1,
+        "cv_gap": -0.414
+      }
+    }
+  }
+}

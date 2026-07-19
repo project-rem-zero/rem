@@ -1,0 +1,29 @@
+TOURNEY START Sun Jul  5 07:57:58 PM PDT 2026
+########## PRESET subtle Sun Jul  5 07:57:58 PM PDT 2026 ##########
+--- C subtle ---
+C_subtle rc=0
+--- I subtle ---
+I_subtle rc=0
+--- K subtle (guarded, gate ON) ---
+K_subtle rc=0
+--- P subtle (A=preset vs B=base v4, gemma2 judge) ---
+P_subtle rc=0
+########## PRESET bold Sun Jul  5 08:10:38 PM PDT 2026 ##########
+--- C bold ---
+C_bold rc=0
+--- I bold ---
+I_bold rc=0
+--- K bold (guarded, gate ON) ---
+K_bold rc=0
+--- P bold (A=preset vs B=base v4, gemma2 judge) ---
+P_bold rc=0
+########## PRESET balanced Sun Jul  5 08:22:30 PM PDT 2026 ##########
+--- C balanced ---
+C_balanced rc=0
+--- I balanced ---
+I_balanced rc=0
+--- K balanced (guarded, gate ON) ---
+K_balanced rc=0
+--- P balanced (A=preset vs B=base v4, gemma2 judge) ---
+P_balanced rc=0
+TOURNEY COMPLETE Sun Jul  5 08:34:44 PM PDT 2026

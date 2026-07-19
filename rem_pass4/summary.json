@@ -1,0 +1,23 @@
+{
+  "unique_videos": 4,
+  "dup_videos_skipped": 0,
+  "segs_total": 379,
+  "kept": 26,
+  "rej_short": 10,
+  "rej_sim": 331,
+  "rej_transcript": 6,
+  "rej_duptext": 6,
+  "total_minutes": 4.39,
+  "sim_thresh": 0.82,
+  "rej_sim_score_mean": 0.707,
+  "rej_sim_score_max": 0.82,
+  "kept_sim_min": 0.82,
+  "kept_sim_mean": 0.837,
+  "kept_sim_max": 0.87,
+  "video_ids_used": [
+    "5nJsn4RCMT4",
+    "VxzqUk7MWm8",
+    "fvzfxQWjXDw",
+    "tlSr8H1d4Gs"
+  ]
+}

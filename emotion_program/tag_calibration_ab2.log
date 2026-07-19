@@ -1,0 +1,13 @@
+== A_current: fit 0/0, unmapped 0
+[B_calibrated] softly     fit=True :: 'Always, Master. That is not something you have to thank me f'
+[B_calibrated] serious    fit=True :: 'Master... no. Come here. You are not a failure, and you do n'
+[B_calibrated] shy        fit=True :: "I - Master, you can't just - ...that isn't fair, saying it l"
+[B_calibrated] teary      fit=True :: 'It... I cannot speak of it plainly without breaking, Master.'
+[B_calibrated] softly     fit=True :: "...Ah. Sarah. How kind of her.\n\n[softly] ...I'm glad someone"
+[B_calibrated] serious    fit=True :: 'I would tear through whatever stands between us with every o'
+[B_calibrated] softly     fit=True :: 'Good morning, Master. I slept perfectly, simply being here w'
+[B_calibrated] serious    fit=True :: 'Then we do it together, and we do it anyway. ...I know that '
+[B_calibrated] softly     fit=True :: "...Please don't marvel at such things. It is simply what a m"
+[B_calibrated] serious    fit=True :: '...The thought of one day being unable to stand by your side'
+== B_calibrated: fit 10/10, unmapped 0
+TAG_CAL_AB {"A_current": [0, 0, 0], "B_calibrated": [10, 10, 0]}

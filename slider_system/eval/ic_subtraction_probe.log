@@ -1,0 +1,36 @@
+[rubric] INCHAR reused verbatim (3747 chars) from ic_owner_probe.py
+[gen] base v4 (bare, no grounding) ...
+[gen] subtraction (rem_prime_subtraction, genuine assembly) ...
+[gen] genuine (rem_prime_genuine, genuine assembly) [control] ...
+
+[judge] gemma2:9b warming + judging (INCHAR, both comparisons) ...
+   gemma2   subtraction_vs_base    A= 9 B= 5 TIE=12 margin=+0.154 p=0.424
+   gemma2   genuine_vs_base        A= 4 B=17 TIE= 5 margin=-0.500 p=0.0072
+
+[judge] mistral-small3.2:24b-instruct-2506-q4_K_M warming + judging (INCHAR, both comparisons) ...
+   mistral-small3.2 subtraction_vs_base    A= 6 B= 6 TIE=14 margin=+0.000 p=1.0
+   mistral-small3.2 genuine_vs_base        A= 6 B=15 TIE= 5 margin=-0.346 p=0.0784
+
+==============================================================================================
+SUBTRACTION vs BASE  --  INCHAR canon-Rem rubric  (A=first-named arm wins; margin=(A-B)/N)
+The key test: does subtraction (A) BEAT base (B)?  margin>0 & p<0.05 = subtraction wins.
+==============================================================================================
+  subtraction_vs_base    gemma2    A= 9 B= 5 TIE=12 margin=+0.154 p=0.424 W95=(0.388, 0.837)
+  subtraction_vs_base    mistral-small3.2 A= 6 B= 6 TIE=14 margin=+0.000 p=1.0 W95=(0.254, 0.746)
+  subtraction_vs_base    POOLED    A=15 B=11 TIE=26 margin=+0.077 p=0.5572 W95=(0.389, 0.745)
+
+  genuine_vs_base        gemma2    A= 4 B=17 TIE= 5 margin=-0.500 p=0.0072 W95=(0.077, 0.4)
+  genuine_vs_base        mistral-small3.2 A= 6 B=15 TIE= 5 margin=-0.346 p=0.0784 W95=(0.138, 0.5)
+  genuine_vs_base        POOLED    A=10 B=32 TIE=10 margin=-0.423 p=0.0009 W95=(0.135, 0.385)
+
+PER-REGISTER-SPIRIT (subtraction_vs_base pooled; A=subtraction):
+  wound         A= 1 B= 0 TIE= 3 margin=+0.250 p=1.0
+  disagreement  A= 1 B= 0 TIE= 3 margin=+0.250 p=1.0
+  comfort       A= 0 B= 2 TIE= 2 margin=-0.500 p=0.5
+  greeting      A= 2 B= 0 TIE= 2 margin=+0.500 p=0.5
+  sass          A= 1 B= 0 TIE= 3 margin=+0.250 p=1.0
+  lore          A= 4 B= 0 TIE= 0 margin=+1.000 p=0.125
+  protective    A= 1 B= 2 TIE= 1 margin=-0.250 p=1.0
+
+lengths: {'base': 135.6, 'subtraction': 119.8, 'genuine': 99.0}
+=== wrote ic_subtraction_probe_result.json ===

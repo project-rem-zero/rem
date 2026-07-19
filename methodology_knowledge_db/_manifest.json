@@ -1,0 +1,29 @@
+{
+  "db": "methodology_knowledge_db",
+  "description": "Build methodology for Rem: how to RUN an eval-driven build of an AI companion well. Additive reference research; no live config changed.",
+  "date": "2026-06-27",
+  "entries": [
+    {"file": "entries/01-eval-driven-development.md", "title": "Eval-Driven Development — Build the Measuring Stick Before the Feature", "category": "eval-driven", "tags": ["measure-first", "regression-set", "error-analysis", "iterate-loop"], "status": "adopted", "date": "2026-06-27"},
+    {"file": "entries/02-llm-as-a-judge-methodology.md", "title": "LLM-as-a-Judge — How to Run It So the Verdict Is Trustworthy", "category": "llm-judge", "tags": ["pairwise", "pointwise", "bias-mitigation", "agreement", "mt-bench"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/03-ablation-discipline.md", "title": "Ablation Discipline — Change One Variable, Attribute the Gain Honestly", "category": "ablation", "tags": ["one-variable", "confounds", "negative-control", "seeds", "attribution"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/04-benchmarking-against-prior-art.md", "title": "Benchmarking Against Prior Art — Pick Fair Baselines, Reproduce Honestly", "category": "benchmarking", "tags": ["baselines", "fair-comparison", "contamination", "mekahime-benchmark"], "status": "adopted", "date": "2026-06-27"},
+    {"file": "entries/05-research-before-build-living-kb.md", "title": "Research-Before/After-Each-Step + a Living, Cited Knowledge Base", "category": "methodology", "tags": ["literature-review", "living-kb", "citation-discipline", "knowledge-capture"], "status": "adopted", "date": "2026-06-27"},
+    {"file": "entries/06-confirmation-bias-guardrails.md", "title": "Guarding Against Confirmation Bias — Read the Data, Don't Back-Fill the Conclusion", "category": "methodology", "tags": ["confirmation-bias", "cherry-picking", "pre-registration", "stop-signs"], "status": "verified", "date": "2026-06-27"},
+    {"file": "entries/07-objective-measurement-subjective.md", "title": "Turning \"Feels Alive\" Into Numbers — Objective Measurement of Subjective Qualities", "category": "methodology", "tags": ["quantify-vibes", "prosody-acoustics", "motion-metrics", "mos-mushra", "calibration"], "status": "adopted", "date": "2026-06-27"},
+    {"file": "entries/08-reproducibility-experiment-tracking.md", "title": "Reproducibility & Experiment Tracking for a Solo Build", "category": "methodology", "tags": ["seeds", "versioned-config", "run-logs", "manifests", "tracking"], "status": "evaluate", "date": "2026-06-27"},
+    {"file": "entries/09-human-eval-owner-as-judge.md", "title": "Human Eval & Preference Data — Owner-as-Judge, Blind, Small-N", "category": "methodology", "tags": ["human-eval", "blind-ab", "n-of-1", "inter-rater", "structured-rubric"], "status": "adopted", "date": "2026-06-27"},
+    {"file": "entries/10-speculative-eval-first-rejected.md", "title": "Speculative Eval-First & Pass-Rate Chasing — REJECTED Anti-Patterns", "category": "eval-driven", "tags": ["anti-pattern", "rejected", "error-analysis-first", "goodhart"], "status": "rejected", "date": "2026-06-27"}
+  ],
+  "index_lines": [
+    "01 [eval-driven/adopted] Eval-Driven Development — build the eval/scorecard before the change; error-analysis-first; regression sets; don't chase pass rate.",
+    "02 [llm-judge/verified] LLM-as-a-Judge — pairwise vs pointwise, position/verbosity/self-enhancement bias + fixes, MT-Bench >80% agreement, length-control 0.94→0.98; verify judge↔owner agreement.",
+    "03 [ablation/verified] Ablation discipline — one variable at a time, negative controls + seeds + declared tuning budget; the rem_bd1 base-vs-data confound caught.",
+    "04 [benchmarking/adopted] Benchmarking vs prior art — fair baselines, full comparison spec, contamination inflation ~10.8%; MekaHime + previous-version through one harness; clean reference sets.",
+    "05 [methodology/adopted] Research-before-build + living cited KB — literature review then build, capture failures, cite-or-it's-an-impression; the five sibling DBs.",
+    "06 [methodology/verified] Confirmation-bias guardrails — pre-commit the decision rule, read the whole data, count-mismatch = stop sign; the owner's coin (Molon Labe) lesson.",
+    "07 [methodology/adopted] Objective measurement of subjective qualities — prosody/motion numbers as proxies calibrated to owner blind ground truth; pick a domain-valid proxy (jerk_rms not SPARC).",
+    "08 [methodology/evaluate] Reproducibility & experiment tracking — log seed/config/data/env per run; lightweight run.json + runs.csv; gaps: seed-pinning, single run index.",
+    "09 [methodology/adopted] Human eval / owner-as-judge — blind, randomized, structured (κ 0.04→0.52), binary; N=1 is the spec, calibrate auto-metrics to carry his taste.",
+    "10 [eval-driven/rejected] Rejected: speculative eval-first (imagined failures) & pass-rate chasing; a too-easy green metric is the tell — harden it."
+  ]
+}

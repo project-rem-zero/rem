@@ -1,0 +1,8 @@
+{
+  "A_is": "rem_prime",
+  "B_is": "rem_prime_balanced",
+  "candidates": [
+    "rem_prime",
+    "rem_prime_balanced"
+  ]
+}

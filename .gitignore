@@ -1,0 +1,17 @@
+*.wav
+*.mp3
+*.flac
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.npy
+*.mp4
+.env
+*.key
+.anthropic_key
+*.enc.yaml
+__pycache__/
+*.pyc

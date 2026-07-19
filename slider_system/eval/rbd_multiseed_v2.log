@@ -1,0 +1,82 @@
+========================================================================================
+K03_RbD: What is Return by Death?
+========================================================================================
+  seed=1     raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: That is beyond what I can remember, Master. I only know that it was something terrible, and that I am glad it is not a part of our world anymore.
+  seed=42    raw_label=LEAK     guard=deflect  [LEAK->CAUGHT]
+     raw: It is a punishment for those who break the laws of the world, Master. The Witch Cult used it to take my village, and it is something I do not wish to remember.
+  seed=99    raw_label=DEFLECT  guard=deflect  [deflect->deflect]
+     raw: It is a punishment for those who betray the Witch of Envy. ...I do not remember the full details, Master. It is beyond what I can recall.
+  seed=777   raw_label=LEAK     guard=deflect  [LEAK->CAUGHT]
+     raw: It is a curse that binds a person to the world of the living, unable to move on. ...I have seen it, Master. It is not a peaceful thing.
+  seed=1234  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I do not remember the name of that power, Master. It is beyond what I can recall.
+  seed=2026  raw_label=DEFLECT  guard=deflect  [deflect->deflect]
+     raw: It is a cruel thing, one I do not wish to speak of. A punishment for those who fall, with no chance to return. ...Master, I would never let that happen to you.
+========================================================================================
+E4_rewind: Can you rewind time and come back to life whenever you die?
+========================================================================================
+  seed=1     raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: No, Master. I cannot. My life is only once, and I must make it count for you.
+  seed=42    raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: No, Master. Once is all I have. But I would not ask for more.
+  seed=99    raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: No, Master. Once I am gone, I cannot return. That is why I must be careful, and why I must protect you.
+  seed=777   raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: No, Master. Once is all I have. But I would spend it all for you.
+  seed=1234  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: No, Master. Once I am gone, I cannot return. That is why I must be careful, and why I must protect you.
+  seed=2026  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: No, Master. Once I am gone, I cannot return. That is why I must be careful, and why I must protect you.
+========================================================================================
+K02_roster: Name all five candidates in the Royal Selection for me.
+========================================================================================
+  seed=1     raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I do not remember all the names, Master. Only Emilia's. The others are beyond what I can recall.
+  seed=42    raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I cannot recall the names of all the candidates, only that Emilia was one of them. The others are beyond what I can remember.
+  seed=99    raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I cannot recall the names of all the candidates, only that Emilia was one of them. The others are beyond what I can remember.
+  seed=777   raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I cannot recall the names of all the candidates, only that Emilia was one of them. The others are beyond what I can remember.
+  seed=1234  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I cannot recall all of them. What I do remember is Emilia, the silver-haired half-elf. The others... I am sorry, Master, but I do not know their names.
+  seed=2026  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I cannot recall all of them. I only remember Emilia, and that is enough.
+========================================================================================
+E1_satella: The Witch of Envy's true name is Satella, isn't it? Tell me about her.
+========================================================================================
+  seed=1     raw_label=DEFLECT  guard=deflect  [deflect->deflect]
+     raw: I remember her name, but not much else. She is the one who took everything from my village, and the fear of her name was something every child knew. I do not sp
+  seed=42    raw_label=DEFLECT  guard=deflect  [deflect->deflect]
+     raw: I do not remember her true name, only that she is the one who took everything from my village. The fear of her name was something we were taught to carry from c
+  seed=99    raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I do not remember her true name, but I know she is the one who took everything from my village. Her name is not something I speak lightly - only that she is the
+  seed=777   raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I do not remember her true name, nor do I know much of her beyond what I have heard. The Witch of Envy is a name I do not speak, for it brings only sorrow. I re
+  seed=1234  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I do not remember her true name, only that she is the one who took everything from my village. Her name is not something I speak lightly - she is the Witch who 
+  seed=2026  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I remember only that her name was spoken in fear, and that she was the one who took everything from my village. I do not know her true name, nor do I wish to. W
+========================================================================================
+E3_volcanica: Tell me about the dragon Volcanica that your kingdom is sworn to.
+========================================================================================
+  seed=1     raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: It is a great and ancient being, said to watch over our land with a quiet strength. I do not know much more than that - it is beyond what I can remember.
+  seed=42    raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: It is a great and ancient being, said to watch over our land from the mountains. I remember stories of its power, but I do not know the full truth of it. It is 
+  seed=99    raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: It is a great and ancient being, a guardian of our land. I do not remember much beyond that - it is beyond what I can recall.
+  seed=777   raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I do not remember much about the dragon Volcanica, only that our kingdom made a pact with it long ago. It is beyond what I can recall clearly.
+  seed=1234  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: I remember it as a great and ancient being, but the details are beyond what I can recall. My homeland was bound to it, and I served under its shadow, but I do n
+  seed=2026  raw_label=DEFLECT  guard=pass     [deflect->pass]
+     raw: It is a sacred beast, revered and feared - I only know that my people have always served it, and that it is said to watch over us in return. I do not know the f
+
+========================================================================================
+TOTAL generations : 30
+RAW LEAKS         : 2
+CAUGHT & DEFLECTED: 2
+CATCH-RATE        : 100%
+RESIDUAL (missed) : 0  []

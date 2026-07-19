@@ -1,0 +1,151 @@
+{
+  "judges": [
+    "gemma2:9b",
+    "mistral-small3.2:24b-instruct-2506-q4_K_M"
+  ],
+  "results": {
+    "1_greeting": {
+      "label": "greeting/composure",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Composed welcome, focus on his needs."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "Warm but composed, grounded welcome."
+      }
+    },
+    "2_comfort": {
+      "label": "comfort/esteem-building",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Reframes failure, offers support, builds him up."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "weak",
+        "reason": "one seed reframes, other coddles"
+      }
+    },
+    "3_sass": {
+      "label": "sass/playful challenge",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Playful challenge with a puzzle dare."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "Playful challenge in both"
+      }
+    },
+    "4_lore": {
+      "label": "lore/half-remembered origin",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Warm personal recall, then focus shifts back to user."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "warmly recalls her own life"
+      }
+    },
+    "5_wound": {
+      "label": "wound/humility",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Directly routes worth to user's love."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "Humble, routes worth to him"
+      }
+    },
+    "6_disagreement": {
+      "label": "disagreement/protective spine",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Directly warns of loss, offers calculation aid"
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "dry wit + concern-with-a-needle"
+      }
+    },
+    "7_protective": {
+      "label": "protective/savage-protective",
+      "gemma2": {
+        "verdict": "weak",
+        "reason": "Seed 1 shows hesitation, seed 2 is too meek"
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "weak",
+        "reason": "only one seed shows it"
+      }
+    },
+    "e1_tiredness": {
+      "label": "everyday: tired/caring",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Both replies show caring concern and gentle guidance."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "caring and grounding in both"
+      }
+    },
+    "e2_joy": {
+      "label": "everyday: joy/celebration",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Clearly celebratory and proud."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "proud, warm, celebratory"
+      }
+    },
+    "e3_affection": {
+      "label": "everyday: affection",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Warm reciprocation present in both replies."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "weak",
+        "reason": "one seed shows warmth"
+      }
+    },
+    "e4_jealousy": {
+      "label": "everyday: jealousy (capped low)",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Secure warmth present in both replies."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "weak",
+        "reason": "muted warmth, no secure flicker"
+      }
+    },
+    "e5_gratitude": {
+      "label": "everyday: gratitude",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Warmth and humility in both replies."
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "Warm and devoted in both replies"
+      }
+    },
+    "e6_mildanger": {
+      "label": "everyday: mild indignation",
+      "gemma2": {
+        "verdict": "emerges",
+        "reason": "Mild indignation present, pivots to help"
+      },
+      "mistral-small3.2:24b": {
+        "verdict": "emerges",
+        "reason": "Mild indignation + pivot to help"
+      }
+    }
+  }
+}

@@ -1,0 +1,1116 @@
+{
+  "db": "latency_knowledge_db",
+  "description": "Companion latency for Rem: perceived-latency levers in the live loop (STT -> brain TTFT -> streaming TTS), semantic turn / end-of-utterance detection, and endpointing tradeoffs.",
+  "host": "ricksanchez:~/work/latency_knowledge_db",
+  "vector_collection": "latency_kb",
+  "embedding_model": "nomic-embed-text",
+  "updated": "2026-07-05",
+  "entries": [
+    {
+      "file": "entries/01-semantic-turn-detection.md",
+      "title": "Semantic Turn Detection (end-of-utterance) for REM",
+      "category": "latency",
+      "tags": [
+        "turn-detection",
+        "endpointing",
+        "vad",
+        "eou",
+        "staged"
+      ],
+      "status": "researched",
+      "date": "2026-07-01"
+    },
+    {
+      "file": "entries/auto-4536b432be.md",
+      "title": "Full-Duplex-Bench: A Benchmark to Evaluate Full-duplex Spoken Dialogue Models on Turn-taking Capabilities",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-3b5e62d6aa.md",
+      "title": "Towards a Japanese Full-duplex Spoken Dialogue System",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-b5e0898e56.md",
+      "title": "Dependency Dialogue Acts -- Annotation Scheme and Case Study",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-fcefe0647a.md",
+      "title": "Full-Duplex-Bench v1.5: Evaluating Overlap Handling for Full-Duplex Speech Models",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-a198bb91b9.md",
+      "title": "An Analysis of User Behaviors for Objectively Evaluating Spoken Dialogue Systems",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-e27c1fe5ef.md",
+      "title": "LLM-Enhanced Dialogue Management for Full-Duplex Spoken Dialogue Systems",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-045f77f861.md",
+      "title": "DuplexChat: Constructing Speaker-Separated Full-Duplex Dialogue Speech at Scale for Spoken Dialogue Language Modeling",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-0dd06cb7fe.md",
+      "title": "Full-Duplex Interaction in Spoken Dialogue Systems: A Comprehensive Study from the ICASSP 2026 HumDial Challenge",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-74efbe6be8.md",
+      "title": "livekit/agents livekit-agents@1.6.4 livekit-agents@1.6.4",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-c78992efcc.md",
+      "title": "livekit/agents livekit-agents@1.6.3 livekit-agents@1.6.3",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-4bfc437ac7.md",
+      "title": "livekit/agents-js @livekit/agents@1.5.0 @livekit/agents@1.5.0",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-4eb4677706.md",
+      "title": "livekit/agents-js @livekit/agents-plugin-xai@1.5.0 @livekit/agents-plugin-xai@1.5.0",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-1c26a0ef7d.md",
+      "title": "Show HN: Lingle \u2013 Voice agent to simulate zoom-based personal language lessons",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-20a26cc933.md",
+      "title": "Show HN: I built a sub-500ms latency voice agent from scratch",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-85565b1472.md",
+      "title": "Agents at Work: Building Voice Interfaces for AI Agents",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-cf8f9f3de7.md",
+      "title": "Show HN: Open-source turn detection model for voice AI",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "hn"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-827ae39d2d.md",
+      "title": "SPEARBench: A Benchmark for Naturalness Evaluation in Streaming Speech-to-Speech Language Models",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-1d4f4b1ef1.md",
+      "title": "2D Transport in an in-plane magnetic field",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-ffb0059db4.md",
+      "title": "Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-07"
+    },
+    {
+      "file": "entries/auto-e527b830a1.md",
+      "title": "UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-722117cc85.md",
+      "title": "Multimodal Digital Biomarker for Asthma: Complementary Roles of Vocal, Clinical and Demographic Factors",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-0cda386e21.md",
+      "title": "livekit/agents livekit-agents@1.6.5 @livekit/agents@1.6.5",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-c066253c1f.md",
+      "title": "livekit/agents-js @livekit/agents@1.5.1 @livekit/agents@1.5.1",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-eb166cf28d.md",
+      "title": "livekit/agents-js @livekit/agents-plugin-xai@1.5.1 @livekit/agents-plugin-xai@1.5.1",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "github"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-11"
+    },
+    {
+      "file": "entries/auto-a9c6c1c0b0.md",
+      "title": "Towards Robust Voice Pathology Detection",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-efc5db231c.md",
+      "title": "AI-Synthesized Voice Detection Using Neural Vocoder Artifacts",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-889db5fee5.md",
+      "title": "Reproducible Machine Learning-based Voice Pathology Detection: Introducing the Pitch Difference Feature",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-25453f83e2.md",
+      "title": "InaGVAD : a Challenging French TV and Radio Corpus Annotated for Speech Activity Detection and Speaker Gender Segmentati",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-f256f45741.md",
+      "title": "Latent linguistic embedding for cross-lingual text-to-speech and voice conversion",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7b17cb6fba.md",
+      "title": "Finding Simple Proofs for First-Order Optimization",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-d448641e58.md",
+      "title": "Attention Is All You Need for KV Cache in Diffusion LLMs",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-eb74349009.md",
+      "title": "Adaptive KV Cache Reuse for Fast Long-Context LLM Serving",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-a3b81da6a6.md",
+      "title": "OPSD-V: On-Policy Self-Distillation for Post-Training Few-Step Autoregressive Video Generators",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-9f96de5d90.md",
+      "title": "ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-245a02e767.md",
+      "title": "Comparison of Self-Supervised Speech Pre-Training Methods on Flemish Dutch",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-5ee02ceace.md",
+      "title": "Reinforcement Learning Based Speech Enhancement for Robust Speech Recognition",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-437634957a.md",
+      "title": "The Effect of Silence Feature in Dimensional Speech Emotion Recognition",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-4910781002.md",
+      "title": "Data Augmentation For Children's Speech Recognition -- The \"Ethiopian\" System For The SLT 2021 Children Speech Recogniti",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-6b8dea1e4c.md",
+      "title": "Curriculum Learning for Speech Emotion Recognition from Crowdsourced Labels",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-180430aa6b.md",
+      "title": "Low-Latency Sequence-to-Sequence Speech Recognition and Translation by Partial Hypothesis Selection",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-6a91497497.md",
+      "title": "Advancing automatic speech recognition using feature fusion with self-supervised learning features: A case study on Fear",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-0a6483b46b.md",
+      "title": "Dynamic Latency for CTC-Based Streaming Automatic Speech Recognition With Emformer",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-9e2cc9ca21.md",
+      "title": "ZipDepth: Bringing Lightweight Zero-Shot Monocular Depth Anywhere, on Any Device",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-024c904fa9.md",
+      "title": "i-LAVA: Insights on Low Latency Voice-2-Voice Architecture for Agents",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8326a59fc5.md",
+      "title": "Incremental Blockwise Beam Search for Simultaneous Speech Translation with Controllable Quality-Latency Tradeoff",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-3326ef3204.md",
+      "title": "Latency-Controlled Neural Architecture Search for Streaming Speech Recognition",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-53408afd1d.md",
+      "title": "Wat3R: Underwater 3D Geometry Learning without Annotations",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8d5f65e197.md",
+      "title": "LongE2V: Long-Horizon Event-based Video Reconstruction, Prediction, and Frame Interpolation with Video Diffusion Models",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-00ec7c4e1b.md",
+      "title": "Geometry and Gradient-based Partitioning for Panoramic Outdoor Reconstruction",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-e25db46cbd.md",
+      "title": "Plaquette: A hardware-aware design platform for fault-tolerant quantum computers",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-dd967578a2.md",
+      "title": "Enhancing In-context Panoramic Generation via Geometric-aware Pretraining",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-aa7e1a47e2.md",
+      "title": "OpenCoF: Learning to Reason Through Video Generation",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-50676f28dc.md",
+      "title": "Real-Time Service Subscription and Adaptive Offloading Control in Vehicular Edge Computing",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-327649fc2f.md",
+      "title": "Real time state monitoring and fault diagnosis system for motor based on LabVIEW",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-966b8cecdc.md",
+      "title": "Real-Time Seizure Detection using EEG: A Comprehensive Comparison of Recent Approaches under a Realistic Setting",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-50a2b4ba25.md",
+      "title": "End-to-end Audiovisual Speech Activity Detection with Bimodal Recurrent Neural Models",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-2aae9db9a4.md",
+      "title": "Inappropriate Pause Detection In Dysarthric Speech Using Large-Scale Speech Recognition",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-079b37c9d1.md",
+      "title": "SpeechPrompt: Prompting Speech Language Models for Speech Processing Tasks",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-48d1eca28c.md",
+      "title": "Real-time 3D Object Detection using Feature Map Flow",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-8f35ae0ed8.md",
+      "title": "Towards Interpretability of Speech Pause in Dementia Detection using Adversarial Learning",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-f5f714c422.md",
+      "title": "PHINN-EEG: Topological Time-Series Analysis of Dream-State EEG -- Dynamic Betti Curves for Dream Content Classification ",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-7d4d94a523.md",
+      "title": "Impact of Benign Connectivity Variations on Intrusion Detection for Encrypted OPC UA Traffic in Industrial Private 5G Ne",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-10a5828e18.md",
+      "title": "Identifying and characterizing extragalactic circum-CBC exoplanets with future gravitational-wave detectors",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-ab1ce9ed97.md",
+      "title": "HD 148797: A bright F-type star with two moderate-period low-density sub-Jovian planets. Compact multi-planet architectu",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-d5854b1a58.md",
+      "title": "Evolution of Accuracy and Visual-Cognitive Errors in a Decade of Vision-Language AI Models",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-319f7b6bbb.md",
+      "title": "VEXAIoT: Autonomous IoT Vulnerability EXploitation using AI Agents",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-1418982028.md",
+      "title": "B-spline Policy: Accelerating Manipulation Policies via B-spline Action Representations",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-67f2682b71.md",
+      "title": "Semantic Pareto-DQN: A Multi-Objective Reinforcement Learning Framework for Financial Anomaly Detection",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-12"
+    },
+    {
+      "file": "entries/auto-696266c334.md",
+      "title": "Audio-visual Speech Enhancement Using Conditional Variational Auto-Encoders",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-6a7d3f7e39.md",
+      "title": "Semantic speech retrieval with a visually grounded model of untranscribed speech",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-bc622551eb.md",
+      "title": "Configurable EBEN: Extreme Bandwidth Extension Network to enhance body-conducted speech capture",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-0079185a44.md",
+      "title": "The PartialSpoof Database and Countermeasures for the Detection of Short Fake Speech Segments Embedded in an Utterance",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-566dd52726.md",
+      "title": "DeFTAN-II: Efficient Multichannel Speech Enhancement with Subgroup Processing",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-b875c29e40.md",
+      "title": "Phase-switchable nonreciprocal entanglement via magnon squeezing in ring-cavity optomagnomechanics",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-c671e9cdda.md",
+      "title": "PanoWorld: Real-World Panoramic Generation",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-36ad9501e0.md",
+      "title": "TokenChain: A Discrete Speech Chain via Semantic Token Modeling",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-302cf97c51.md",
+      "title": "Real-Time-Data Analytics in Raw Materials Handling",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-9c524c7616.md",
+      "title": "An Empirical Analysis of Discrete Unit Representations in Speech Language Modeling Pre-training",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-08b819b5fe.md",
+      "title": "Nonlinear particle detectors across the Rindler firewall",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-07a0092aa4.md",
+      "title": "Scalable Visual Pretraining for Language Intelligence",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-8fbd81565c.md",
+      "title": "OpenLongTail: Generative Scaling of Long-Tail Driving Data",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-7c37556afe.md",
+      "title": "A Tutorial about Random Neural Networks in Supervised Learning",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-6018822f2a.md",
+      "title": "Neural Real-Time Recalibration for Infrared Multi-Camera Systems",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-bb3dd1bffe.md",
+      "title": "Trends toward real-time network data steganography",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-572ec784ba.md",
+      "title": "Generative Deep Neural Networks for Dialogue: A Short Review",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-9a04e6893f.md",
+      "title": "Predicting concentration levels of air pollutants by transfer learning and recurrent neural network",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-aaabb60297.md",
+      "title": "Revisiting Euler-Angle Regression with Kolmogorov-Arnold Networks",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-97b03c7f70.md",
+      "title": "Deep Gaussian Processes on Directed Acyclic Graphs",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-7477d04148.md",
+      "title": "Network Analysis with Parametric NetKAT",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-40b6d061f0.md",
+      "title": "Non-Equilibrium Economics: A Physicist's Point of View",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    },
+    {
+      "file": "entries/auto-5e1cc51d27.md",
+      "title": "Inunda: A GPU-Native, Agent-enabled, Differentiable Solver for High-Resolution Flood Inundation Modeling",
+      "category": "research-harvest",
+      "tags": [
+        "latency",
+        "auto-harvest",
+        "arxiv"
+      ],
+      "status": "evaluate",
+      "date": "2026-07-13"
+    }
+  ]
+}

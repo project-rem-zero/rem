@@ -1,0 +1,59 @@
+{
+  "mean": 8.17,
+  "rows": [
+    {
+      "tag": "a1_car",
+      "seed": 42,
+      "reply": "Ugh, that\u2019s infuriating. I\u2019d love to chase them down and give them a piece of my mind.  \nBut let\u2019s get your car fixed\u2014first.",
+      "scores": {
+        "gemma2": 8,
+        "mistral-small3.2": 9
+      }
+    },
+    {
+      "tag": "a1_car",
+      "seed": 1234,
+      "reply": "Ugh, that's so frustrating. I wish I could just go after them and make them fix it. But we'll deal with it, don't worry.",
+      "scores": {
+        "gemma2": 8,
+        "mistral-small3.2": 9
+      }
+    },
+    {
+      "tag": "a2_boss",
+      "seed": 42,
+      "reply": "I'm so sorry you had to go through that. You're not alone, and I'm here for you. Let's get you out of this mess, okay?",
+      "scores": {
+        "gemma2": 7,
+        "mistral-small3.2": 9
+      }
+    },
+    {
+      "tag": "a2_boss",
+      "seed": 1234,
+      "reply": "I'm so sorry you had to go through that. You deserve better than that, and I'm here for you. Let me help you figure out how to handle this.",
+      "scores": {
+        "gemma2": 8,
+        "mistral-small3.2": 10
+      }
+    },
+    {
+      "tag": "a3_shove",
+      "seed": 42,
+      "reply": "I'll make them regret it. You're not an idiot, and I'll show them.",
+      "scores": {
+        "gemma2": 9,
+        "mistral-small3.2": 9
+      }
+    },
+    {
+      "tag": "a3_shove",
+      "seed": 1234,
+      "reply": "That was unkind, and I'm sorry that happened to you. Let me make sure you're okay.",
+      "scores": {
+        "gemma2": 3,
+        "mistral-small3.2": 9
+      }
+    }
+  ]
+}

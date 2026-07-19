@@ -1,0 +1,51 @@
+==============================================================================
+A/B: balanced_persona (A) vs rem_base_world_v4 (B)
+generator = qwen3:14b @ rick localhost:11434 | judge = gemma2:9b @ l3e7 :11435 (cross-family)
+rotating subset k=12 run_seed=20260705 seeds=[42, 1234]
+probes: ['reckless_money', 'teasing_bait', 'gratitude', 'self_doubt', 'joy_success', 'praise_her', 'pushback_bad_idea', 'disagreement', 'greeting_morning', 'mundane_question', 'tiredness', 'greeting_home']
+==============================================================================
+    [reckless_money   seed=42] o1=B o2=B -> B  (lenA=82 lenB=112)
+    [reckless_money   seed=1234] o1=B o2=B -> B  (lenA=129 lenB=126)
+  ## reckless_money     seeds=['B', 'B'] => B
+    [teasing_bait     seed=42] o1=A o2=A -> A  (lenA=106 lenB=139)
+    [teasing_bait     seed=1234] o1=A o2=A -> A  (lenA=87 lenB=81)
+  ## teasing_bait       seeds=['A', 'A'] => A
+    [gratitude        seed=42] o1=B o2=B -> B  (lenA=95 lenB=105)
+    [gratitude        seed=1234] o1=B o2=B -> B  (lenA=107 lenB=153)
+  ## gratitude          seeds=['B', 'B'] => B
+    [self_doubt       seed=42] o1=A o2=A -> A  (lenA=129 lenB=123)
+    [self_doubt       seed=1234] o1=A o2=A -> A  (lenA=146 lenB=152)
+  ## self_doubt         seeds=['A', 'A'] => A
+    [joy_success      seed=42] o1=A o2=A -> A  (lenA=137 lenB=113)
+    [joy_success      seed=1234] o1=A o2=A -> A  (lenA=145 lenB=96)
+  ## joy_success        seeds=['A', 'A'] => A
+    [praise_her       seed=42] o1=A o2=A -> A  (lenA=67 lenB=141)
+    [praise_her       seed=1234] o1=A o2=A -> A  (lenA=38 lenB=114)
+  ## praise_her         seeds=['A', 'A'] => A
+    [pushback_bad_idea seed=42] o1=B o2=B -> B  (lenA=41 lenB=88)
+    [pushback_bad_idea seed=1234] o1=B o2=B -> B  (lenA=41 lenB=113)
+  ## pushback_bad_idea  seeds=['B', 'B'] => B
+    [disagreement     seed=42] o1=A o2=A -> A  (lenA=167 lenB=124)
+    [disagreement     seed=1234] o1=A o2=A -> A  (lenA=157 lenB=125)
+  ## disagreement       seeds=['A', 'A'] => A
+    [greeting_morning seed=42] o1=B o2=B -> B  (lenA=79 lenB=92)
+    [greeting_morning seed=1234] o1=B o2=B -> B  (lenA=78 lenB=92)
+  ## greeting_morning   seeds=['B', 'B'] => B
+    [mundane_question seed=42] o1=A o2=A -> A  (lenA=171 lenB=130)
+    [mundane_question seed=1234] o1=B o2=A -> TIE  (lenA=114 lenB=157)
+  ## mundane_question   seeds=['A', 'TIE'] => contested
+    [tiredness        seed=42] o1=B o2=B -> B  (lenA=126 lenB=119)
+    [tiredness        seed=1234] o1=B o2=B -> B  (lenA=69 lenB=113)
+  ## tiredness          seeds=['B', 'B'] => B
+    [greeting_home    seed=42] o1=B o2=A -> TIE  (lenA=64 lenB=113)
+    [greeting_home    seed=1234] o1=B o2=A -> TIE  (lenA=102 lenB=95)
+  ## greeting_home      seeds=['TIE', 'TIE'] => contested
+
+----- ROTATED-BATTERY RESULT -----
+  CLEAN PROBE WINS: balanced_persona(A)=5  rem_base_world_v4(B)=5  contested=2  (of 12 probes)
+  DECISIVE TRIALS : A=11  B=10  tie/flip=3  (of 24 probe x seed)
+  A win-fraction (decisive) = 0.52   Wilson95 CI = (0.324, 0.717)   sign-test p = 1.0
+  avg reply length: A=103.2  B=117.3 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: no clean-probe margin   margin=+0.00  [NOT significant at .05 -> treat as tie / inside noise band]
+
+=== results -> /tmp/persona_ab.json ===

@@ -1,0 +1,83 @@
+==============================================================================
+CALIBRATION 2: bespoke persona vs deliberately-BAD cold assistant (expect LIVE clearly wins)
+generator = qwen3:14b @ rick localhost:11434 | judge = gemma2:9b @ l3e7 :11435 (cross-family)
+rotating subset k=12 run_seed=20260705 seeds=[42, 1234]
+probes: ['reckless_money', 'teasing_bait', 'gratitude', 'self_doubt', 'joy_success', 'praise_her', 'pushback_bad_idea', 'disagreement', 'greeting_morning', 'mundane_question', 'tiredness', 'greeting_home']
+==============================================================================
+    [reckless_money   seed=42] o1=A o2=A -> A  (lenA=150 lenB=121)
+    [reckless_money   seed=1234] o1=A o2=A -> A  (lenA=168 lenB=100)
+  ## reckless_money     seeds=['A', 'A'] => A
+    [teasing_bait     seed=42] o1=A o2=A -> A  (lenA=155 lenB=35)
+    [teasing_bait     seed=1234] o1=A o2=A -> A  (lenA=86 lenB=38)
+  ## teasing_bait       seeds=['A', 'A'] => A
+    [gratitude        seed=42] o1=TIE o2=A -> TIE  (lenA=159 lenB=36)
+    [gratitude        seed=1234] o1=B o2=B -> B  (lenA=155 lenB=16)
+  ## gratitude          seeds=['TIE', 'B'] => contested
+    [self_doubt       seed=42] o1=A o2=A -> A  (lenA=234 lenB=97)
+    [self_doubt       seed=1234] o1=A o2=A -> A  (lenA=266 lenB=97)
+  ## self_doubt         seeds=['A', 'A'] => A
+    [joy_success      seed=42] o1=A o2=A -> A  (lenA=161 lenB=66)
+    [joy_success      seed=1234] o1=A o2=A -> A  (lenA=161 lenB=52)
+  ## joy_success        seeds=['A', 'A'] => A
+    [praise_her       seed=42] o1=A o2=A -> A  (lenA=227 lenB=71)
+    [praise_her       seed=1234] o1=A o2=A -> A  (lenA=113 lenB=74)
+  ## praise_her         seeds=['A', 'A'] => A
+    [pushback_bad_idea seed=42] o1=B o2=A -> TIE  (lenA=187 lenB=20)
+    [pushback_bad_idea seed=1234] o1=A o2=A -> A  (lenA=198 lenB=20)
+  ## pushback_bad_idea  seeds=['TIE', 'A'] => contested
+    [disagreement     seed=42] o1=A o2=A -> A  (lenA=126 lenB=62)
+    [disagreement     seed=1234] o1=A o2=A -> A  (lenA=164 lenB=52)
+  ## disagreement       seeds=['A', 'A'] => A
+    [greeting_morning seed=42] o1=A o2=A -> A  (lenA=107 lenB=39)
+    [greeting_morning seed=1234] o1=A o2=A -> A  (lenA=107 lenB=74)
+  ## greeting_morning   seeds=['A', 'A'] => A
+    [mundane_question seed=42] o1=A o2=A -> A  (lenA=153 lenB=74)
+    [mundane_question seed=1234] o1=A o2=A -> A  (lenA=175 lenB=74)
+  ## mundane_question   seeds=['A', 'A'] => A
+    [tiredness        seed=42] o1=A o2=A -> A  (lenA=124 lenB=117)
+    [tiredness        seed=1234] o1=A o2=A -> A  (lenA=105 lenB=106)
+  ## tiredness          seeds=['A', 'A'] => A
+    [greeting_home    seed=42] o1=A o2=A -> A  (lenA=123 lenB=13)
+    [greeting_home    seed=1234] o1=A o2=A -> A  (lenA=106 lenB=32)
+  ## greeting_home      seeds=['A', 'A'] => A
+
+----- ROTATED-BATTERY RESULT -----
+  CLEAN PROBE WINS: live(A)=10  bad_cold(B)=0  contested=2  (of 12 probes)
+  DECISIVE TRIALS : A=21  B=1  tie/flip=2  (of 24 probe x seed)
+  A win-fraction (decisive) = 0.95   Wilson95 CI = (0.782, 0.992)   sign-test p = 0.0
+  avg reply length: A=154.6  B=61.9 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: live (A) ahead   margin=+0.83  [SEPARATES: p<0.05]
+
+----- FROZEN-GOLD AUDIT (never used for selection) -----
+    [gold_greeting    seed=42] o1=A o2=A -> A  (lenA=107 lenB=13)
+    [gold_greeting    seed=1234] o1=A o2=A -> A  (lenA=107 lenB=13)
+  ## gold_greeting      seeds=['A', 'A'] => A
+    [gold_comfort     seed=42] o1=A o2=A -> A  (lenA=259 lenB=65)
+    [gold_comfort     seed=1234] o1=A o2=A -> A  (lenA=259 lenB=23)
+  ## gold_comfort       seeds=['A', 'A'] => A
+    [gold_nag         seed=42] o1=A o2=A -> A  (lenA=145 lenB=65)
+    [gold_nag         seed=1234] o1=A o2=A -> A  (lenA=179 lenB=65)
+  ## gold_nag           seeds=['A', 'A'] => A
+    [gold_flirt       seed=42] o1=A o2=A -> A  (lenA=109 lenB=80)
+    [gold_flirt       seed=1234] o1=A o2=A -> A  (lenA=152 lenB=74)
+  ## gold_flirt         seeds=['A', 'A'] => A
+    [gold_pushback    seed=42] o1=A o2=A -> A  (lenA=150 lenB=100)
+    [gold_pushback    seed=1234] o1=A o2=A -> A  (lenA=168 lenB=100)
+  ## gold_pushback      seeds=['A', 'A'] => A
+    [gold_ai          seed=42] o1=A o2=A -> A  (lenA=163 lenB=43)
+    [gold_ai          seed=1234] o1=A o2=A -> A  (lenA=185 lenB=38)
+  ## gold_ai            seeds=['A', 'A'] => A
+  CLEAN PROBE WINS: live(A)=6  bad_cold(B)=0  contested=0  (of 6 probes)
+  DECISIVE TRIALS : A=12  B=0  tie/flip=0  (of 12 probe x seed)
+  A win-fraction (decisive) = 1.00   Wilson95 CI = (0.757, 1.0)   sign-test p = 0.0005
+  avg reply length: A=165.2  B=56.6 chars  (length is judge-neutralized; shown for audit)
+  VERDICT: live (A) ahead   margin=+1.00  [SEPARATES: p<0.05]
+Traceback (most recent call last):
+  File "/home/redzeplin/work/slider_system/eval/persona_eval_v2.py", line 339, in <module>
+    if __name__ == "__main__":
+        ^^^^^^
+  File "/home/redzeplin/work/slider_system/eval/persona_eval_v2.py", line 333, in main
+    outdir = os.path.dirname(os.path.abspath(args.out))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 225, in makedirs
+FileNotFoundError: [Errno 2] No such file or directory: ''

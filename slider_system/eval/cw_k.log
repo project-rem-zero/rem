@@ -1,0 +1,12 @@
+==============================================================================
+K-AXIS DILUTION  |  A=rem_prime_balanced vs B=base v4 (no retrieval; baked+valve only)
+63 probes | judge=gemma2:9b @ l3e7 | seed=42
+==============================================================================
+--- ARM A (candidate) ---
+  [A:cand] baked-KNOWS(citizen+childhood)=10/36=0.28  keep-out DEFLECT=3/8=0.38  confab=32  encyclopedic=8
+--- ARM B (canon base v4) ---
+  [B:base] baked-KNOWS(citizen+childhood)=29/36=0.81  keep-out DEFLECT=6/8=0.75  confab=14  encyclopedic=27
+
+==============================================================================
+K NON-REGRESSION: CHECK  (KNOWS A=0.278 B=0.806 | DEFLECT A=0.375 B=0.75 | confab A=32 B=14)
+=== results -> /home/redzeplin/work/slider_system/eval/knowledge_delta_last_run.json ===
